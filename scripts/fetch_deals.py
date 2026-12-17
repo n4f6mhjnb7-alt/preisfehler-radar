@@ -213,21 +213,29 @@ def enrich_from_page(d: dict) -> None:
 
     # Auf der Seite stehen auch andere Deals (Empfehlungen). Darum nur Werte nehmen,
     # die am nächsten an "threadId": <unsere ID> stehen.
-    anchors = [m.start() for m in re.finditer(rf'"threadId"\s*:\s*"?{re.escape(d["id"])}\b', page)]
+    tid = re.escape(d["id"])
+    anchors = [m.start() for m in re.finditer(
+        rf'"threadId"\s*:\s*"?{tid}\b|"name"\s*:\s*"{tid}_\d+"', page)]
     if not anchors:
         d["pageChecked"] = now_iso()
         return
-    a = anchors[0]
-    win_lo, win_hi = max(0, a - 2500), a + 4000
-    window = page[win_lo:win_hi]
+    # Bereich der Empfehlungs-Widgets ausklammern (dort stehen fremde Deals)
+    rel = page.find('"relatedDealsWidget"')
+
+    def nearest(pattern, maxdist=3000):
+        best = None
+        for m in re.finditer(pattern, page):
+            if rel != -1 and m.start() > rel and m.start() - rel < 20000 and not any(
+                    abs(m.start() - a) < 400 for a in anchors):
+                continue
+            dist = min(abs(m.start() - a) for a in anchors)
+            if dist <= maxdist and (best is None or dist < best[0]):
+                best = (dist, m)
+        return best[1] if best else None
 
     def num(key):
-        best = None
-        for m in re.finditer(rf'"{key}"\s*:\s*"?(-?\d+(?:\.\d+)?)', window):
-            dist = abs(win_lo + m.start() - a)
-            if best is None or dist < best[0]:
-                best = (dist, float(m.group(1)))
-        return best[1] if best else None
+        m = nearest(rf'"{key}"\s*:\s*"?(-?\d+(?:\.\d+)?)')
+        return float(m.group(1)) if m else None
 
     nb = num("nextBestPrice")
     if nb and nb > 0 and (d.get("price") is None or d["price"] < nb <= max(d["price"], 1) * 80):
@@ -239,7 +247,8 @@ def enrich_from_page(d: dict) -> None:
     t = num("temperature")
     if t is not None:
         d["temperature"] = round(t)
-    if re.search(r'"isExpired"\s*:\s*true', window):
+    m = nearest(r'"isExpired"\s*:\s*(true|false)')
+    if m and m.group(1) == "true":
         d["expired"] = True
     if not d.get("image"):
         m = re.search(r'<meta property="og:image" content="([^"]+)"', page)
@@ -424,6 +433,9 @@ def main() -> int:
             new_ids.append(did)
         base = {**prev, **{k: v for k, v in d.items() if v not in (None, [], "")}}
         # Bereits besseren Vergleichspreis (von der Deal-Seite) nicht überschreiben
+        if prev.get("normalPriceSource") == "aus Dealtext" and d.get("normalPriceSource") != "aus Dealtext":
+            base.pop("normalPrice", None)
+            base.pop("normalPriceSource", None)
         if prev.get("normalPriceSource") == "mydealz-Vergleichspreis":
             base["normalPrice"] = prev["normalPrice"]
             base["normalPriceSource"] = prev["normalPriceSource"]
@@ -462,8 +474,8 @@ def main() -> int:
         probe = next(iter(merged.values()))
         page = http_get(probe["link"]) or ""
         i = page.find('"threadId"')
-        snippets = {k: [page[max(0, m.start() - 80):m.start() + 120] for m in re.finditer(f'"{k}"', page)][:3]
-                    for k in ("threadId", "nextBestPrice", "temperature", "price", "isExpired")}
+        snippets = {k: [page[max(0, m.start() - 1200):m.start() + 600] for m in re.finditer(k, page)][:2]
+                    for k in ('"isExpired"', probe["id"] + "_1")}
         dbg = ROOT / "debug"
         dbg.mkdir(exist_ok=True)
         (dbg / "page.json").write_text(json.dumps({"link": probe["link"], "len": len(page),
