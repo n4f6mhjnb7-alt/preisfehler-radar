@@ -53,15 +53,16 @@ MAX_PAGE_FETCHES = int(os.environ.get("MAX_PAGE_FETCHES", "25"))
 # Anteil des Normalpreises, den man beim Wiederverkauf realistisch erzielt
 # (neu/originalverpackt, privat, nach Abzug von Verhandlungsspielraum)
 RESALE_FACTORS = [
+    # Reihenfolge zählt: der erste Treffer gewinnt
+    (r"gutschein|freebie|dienstleistung|reise|urlaub|vertrag|tarif|abo|"
+     r"streaming|software|kino|versicherung|finanz", 0.0),
+    (r"lebensmittel|drogerie|getränke|essen|gesundheit", 0.30),
     (r"smartphone|handy|iphone|tablet|ipad|konsole|playstation|ps5|xbox|nintendo|switch|"
      r"grafikkarte|gpu|apple|macbook|airpods|kamera|objektiv|lego", 0.80),
     (r"elektronik|technik|computer|laptop|notebook|monitor|tv|fernseher|audio|"
      r"kopfhörer|gaming|smart home|werkzeug|garten", 0.70),
     (r"haushalt|küche|möbel|sport|fahrrad|spielzeug|baby", 0.60),
     (r"mode|fashion|schuhe|kleidung|accessoires|beauty", 0.45),
-    (r"lebensmittel|drogerie|getränke|essen|gesundheit", 0.30),
-    (r"gutschein|freebie|dienstleistung|reise|urlaub|vertrag|tarif|abo|"
-     r"streaming|software|kino|versicherung|finanz", 0.0),
 ]
 DEFAULT_RESALE_FACTOR = 0.60
 SHIPPING_COST = 6.0  # typische Versandkosten privat (DHL/Hermes Paket)
@@ -206,55 +207,47 @@ def deal_id(link: str, guid: str | None) -> str:
 
 # ----------------------------------------------------------------- Deal-Seite
 def enrich_from_page(d: dict) -> None:
-    """Liest Vergleichspreis / Temperatur / Abgelaufen-Status aus der Deal-Seite."""
+    """Liest Vergleichspreis, Temperatur, Abgelaufen- und Lokal-Status von der Deal-Seite.
+
+    mydealz bettet die Daten als JSON ein (window.__INITIAL_STATE__ -> threadDetail).
+    """
     page = http_get(d["link"])
+    d["pageChecked"] = now_iso()
     if not page:
         return
-
-    # Auf der Seite stehen auch andere Deals (Empfehlungen). Darum nur Werte nehmen,
-    # die am nächsten an "threadId": <unsere ID> stehen.
-    tid = re.escape(d["id"])
-    anchors = [m.start() for m in re.finditer(
-        rf'"threadId"\s*:\s*"?{tid}\b|"name"\s*:\s*"{tid}_\d+"', page)]
-    if not anchors:
-        d["pageChecked"] = now_iso()
+    marker = "window.__INITIAL_STATE__ = "
+    i = page.find(marker)
+    if i == -1:
         return
-    # Bereich der Empfehlungs-Widgets ausklammern (dort stehen fremde Deals)
-    rel = page.find('"relatedDealsWidget"')
+    try:
+        state = json.JSONDecoder().raw_decode(page[i + len(marker):])[0]
+    except json.JSONDecodeError:
+        return
+    t = state.get("threadDetail") or {}
+    if str(t.get("threadId")) != d["id"]:
+        return
 
-    def nearest(pattern, maxdist=3000):
-        best = None
-        for m in re.finditer(pattern, page):
-            if rel != -1 and m.start() > rel and m.start() - rel < 20000 and not any(
-                    abs(m.start() - a) < 400 for a in anchors):
-                continue
-            dist = min(abs(m.start() - a) for a in anchors)
-            if dist <= maxdist and (best is None or dist < best[0]):
-                best = (dist, m)
-        return best[1] if best else None
-
-    def num(key):
-        m = nearest(rf'"{key}"\s*:\s*"?(-?\d+(?:\.\d+)?)')
-        return float(m.group(1)) if m else None
-
-    nb = num("nextBestPrice")
-    if nb and nb > 0 and (d.get("price") is None or d["price"] < nb <= max(d["price"], 1) * 80):
-        d["normalPrice"] = nb
+    price = t.get("price")
+    if isinstance(price, (int, float)) and price >= 0:
+        d["price"] = float(price)
+    nb = t.get("nextBestPrice")
+    p = d.get("price")
+    if isinstance(nb, (int, float)) and nb > 0 and (p is None or p < nb <= max(p, 1) * 80):
+        d["normalPrice"] = float(nb)
         d["normalPriceSource"] = "mydealz-Vergleichspreis"
-    pr = num("price")
-    if d.get("price") is None and pr is not None:
-        d["price"] = pr
-    t = num("temperature")
-    if t is not None:
-        d["temperature"] = round(t)
-    m = nearest(r'"isExpired"\s*:\s*(true|false)')
-    if m and m.group(1) == "true":
-        d["expired"] = True
-    if not d.get("image"):
-        m = re.search(r'<meta property="og:image" content="([^"]+)"', page)
-        if m:
-            d["image"] = m.group(1)
-    d["pageChecked"] = now_iso()
+    if isinstance(t.get("temperature"), (int, float)):
+        d["temperature"] = round(t["temperature"])
+    d["expired"] = bool(t.get("isExpired"))
+    d["local"] = bool(t.get("isLocal"))
+    m = t.get("merchant") or {}
+    if m.get("merchantName"):
+        d["merchant"] = m["merchantName"]
+    ship = (t.get("shipping") or {}).get("price")
+    if isinstance(ship, (int, float)) and ship > 0:
+        d["shippingCost"] = float(ship)
+    img = t.get("mainImage") or {}
+    if img.get("path") and img.get("name"):
+        d["image"] = f"https://static.mydealz.de/{img['path']}/{img['name']}/re/300x300/qt/60/{img['name']}.jpg"
 
 
 # ----------------------------------------------------------------- Bewertung
@@ -296,6 +289,9 @@ def score_deal(d: dict) -> dict:
 
     # Sicherheit, dass es wirklich ein Preisfehler ist
     parts["preisfehler"] = 10 if d.get("inGroup") else (6 if KEYWORDS.search(d.get("title", "")) else 2)
+
+    # Nur in einzelnen Filialen erhältlich -> für die meisten nicht erreichbar
+    parts["lokal"] = -8 if d.get("local") else 0
 
     total = sum(parts.values())
     if not normal:
@@ -469,24 +465,6 @@ def main() -> int:
     for d in deals:
         if d["id"] in new_ids and d["score"] >= threshold and not d.get("expired") and old:
             push_ntfy(d)
-
-    if os.environ.get("DEBUG_DUMP") and merged:
-        probe = next(iter(merged.values()))
-        page = http_get(probe["link"]) or ""
-        i = page.find('"threadId"')
-        snippets = {k: [page[max(0, m.start() - 1200):m.start() + 600] for m in re.finditer(k, page)][:2]
-                    for k in ('"isExpired"', probe["id"] + "_1")}
-        dbg = ROOT / "debug"
-        dbg.mkdir(exist_ok=True)
-        (dbg / "page.html").write_text(page, "utf-8")
-        p2 = [x for x in merged.values() if x["id"] != probe["id"]]
-        if p2:
-            (dbg / "page2.html").write_text(http_get(p2[0]["link"]) or "", "utf-8")
-            (dbg / "page2_id.txt").write_text(p2[0]["id"], "utf-8")
-        (dbg / "page.json").write_text(json.dumps({"link": probe["link"], "len": len(page),
-                                                   "snippets": snippets}, ensure_ascii=False, indent=1), "utf-8")
-        feed = http_get(FEEDS[0][0][0]) or ""
-        (dbg / "feed_item.xml").write_text(feed[:600] + "\n...\n" + feed[feed.find("<item"):feed.find("</item>") + 7], "utf-8")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({

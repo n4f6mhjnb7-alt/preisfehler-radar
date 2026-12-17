@@ -43,6 +43,7 @@
     const age = hoursSince(d.published || d.firstSeen);
     p.frische = Math.round(Math.max(0, 10 * Math.pow(1 - Math.min(age, 48) / 48, 1.7)));
     p.preisfehler = d.inGroup ? 10 : (/preis\s*-?\s*fehler|price\s*error|fehlerpreis/i.test(d.title) ? 6 : 2);
+    p.lokal = d.local ? -8 : 0;
     let total = Object.values(p).reduce((a, b) => a + b, 0);
     if (!n) total = Math.min(total, 55);
     if (d.expired) total = Math.round(total * 0.3);
@@ -111,6 +112,7 @@
     el.dataset.id = d.id;
     el.classList.toggle("is-new", !!d._new);
     el.classList.toggle("expired", !!d.expired);
+    el.classList.toggle("local", !!d.local);
     const img = $(".thumb img", el);
     if (d.image) img.src = d.image; else img.replaceWith(Object.assign(document.createElement("span"), { textContent: "🏷️" }));
     const t = $(".temp", el);
@@ -169,6 +171,7 @@
     const rows = [
       ["Rabatt", `${p.rabatt} / 45`], ["Ersparnis", `${p.ersparnis} / 15`], ["Community", `${p.community} / 20`],
       ["Frische", `${p.frische} / 10`], ["Preisfehler-Sicherheit", `${p.preisfehler} / 10`],
+      ...(p.lokal ? [["Nur lokal (Filiale)", `${p.lokal}`]] : []),
       ["Vergleichspreis-Quelle", d.normalPriceSource || "–"],
       ["Wiederverkaufs-Faktor", Math.round(((d.resaleFactor ?? .6) + settings.resaleAdj / 100) * 100) + " %"],
     ];

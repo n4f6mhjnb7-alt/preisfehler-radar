@@ -188,3 +188,5 @@ h1 span { font-weight: 400; margin-left: 4px; opacity: .9; }
 @media (max-width: 420px) { .kpi b { font-size: 18px; } .status { font-size: 11px; } }
 .sheet { width: 100vw; max-width: min(560px, 100vw); overflow-x: hidden; }
 .sheet select, .sheet input[type=number], .sheet input[type=range] { width: 100%; min-width: 0; }
+.badge-local { display: none; font-size: 10px; font-weight: 800; border-radius: 4px; padding: 2px 5px; }
+.card.local .badge-local { display: inline; background: #E8EEF9; color: #2C5BB5; }

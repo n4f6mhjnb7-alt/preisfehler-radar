@@ -36,6 +36,7 @@ Dann kommt bei jedem neuen Preisfehler ab Score 70 sofort eine Push-Nachricht.
 | Community | 20 | mydealz-Temperatur; negative Temperatur = −10 |
 | Frische | 10 | < 1 h volle Punkte, nach 48 h null |
 | Preisfehler-Sicherheit | 10 | Gruppe „Preisfehler“ = 10, nur Stichwort = 6 |
+| Nur lokal | −8 | Deal gilt nur in einzelnen Filialen |
 
 Ohne Vergleichspreis höchstens 55 Punkte, abgelaufen ×0,3.
 Stufen: **MEGA** ≥ 80 · **Top** ≥ 65 · **Gut** ≥ 45 · **Okay** ≥ 25.
