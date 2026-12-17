@@ -1,32 +1,56 @@
 {
- "updated": "2026-12-17T22:13:20+00:00",
+ "updated": "2026-12-17T22:44:27+00:00",
  "feeds": [
   {
+   "source": "mydealz",
    "url": "https://www.mydealz.de/rss/gruppe/preisfehler",
    "ok": true,
    "items": 30
   },
   {
+   "source": "mydealz",
    "url": "https://www.mydealz.de/rss/new",
    "ok": true,
    "items": 30
   },
   {
+   "source": "mydealz",
    "url": "https://www.mydealz.de/rss/hot",
    "ok": true,
    "items": 30
+  },
+  {
+   "source": "dealdoktor",
+   "url": "https://www.dealdoktor.de/tag/preisfehler/feed/",
+   "ok": false,
+   "optional": true
+  },
+  {
+   "source": "dealdoktor",
+   "url": "https://www.dealdoktor.de/feed/",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "source": "schnaeppchenfuchs",
+   "url": "https://www.schnaeppchenfuchs.com/rss",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "source": "mein-deal",
+   "url": "https://www.mein-deal.com/category/preisfehler/feed/",
+   "ok": true,
+   "items": 16
+  },
+  {
+   "source": "mein-deal",
+   "url": "https://www.mein-deal.com/feed/",
+   "ok": true,
+   "items": 16
   }
  ],
  "newIds": [
-  "2897187",
-  "2896731",
-  "2896447",
-  "2895674",
-  "2895544",
-  "2895521",
-  "2895072",
-  "2894592",
-  "2893846",
   "2892981",
   "2891522",
   "2891476",
@@ -47,7 +71,26 @@
   "2881751",
   "2880083",
   "2880038",
-  "2879438"
+  "2879438",
+  "schnaeppchenfuchs-112d2a396f",
+  "schnaeppchenfuchs-fb8e8ba2c0",
+  "schnaeppchenfuchs-0e9d41b808",
+  "mein-deal-c8f0b7deb6",
+  "mein-deal-d786d30bea",
+  "mein-deal-558c877317",
+  "mein-deal-106caced14",
+  "mein-deal-c48fe9a601",
+  "mein-deal-6045f6edc7",
+  "mein-deal-8d95717522",
+  "mein-deal-6a5d8f1872",
+  "mein-deal-01643dece2",
+  "mein-deal-4608abaad1",
+  "mein-deal-0f6aff1651",
+  "mein-deal-9a7cebc7c9",
+  "mein-deal-ea78d29f8b",
+  "mein-deal-ea29328bbb",
+  "mein-deal-b743cce6c0",
+  "mein-deal-f767da0d47"
  ],
  "deals": [
   {
@@ -55,7 +98,7 @@
    "title": "[ myMediamarkt ] MIELE HX-FDF 20, Feinstaubfilter // MIELE HX-HCT 20, Hartboden-Soft-Walze für Miele Duoflex Staubsauger - Preisfehler",
    "link": "https://www.mydealz.de/deals/mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592",
    "merchant": "MediaMarkt",
-   "image": "https://static.mydealz.de/threads/raw/AvK7v/2894592_1/re/300x300/qt/60/2894592_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/AvK7v/2894592_1/re/150x150/qt/55/2894592_1.jpg",
    "categories": [
     "Home & Living"
    ],
@@ -64,7 +107,7 @@
    "snippet": "4,49€ - MediaMarkt \n \n Hallo zusammen,\nich möchte euch heute auf 2 Preisfehler aufmerksam machen. Sehr viele von euch haben beim Miele Duoflex Deal 2025 zugeschlagen. Heute bekommt ihr den Filter und die Softwalze zu einem super Preis inkl Versand für 4,49 euro (mymediamarkt). Fü",
    "price": 4.49,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:42+00:00",
    "normalPrice": 37.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -86,14 +129,15 @@
     "value": 22.79,
     "profit": 12.3,
     "roi": 273.9
-   }
+   },
+   "source": "mydealz"
   },
   {
    "id": "2895544",
    "title": "Lokal Kaufland Hamm Schulheft Preisfehler 1 Cent",
    "link": "https://www.mydealz.de/deals/kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544",
    "merchant": "Kaufland",
-   "image": "https://static.mydealz.de/threads/raw/CbzCN/2895544_1/re/300x300/qt/60/2895544_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/CbzCN/2895544_1/re/150x150/qt/55/2895544_1.jpg",
    "categories": [
     "Family & Kids"
    ],
@@ -104,7 +148,7 @@
    "normalPrice": 0.69,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:35+00:00",
    "temperature": 639,
    "expired": false,
@@ -124,14 +168,15 @@
     "value": 0.41,
     "profit": -5.6,
     "roi": -55960.0
-   }
+   },
+   "source": "mydealz"
   },
   {
    "id": "2897187",
    "title": "[Expert Freudenstadt] Preisfehler: HISENSE 116UXQ RGB MiniLED TV 116 Zoll (293 cm), 4K UHD, HDR, Smart TV, Dolby Atmos, RGB MiniLED, 165 Hz",
    "link": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
    "merchant": "expert",
-   "image": "https://static.mydealz.de/threads/raw/9eBQh/2897187_1/re/300x300/qt/60/2897187_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/9eBQh/2897187_1/re/150x150/qt/55/2897187_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -140,7 +185,7 @@
    "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
    "price": 448.0,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:27+00:00",
    "normalPrice": 15012.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -162,13 +207,14 @@
     "value": 10508.4,
     "profit": 10054.4,
     "roi": 2244.3
-   }
+   },
+   "source": "mydealz"
   },
   {
    "id": "2893846",
    "title": "(Preisfehler) Flink/Wolt - Coca Cola Zero Sugar 6x330ml",
    "link": "https://www.mydealz.de/deals/preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846",
-   "image": "https://static.mydealz.de/threads/raw/ERIbW/2893846_1/re/300x300/qt/60/2893846_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/ERIbW/2893846_1/re/150x150/qt/55/2893846_1.jpg",
    "categories": [
     "Dienstleistungen & Verträge"
    ],
@@ -177,7 +223,7 @@
    "snippet": "1,39€ \n \n Macht Flink die Lager leer, denn hier wurde das Sixpack Coca Cola Zero 6x330ml wohl versehentlich für den Preis einer einzelnen Flasche eingestellt.\n\nGesehen in Köln, Münster, vermutlich weitere Flink-Städte.\n\nMit dem Telekom-Deal für 1 Jahr gratis Wolt+ kann man sich a",
    "price": 1.39,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:44+00:00",
    "normalPrice": 6.29,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -196,14 +242,16 @@
    },
    "score": 20,
    "resaleFactor": 0.0,
-   "resale": null
+   "resale": null,
+   "merchant": "Preisfehler",
+   "source": "mydealz"
   },
   {
    "id": "2896731",
    "title": "Kattovit Gastro mit Pute + Reis Nassfutter für Katzen 12 x 85g Preisfehler Amazon",
    "link": "https://www.mydealz.de/deals/kattovit-gastro-mit-pute-reis-nassfutter-fur-katzen-bei-gastritis-12-x-85g-2896731?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=kattovit-gastro-mit-pute-reis-nassfutter-fur-katzen-bei-gastritis-12-x-85g-2896731",
    "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/pzOii/2896731_1/re/300x300/qt/60/2896731_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/pzOii/2896731_1/re/150x150/qt/55/2896731_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -212,7 +260,7 @@
    "snippet": "0,89€ - Amazon \n \nGerade einen Preisfehler bei Amazon entdeckt, vllt kommt es ja an.\n\n12 Stück für den Preis unschlagbar Das Kattovit Gastro Nassfutter mit Pute und Reis ist bei Amazon für nur 0,89 Euro erhältlich. Es handelt sich um ein Diät-Alleinfuttermittel , das speziell für",
    "price": 0.89,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:29+00:00",
    "normalPrice": 18.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -234,14 +282,100 @@
     "value": 5.4,
     "profit": -1.49,
     "roi": -167.4
-   }
+   },
+   "source": "mydealz"
+  },
+  {
+   "id": "schnaeppchenfuchs-fb8e8ba2c0",
+   "title": "Jetzt GRATIS 🛠️ Zeitschrift \"selber machen\" 3 Monate kostenlos",
+   "link": "https://schnaeppchenfuchs.com/angebote/selber-machen-gratis",
+   "image": "https://img-01.schnaeppchenfuchs.com/img/ed/0a/a3/DIY-Werkstatt-mit-Magazin-und-Gratis-Abo.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
+   "categories": [
+    "Zeitschriftenabos"
+   ],
+   "published": "2026-12-17T18:45:00+00:00",
+   "inGroup": false,
+   "source": "schnaeppchenfuchs",
+   "snippet": "Zeitschrift „selber machen“ 3 Monate GRATIS bei salenti.de (statt: 13€)3 Ausgaben kostenlos lesen | Bauen, Renovieren & DIY-Projekte | Inklusive Versandkosten ✨Im Testzeitraum jederzeit widerrufbar 🦊 Verpasst nie wieder einen Preisfehler! 💣 Exklusiv auf WhatsAppEinschätzung: Zeit",
+   "normalPrice": 13.35,
+   "normalPriceSource": "aus Dealtext",
+   "firstSeen": "2026-12-17T22:43:41+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 9,
+    "preisfehler": 2,
+    "lokal": 0
+   },
+   "score": 19,
+   "resaleFactor": 0.6,
+   "resale": null
+  },
+  {
+   "id": "schnaeppchenfuchs-112d2a396f",
+   "title": "75€ BestChoice-Gutschein 🎁 ExpressVPN 28 Monate nur 2,49€ im Monat 🔒",
+   "link": "https://schnaeppchenfuchs.com/angebote/expressvpn-bonus",
+   "image": "https://img-01.schnaeppchenfuchs.com/img/a5/b8/68/ExpressVPN-mit-75----Gutscheinbonus.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
+   "categories": [
+    "Computer, Hardware & Zubehör"
+   ],
+   "published": "2026-12-17T19:15:00+00:00",
+   "inGroup": false,
+   "source": "schnaeppchenfuchs",
+   "snippet": "ExpressVPN 2-Jahres-Tarif mit 75€ BestChoice-Gutschein\r\n24 + 4 Monate im Basic-Tarif für 2,49€ im Monat (zzgl. MwSt., insgesamt 82,97€)\r\n75€ BestChoice-Gutschein vom Fuchs ✨\r\n\r\n🦊 Verpasst nie wieder einen Preisfehler! 💣 Exklusiv auf WhatsApp\r\n\r\n \r\n\r\n\r\nExpressVPN\r\nIhr wollt beim S",
+   "price": 2.49,
+   "firstSeen": "2026-12-17T22:43:41+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 9,
+    "preisfehler": 2,
+    "lokal": 0
+   },
+   "score": 19,
+   "resaleFactor": 0.0,
+   "resale": null
+  },
+  {
+   "id": "schnaeppchenfuchs-0e9d41b808",
+   "title": "50€ Startbonus 💳 easybank Kreditkarte ohne Jahresgebühr – weltweit gebührenfrei bezahlen & abheben",
+   "link": "https://schnaeppchenfuchs.com/angebote/barclays-visa",
+   "image": "https://img-01.schnaeppchenfuchs.com/img/f5/a9/33/easybank-Kreditkarte-mit-50-----Startbonus--1-.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
+   "categories": [
+    "Finanzen"
+   ],
+   "published": "2026-12-17T18:15:00+00:00",
+   "inGroup": false,
+   "source": "schnaeppchenfuchs",
+   "snippet": "easybank Kreditkarte mit 50€ Startbonus0€ Jahresgebühr | weltweit gebührenfrei bezahlen & Bargeld abheben | Apple Pay & Google PayStartbonus ab 200€ Umsatz in den ersten 4 Wochen ✨Kreditkartenvergleich » Die besten Kreditkarten ohne Jahresgebühr, Prepaid- und Premium-KartenAchtun",
+   "price": 50.0,
+   "firstSeen": "2026-12-17T22:43:41+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 8,
+    "preisfehler": 2,
+    "lokal": 0
+   },
+   "score": 18,
+   "resaleFactor": 0.0,
+   "resale": null
   },
   {
    "id": "2895521",
    "title": "Preisfehler Lokal? Medjool Datteln 500g (Knuspr Xtra Deal)",
    "link": "https://www.mydealz.de/deals/preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521",
    "merchant": "Knuspr",
-   "image": "https://static.mydealz.de/threads/raw/ierKo/2895521_1/re/300x300/qt/60/2895521_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/ierKo/2895521_1/re/150x150/qt/55/2895521_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -252,7 +386,7 @@
    "normalPrice": 6.29,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:37+00:00",
    "temperature": 317,
    "expired": true,
@@ -272,14 +406,15 @@
     "value": 1.89,
     "profit": -6.03,
     "roi": -314.2
-   }
+   },
+   "source": "mydealz"
   },
   {
    "id": "2895674",
    "title": "[Preisfehler] Meta Adventurer (Classic Tortoise / Braun) ohne Tarif für 125,99 € inkl. Versand (eff. 110,99 € mit TopCashback)",
    "link": "https://www.mydealz.de/deals/preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674",
    "merchant": "o2",
-   "image": "https://static.mydealz.de/threads/raw/dU9xg/2895674_1/re/300x300/qt/60/2895674_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/dU9xg/2895674_1/re/150x150/qt/55/2895674_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -288,7 +423,7 @@
    "snippet": "125,99€ - o2 \n \n Bei o2 gibt es die Meta Adventurer Smart Glasses (Classic Tortoise / Braun) aktuell ohne Mobilfunktarif für 119,00 € zzgl. 6,99 € Versand = 125,99 € – allem Anschein nach ein Preisfehler (regulärer o2-Ratenpreis lag zuletzt bei 309,00 €, Preisvergleich startet be",
    "price": 125.99,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:33+00:00",
    "normalPrice": 215.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -306,15 +441,20 @@
     "lokal": 0
    },
    "score": 13,
-   "resaleFactor": 0.0,
-   "resale": null
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 150.5,
+    "profit": 18.51,
+    "roi": 14.7
+   },
+   "source": "mydealz"
   },
   {
    "id": "2895072",
    "title": "Preisfehler Kaufland 6x1,25 Coca Cola Mezzo Mix Zero Lokal Berlin? Entspricht 0,11€/Liter",
    "link": "https://www.mydealz.de/deals/preisfehler-kaufland-6x125-coca-cola-mezzo-mix-zero-2895072?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-kaufland-6x125-coca-cola-mezzo-mix-zero-2895072",
    "merchant": "Kaufland",
-   "image": "https://static.mydealz.de/threads/raw/zEBVL/2895072_1/re/300x300/qt/60/2895072_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/zEBVL/2895072_1/re/150x150/qt/55/2895072_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -323,7 +463,7 @@
    "snippet": "0,79€ - Kaufland \n \nIm Kaufland in den Neukölln Arkaden gibt es gerade einen Sechserträger. Coca-Cola verschiedene Sorten für 0,79 € zuzüglich Pfand für sechs Flaschen.\nFunktioniert mehrfach. Hab insgesamt 3 Träger geholt.\nFunktioniert bisher in mehreren Filialen in und um Berlin",
    "price": 0.79,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:39+00:00",
    "temperature": 722,
    "expired": true,
@@ -339,14 +479,15 @@
    },
    "score": 6,
    "resaleFactor": 0.3,
-   "resale": null
+   "resale": null,
+   "source": "mydealz"
   },
   {
    "id": "2896447",
    "title": "Zelesta Special Teddy Decke 2 für 1 Preisfehler / Größen Fehler",
    "link": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=zelesta-special-teddy-2-fur-1-preisfehler-2896447",
    "merchant": "Zelesta.de",
-   "image": "https://static.mydealz.de/threads/raw/szegm/2896447_1/re/300x300/qt/60/2896447_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/szegm/2896447_1/re/150x150/qt/55/2896447_1.jpg",
    "categories": [
     "Home & Living"
    ],
@@ -355,7 +496,7 @@
    "snippet": "79,95€ - Zelesta.de \n \nDer Preisfehler bezieht sich auf die verschiedenen Größen der Decken. \n\nHier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm.\n\nAnsonsten handelt es sich hier um Decken mit integriertem Bezug. Ich selbst habe noch keine Erfahrung gemach",
    "price": 79.95,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-17T22:12:26+00:00",
+   "lastSeen": "2026-12-17T22:43:41+00:00",
    "pageChecked": "2026-12-17T22:12:31+00:00",
    "temperature": -276,
    "expired": false,
@@ -371,7 +512,8 @@
    },
    "score": 1,
    "resaleFactor": 0.6,
-   "resale": null
+   "resale": null,
+   "source": "mydealz"
   }
  ]
 }
