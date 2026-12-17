@@ -25,12 +25,14 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_MIN_SCORE: ${{ vars.NTFY_MIN_SCORE || '70' }}
+          DEBUG_DUMP: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python scripts/fetch_deals.py
       - name: Ergebnis speichern
         run: |
           git config user.name "preisfehler-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data/deals.json
+          [ -d debug ] && git add debug || true
           if ! git diff --cached --quiet; then
             git commit -m "Deals aktualisiert"
             git pull --rebase && git push

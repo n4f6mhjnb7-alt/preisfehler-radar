@@ -34,10 +34,12 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data" / "deals.json"
 
 # (URL, alle_übernehmen) – bei False wird nach Preisfehler-Stichworten gefiltert
+# (URL-Kandidaten, alle_übernehmen) – der erste Kandidat, der antwortet, wird genutzt
 FEEDS = [
-    ("https://www.mydealz.de/rss/gruppe/preisfehler", True),
-    ("https://www.mydealz.de/rss/neu", False),
-    ("https://www.mydealz.de/rss/hot", False),
+    (["https://www.mydealz.de/rss/gruppe/preisfehler"], True),
+    (["https://www.mydealz.de/rss/new", "https://www.mydealz.de/rss/alle",
+      "https://www.mydealz.de/rss/neu", "https://www.mydealz.de/rss"], False),
+    (["https://www.mydealz.de/rss/hot"], False),
 ]
 KEYWORDS = re.compile(
     r"preis\s*-?\s*fehler|preisfehler|price\s*error|fehlerpreis|preis\s*-?\s*bug|"
@@ -66,16 +68,21 @@ SHIPPING_COST = 6.0  # typische Versandkosten privat (DHL/Hermes Paket)
 
 
 # ----------------------------------------------------------------- Helpers
-def http_get(url: str, timeout: int = 20) -> str | None:
+def http_get(url: str, timeout: int = 20, tries: int = 3) -> str | None:
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept": "application/rss+xml, application/xml, text/html;q=0.9, */*;q=0.5",
         "Accept-Language": "de-DE,de;q=0.9",
     })
-    for attempt in range(3):
+    for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as e:
+            print(f"  ! {url}: HTTP {e.code}", file=sys.stderr)
+            if e.code in (404, 410, 403):
+                return None  # dauerhaft – nicht erneut versuchen
+            time.sleep(2 * (attempt + 1))
         except (urllib.error.URLError, TimeoutError) as e:
             print(f"  ! {url}: {e} (Versuch {attempt + 1})", file=sys.stderr)
             time.sleep(2 * (attempt + 1))
@@ -104,17 +111,20 @@ def parse_price(text: str | None) -> float | None:
 
 
 EURO = r"(\d{1,3}(?:[.\s]\d{3})*(?:,\d{1,2})?|\d+(?:[.,]\d{1,2})?)\s*(?:€|eur|euro)?"
+# Für Vergleichspreise im Text muss ein Euro-Zeichen dabeistehen (sonst matcht z. B. "330 ml")
+EURO_REQ = r"(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?|\d+(?:[.,]\d{1,2})?)\s*(?:€|eur\b|euro\b)"
 NORMAL_PATTERNS = [
-    rf"statt\s*(?:ca\.?\s*)?{EURO}",
-    rf"uvp[:\s]*(?:von\s*)?{EURO}",
-    rf"vergleichspreis[^\d]{{0,40}}{EURO}",
-    rf"\bpvg[^\d]{{0,25}}{EURO}",
-    rf"idealo[^\d]{{0,30}}{EURO}",
-    rf"geizhals[^\d]{{0,30}}{EURO}",
-    rf"sonst\s*(?:ca\.?\s*)?{EURO}",
-    rf"normal(?:erweise|preis)?[^\d]{{0,20}}{EURO}",
-    rf"regulär[^\d]{{0,20}}{EURO}",
-    rf"günstigster\s+(?:preis|vergleichspreis)[^\d]{{0,30}}{EURO}",
+    rf"statt\s*(?:ca\.?\s*)?{EURO_REQ}",
+    rf"\buvp[^\d]{{0,15}}{EURO_REQ}",
+    rf"vergleichspreis[^\d]{{0,40}}{EURO_REQ}",
+    rf"\bpvg[^\d]{{0,25}}{EURO_REQ}",
+    rf"idealo[^\d]{{0,30}}{EURO_REQ}",
+    rf"geizhals[^\d]{{0,30}}{EURO_REQ}",
+    rf"\bsonst[^\d]{{0,25}}{EURO_REQ}",
+    rf"\bnormal(?:erweise|preis)?[^\d]{{0,25}}{EURO_REQ}",
+    rf"\bregulär[^\d]{{0,20}}{EURO_REQ}",
+    rf"günstigster\s+(?:preis|vergleichspreis)[^\d]{{0,30}}{EURO_REQ}",
+    rf"(?:reduziert\s+)?von\s*{EURO_REQ}\s*auf",
 ]
 
 
@@ -123,7 +133,7 @@ def find_normal_price(text: str, price: float | None) -> float | None:
     for p in NORMAL_PATTERNS:
         for m in re.finditer(p, text, re.I):
             v = parse_price(m.group(1))
-            if v and (price is None or v > price) and v < 100000:
+            if v and (price is None or v > price) and v < 100000 and (not price or v <= price * 80):
                 found.append(v)
     if not found:
         return None
@@ -201,12 +211,26 @@ def enrich_from_page(d: dict) -> None:
     if not page:
         return
 
+    # Auf der Seite stehen auch andere Deals (Empfehlungen). Darum nur Werte nehmen,
+    # die am nächsten an "threadId": <unsere ID> stehen.
+    anchors = [m.start() for m in re.finditer(rf'"threadId"\s*:\s*"?{re.escape(d["id"])}\b', page)]
+    if not anchors:
+        d["pageChecked"] = now_iso()
+        return
+    a = anchors[0]
+    win_lo, win_hi = max(0, a - 2500), a + 4000
+    window = page[win_lo:win_hi]
+
     def num(key):
-        m = re.search(rf'"{key}"\s*:\s*"?(-?\d+(?:\.\d+)?)', page)
-        return float(m.group(1)) if m else None
+        best = None
+        for m in re.finditer(rf'"{key}"\s*:\s*"?(-?\d+(?:\.\d+)?)', window):
+            dist = abs(win_lo + m.start() - a)
+            if best is None or dist < best[0]:
+                best = (dist, float(m.group(1)))
+        return best[1] if best else None
 
     nb = num("nextBestPrice")
-    if nb and nb > 0 and (d.get("price") is None or nb > d["price"]):
+    if nb and nb > 0 and (d.get("price") is None or d["price"] < nb <= max(d["price"], 1) * 80):
         d["normalPrice"] = nb
         d["normalPriceSource"] = "mydealz-Vergleichspreis"
     pr = num("price")
@@ -215,7 +239,7 @@ def enrich_from_page(d: dict) -> None:
     t = num("temperature")
     if t is not None:
         d["temperature"] = round(t)
-    if re.search(r'"isExpired"\s*:\s*true', page):
+    if re.search(r'"isExpired"\s*:\s*true', window):
         d["expired"] = True
     if not d.get("image"):
         m = re.search(r'<meta property="og:image" content="([^"]+)"', page)
@@ -337,17 +361,25 @@ def main() -> int:
     old = {}
     if OUT.exists():
         try:
-            old = {d["id"]: d for d in json.loads(OUT.read_text("utf-8")).get("deals", [])}
+            prev_file = json.loads(OUT.read_text("utf-8"))
+            if not prev_file.get("sample"):
+                old = {d["id"]: d for d in prev_file.get("deals", [])
+                       if "beispiel-" not in d.get("link", "")}
         except (json.JSONDecodeError, KeyError):
             old = {}
 
     fresh: dict[str, dict] = {}
     feed_status = []
-    for url, take_all in FEEDS:
-        print(f"→ {url}")
-        txt = http_get(url)
+    for candidates, take_all in FEEDS:
+        txt, url = None, candidates[0]
+        for url in candidates:
+            print(f"→ {url}")
+            txt = http_get(url, tries=2)
+            if txt and "<item" in txt:
+                break
+            txt = None
         if not txt:
-            feed_status.append({"url": url, "ok": False})
+            feed_status.append({"url": candidates[0], "ok": False})
             continue
         items = parse_feed(txt)
         feed_status.append({"url": url, "ok": True, "items": len(items)})
@@ -401,14 +433,15 @@ def main() -> int:
 
     # Deal-Seiten nachladen: neue zuerst, dann junge Deals für Temperatur-Update
     queue = sorted(
-        (d for d in merged.values() if hours_since(d.get("published") or d.get("firstSeen")) < 48),
-        key=lambda d: (d["id"] not in new_ids, hours_since(d.get("pageChecked")) * -1),
+        (d for d in merged.values()
+         if not d.get("pageChecked") or hours_since(d.get("published") or d.get("firstSeen")) < 48),
+        key=lambda d: (bool(d.get("pageChecked")), d["id"] not in new_ids, -hours_since(d.get("pageChecked"))),
     )
     fetched = 0
     for d in queue:
         if fetched >= MAX_PAGE_FETCHES:
             break
-        if d["id"] not in new_ids and hours_since(d.get("pageChecked")) < 0.9:
+        if d.get("pageChecked") and hours_since(d.get("pageChecked")) < 0.9:
             continue
         enrich_from_page(d)
         fetched += 1
@@ -424,6 +457,19 @@ def main() -> int:
     for d in deals:
         if d["id"] in new_ids and d["score"] >= threshold and not d.get("expired") and old:
             push_ntfy(d)
+
+    if os.environ.get("DEBUG_DUMP") and merged:
+        probe = next(iter(merged.values()))
+        page = http_get(probe["link"]) or ""
+        i = page.find('"threadId"')
+        snippets = {k: [page[max(0, m.start() - 80):m.start() + 120] for m in re.finditer(f'"{k}"', page)][:3]
+                    for k in ("threadId", "nextBestPrice", "temperature", "price", "isExpired")}
+        dbg = ROOT / "debug"
+        dbg.mkdir(exist_ok=True)
+        (dbg / "page.json").write_text(json.dumps({"link": probe["link"], "len": len(page),
+                                                   "snippets": snippets}, ensure_ascii=False, indent=1), "utf-8")
+        feed = http_get(FEEDS[0][0][0]) or ""
+        (dbg / "feed_item.xml").write_text(feed[:600] + "\n...\n" + feed[feed.find("<item"):feed.find("</item>") + 7], "utf-8")
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
