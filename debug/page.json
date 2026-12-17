@@ -1,0 +1,29 @@
+{
+ "link": "https://www.mydealz.de/deals/preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846",
+ "len": 59089,
+ "snippets": {
+  "threadId": [
+   "d=\"main\" class=\"flex--expand-v width--all-12 bg--off \" data-t='page' data-t-d='{\"threadId\":2893846}'><div id=\"affiliateDisclosurePortal\"><div class=\"color--bg-NeutralSecondary space--v-1 space--h-2\"><",
+   "s\":{\"theming\":null,\"banners\":null},\"widgets\":{\"relatedDealsWidget\":{\"threads\":[{\"threadId\":\"2895972\",\"type\":\"Deal\",\"title\":\"(Citti M\\u00e4rkte) Coca Cola Kasten 24x0,2l Glasflasche f\\u00fcr 10.99\\u20a",
+   "l-glasflasche-fur-1099eur-auch-fantaspritemezzo-mix-etc-2895972\",\"nsfw\":false},{\"threadId\":\"2894690\",\"type\":\"Deal\",\"title\":\"[Kaufland] Coca-Cola, Fanta, Sprite, Mezzo Mix & Lift f\\u00fcr 0,79 \\u20ac j"
+  ],
+  "nextBestPrice": [
+   "\"price\":10.99,\"isIndexed\":true,\"displayPrice\":\"10,99\\u20ac\",\"discountType\":null,\"nextBestPrice\":18.49,\"displayNextBestPrice\":\"18,49\\u20ac\",\"priceDiscount\":41,\"temperature\":237.31,\"percentage\":0,\"tempe",
+   "\",\"price\":0.79,\"isIndexed\":true,\"displayPrice\":\"0,79\\u20ac\",\"discountType\":null,\"nextBestPrice\":null,\"displayNextBestPrice\":\"\",\"priceDiscount\":null,\"temperature\":170.43,\"percentage\":0,\"temperatureLeve",
+   "\",\"price\":0.79,\"isIndexed\":true,\"displayPrice\":\"0,79\\u20ac\",\"discountType\":null,\"nextBestPrice\":1.49,\"displayNextBestPrice\":\"1,49\\u20ac\",\"priceDiscount\":47,\"temperature\":139.03,\"percentage\":0,\"tempera"
+  ],
+  "temperature": [
+   "l,\"nextBestPrice\":18.49,\"displayNextBestPrice\":\"18,49\\u20ac\",\"priceDiscount\":41,\"temperature\":237.31,\"percentage\":0,\"temperatureLevel\":\"Hot3\",\"isBacklinksFeatureApplied\":false,\"isExcludedFromAds\":fals",
+   "tType\":null,\"nextBestPrice\":null,\"displayNextBestPrice\":\"\",\"priceDiscount\":null,\"temperature\":170.43,\"percentage\":0,\"temperatureLevel\":\"Hot2\",\"isBacklinksFeatureApplied\":false,\"isExcludedFromAds\":fals",
+   "ull,\"nextBestPrice\":1.49,\"displayNextBestPrice\":\"1,49\\u20ac\",\"priceDiscount\":47,\"temperature\":139.03,\"percentage\":0,\"temperatureLevel\":\"Hot2\",\"isBacklinksFeatureApplied\":false,\"isExcludedFromAds\":fals"
+  ],
+  "price": [
+   "-coca-cola-kasten-24x02l-glasflasche-fur-1099eur-auch-fantaspritemezzo-mix-etc\",\"price\":10.99,\"isIndexed\":true,\"displayPrice\":\"10,99\\u20ac\",\"discountType\":null,\"nextBestPrice\":18.49,\"displayNextBestPr",
+   "leSlug\":\"kaufland-coca-cola-fanta-sprite-mezzo-mix-lift-fur-079-eur-je-flasche\",\"price\":0.79,\"isIndexed\":true,\"displayPrice\":\"0,79\\u20ac\",\"discountType\":null,\"nextBestPrice\":null,\"displayNextBestPrice",
+   "e-269-pesto-169-meggle-butter-099-barilla-069-coca-cola-mischkiste-999-melitta\",\"price\":0.79,\"isIndexed\":true,\"displayPrice\":\"0,79\\u20ac\",\"discountType\":null,\"nextBestPrice\":1.49,\"displayNextBestPrice"
+  ],
+  "isExpired": [
+   "\"mainImage\":{\"path\":\"threads\\/raw\\/ERIbW\",\"name\":\"2893846_1\"},\"commentCount\":48,\"isExpired\":true,\"threadExpiryBanners\":{\"group\":{\"url\":\"https:\\/\\/www.mydealz.de\\/gruppe\\/coca-cola\",\"group\":\"Coca-Cola\""
+  ]
+ }
+}

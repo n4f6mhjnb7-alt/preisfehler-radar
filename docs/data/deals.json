@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:04:52+00:00",
+ "updated": "2026-12-17T22:07:30+00:00",
  "feeds": [
   {
    "url": "https://www.mydealz.de/rss/gruppe/preisfehler",
@@ -7,8 +7,9 @@
    "items": 30
   },
   {
-   "url": "https://www.mydealz.de/rss/neu",
-   "ok": false
+   "url": "https://www.mydealz.de/rss/new",
+   "ok": true,
+   "items": 30
   },
   {
    "url": "https://www.mydealz.de/rss/hot",
@@ -17,15 +18,6 @@
   }
  ],
  "newIds": [
-  "2897187",
-  "2896731",
-  "2896447",
-  "2895674",
-  "2895544",
-  "2895521",
-  "2895072",
-  "2894592",
-  "2893846",
   "2892981",
   "2891522",
   "2891476",
@@ -64,7 +56,7 @@
    "normalPrice": 930.0,
    "normalPriceSource": "aus Dealtext",
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "discount": 99.9,
    "scoreParts": {
     "rabatt": 45,
@@ -75,107 +67,75 @@
    },
    "score": 70,
    "resaleFactor": 0.0,
-   "resale": null
+   "resale": null,
+   "pageChecked": "2026-12-17T22:07:21+00:00"
   },
   {
-   "id": "2412305",
-   "title": "LEGO Technic Bugatti 42083 Preisfehler",
-   "link": "https://www.mydealz.de/deals/beispiel-2412305",
+   "id": "2895544",
+   "title": "Lokal Kaufland Hamm Schulheft Preisfehler 1 Cent",
+   "link": "https://www.mydealz.de/deals/kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544",
    "merchant": "Kaufland",
-   "image": null,
+   "image": "https://static.mydealz.de/threads/raw/CbzCN/2895544_1/re/150x150/qt/55/2895544_1.jpg",
    "categories": [
-    "Spielzeug",
-    "LEGO"
+    "Family & Kids"
    ],
-   "published": "2026-12-17T20:15:01+00:00",
-   "firstSeen": "2026-12-17T20:15:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "published": "2026-12-14T19:02:43+00:00",
    "inGroup": true,
-   "price": 129,
-   "normalPrice": 349,
-   "normalPriceSource": "Beispieldaten",
-   "temperature": 65,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 63.0,
+   "snippet": "0,01€ - Kaufland \n \nIm Kaufland Hamm gibt es Schulheft reduziert von 0,69€ auf 0,14 bzw 0,09 Euro pro Heft. \negal ob A4 oder A5 \n\nAn der Kasse zahlt ihr nur 1 Cent 0,01 Euro pro Heft \n\nEs waren noch viele da. \n\nVielleicht in anderen Filialen verfügbar",
+   "price": 0.01,
+   "firstSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "discount": 98.6,
    "scoreParts": {
-    "rabatt": 30,
-    "ersparnis": 12,
-    "community": 7,
-    "frische": 9,
+    "rabatt": 45,
+    "ersparnis": 0,
+    "community": 0,
+    "frische": 0,
     "preisfehler": 10
    },
-   "score": 68,
-   "resaleFactor": 0.8,
+   "score": 55,
+   "resaleFactor": 0.6,
    "resale": {
-    "value": 279.2,
-    "profit": 144.2,
-    "roi": 111.8
-   }
+    "value": 0.41,
+    "profit": -5.6,
+    "roi": -55960.0
+   },
+   "normalPrice": 0.69,
+   "normalPriceSource": "aus Dealtext"
   },
   {
-   "id": "2412308",
-   "title": "Netflix Geschenkkarte 50€ für 25€",
-   "link": "https://www.mydealz.de/deals/beispiel-2412308",
-   "merchant": "Rewe",
-   "image": null,
+   "id": "2895521",
+   "title": "Preisfehler Lokal? Medjool Datteln 500g (Knuspr Xtra Deal)",
+   "link": "https://www.mydealz.de/deals/preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521",
+   "merchant": "Knuspr",
+   "image": "https://static.mydealz.de/threads/raw/ierKo/2895521_1/re/150x150/qt/55/2895521_1.jpg",
    "categories": [
-    "Gutscheine"
+    "Lebensmittel & Haushalt"
    ],
-   "published": "2026-12-17T01:27:01+00:00",
-   "firstSeen": "2026-12-17T01:27:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "published": "2026-12-14T18:18:44+00:00",
    "inGroup": true,
-   "price": 25,
-   "normalPrice": 50,
-   "normalPriceSource": "Beispieldaten",
-   "temperature": 140,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 50.0,
+   "snippet": "1,92€ - Knuspr \n \nLokaler Preisfehler? Die Datteln bestelle ich sonst immer für 6,29€. \n\nVersandkosten kommen falls kein Knuspr Xtra vorhanden ist noch hinzu.\nLokal? Berlin? Verfügbarkeit je nach Standort \n\n\n• Medjool-Datteln\n• Aus biologischem Anbau\n• Mit Stein\n• Enthalten Balla",
+   "price": 1.92,
+   "firstSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "discount": 69.5,
    "scoreParts": {
-    "rabatt": 21,
-    "ersparnis": 7,
-    "community": 10,
-    "frische": 4,
+    "rabatt": 34,
+    "ersparnis": 3,
+    "community": 0,
+    "frische": 0,
     "preisfehler": 10
    },
-   "score": 52,
-   "resaleFactor": 0.0,
-   "resale": null
-  },
-  {
-   "id": "2412306",
-   "title": "Adidas Ultraboost Preisfehler alle Größen",
-   "link": "https://www.mydealz.de/deals/beispiel-2412306",
-   "merchant": "Adidas",
-   "image": null,
-   "categories": [
-    "Mode",
-    "Schuhe"
-   ],
-   "published": "2026-12-17T07:27:01+00:00",
-   "firstSeen": "2026-12-17T07:27:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": true,
-   "price": 34.95,
-   "normalPrice": 59.95,
-   "normalPriceSource": "Beispieldaten",
-   "temperature": 210,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 41.7,
-   "scoreParts": {
-    "rabatt": 15,
-    "ersparnis": 7,
-    "community": 12,
-    "frische": 5,
-    "preisfehler": 10
-   },
-   "score": 49,
-   "resaleFactor": 0.45,
+   "score": 47,
+   "resaleFactor": 0.6,
    "resale": {
-    "value": 26.98,
-    "profit": -13.97,
-    "roi": -40.0
-   }
+    "value": 3.77,
+    "profit": -4.15,
+    "roi": -215.9
+   },
+   "normalPrice": 6.29,
+   "normalPriceSource": "aus Dealtext",
+   "pageChecked": "2026-12-17T22:07:27+00:00"
   },
   {
    "id": "2896447",
@@ -191,7 +151,7 @@
    "snippet": "79,95€ - Zelesta.de \n \nDer Preisfehler bezieht sich auf die verschiedenen Größen der Decken. \n\nHier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm.\n\nAnsonsten handelt es sich hier um Decken mit integriertem Bezug. Ich selbst habe noch keine Erfahrung gemach",
    "price": 79.95,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "temperature": 639,
    "pageChecked": "2026-12-17T22:03:52+00:00",
    "discount": null,
@@ -207,116 +167,6 @@
    "resale": null
   },
   {
-   "id": "2412303",
-   "title": "Apple AirPods Pro 2 (USB-C) – Preisfehler",
-   "link": "https://www.mydealz.de/deals/beispiel-2412303",
-   "merchant": "Galeria",
-   "image": null,
-   "categories": [
-    "Elektronik",
-    "Apple"
-   ],
-   "published": "2026-12-17T16:27:01+00:00",
-   "firstSeen": "2026-12-17T16:27:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": true,
-   "price": 79,
-   "normalPrice": 1659.0,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 227,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 95.2,
-   "scoreParts": {
-    "rabatt": 45,
-    "ersparnis": 15,
-    "community": 12,
-    "frische": 8,
-    "preisfehler": 10
-   },
-   "score": 27,
-   "resaleFactor": 0.8,
-   "resale": {
-    "value": 1327.2,
-    "profit": 1242.2,
-    "roi": 1572.4
-   },
-   "expired": true,
-   "pageChecked": "2026-12-17T22:04:04+00:00"
-  },
-  {
-   "id": "2412302",
-   "title": "Bosch Professional Akkuschrauber GSR 18V Fehlerpreis",
-   "link": "https://www.mydealz.de/deals/beispiel-2412302",
-   "merchant": "Amazon",
-   "image": null,
-   "categories": [
-    "Heimwerken"
-   ],
-   "published": "2026-12-17T20:39:01+00:00",
-   "firstSeen": "2026-12-17T20:39:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": false,
-   "price": 29.99,
-   "normalPrice": 289.89,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 180,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 89.7,
-   "scoreParts": {
-    "rabatt": 45,
-    "ersparnis": 12,
-    "community": 11,
-    "frische": 9,
-    "preisfehler": 6
-   },
-   "score": 25,
-   "resaleFactor": 0.6,
-   "resale": {
-    "value": 173.93,
-    "profit": 137.94,
-    "roi": 460.0
-   },
-   "expired": true,
-   "pageChecked": "2026-12-17T22:04:01+00:00"
-  },
-  {
-   "id": "2412300",
-   "title": "[Preisfehler] Sony WH-1000XM5 Noise-Cancelling-Kopfhörer",
-   "link": "https://www.mydealz.de/deals/beispiel-2412300",
-   "merchant": "Otto",
-   "image": null,
-   "categories": [
-    "Elektronik",
-    "Kopfhörer"
-   ],
-   "published": "2026-12-17T21:09:01+00:00",
-   "firstSeen": "2026-12-17T21:09:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": true,
-   "price": 89,
-   "normalPrice": 259,
-   "normalPriceSource": "Beispieldaten",
-   "temperature": 187,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 65.6,
-   "scoreParts": {
-    "rabatt": 32,
-    "ersparnis": 11,
-    "community": 11,
-    "frische": 10,
-    "preisfehler": 10
-   },
-   "score": 22,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 181.3,
-    "profit": 86.3,
-    "roi": 97.0
-   },
-   "expired": true,
-   "pageChecked": "2026-12-17T22:03:54+00:00"
-  },
-  {
    "id": "2896731",
    "title": "Kattovit Gastro mit Pute + Reis Nassfutter für Katzen 12 x 85g Preisfehler Amazon",
    "link": "https://www.mydealz.de/deals/kattovit-gastro-mit-pute-reis-nassfutter-fur-katzen-bei-gastritis-12-x-85g-2896731?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=kattovit-gastro-mit-pute-reis-nassfutter-fur-katzen-bei-gastritis-12-x-85g-2896731",
@@ -330,7 +180,7 @@
    "snippet": "0,89€ - Amazon \n \nGerade einen Preisfehler bei Amazon entdeckt, vllt kommt es ja an.\n\n12 Stück für den Preis unschlagbar Das Kattovit Gastro Nassfutter mit Pute und Reis ist bei Amazon für nur 0,89 Euro erhältlich. Es handelt sich um ein Diät-Alleinfuttermittel , das speziell für",
    "price": 0.89,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "normalPrice": 16.28,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 66,
@@ -353,43 +203,6 @@
    }
   },
   {
-   "id": "2412301",
-   "title": "PS5 Slim Digital Edition – Preisfehler bei MediaMarkt?",
-   "link": "https://www.mydealz.de/deals/beispiel-2412301",
-   "merchant": "MediaMarkt",
-   "image": null,
-   "categories": [
-    "Gaming",
-    "Konsole"
-   ],
-   "published": "2026-12-17T19:27:01+00:00",
-   "firstSeen": "2026-12-17T19:27:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": true,
-   "price": 199,
-   "normalPrice": 399,
-   "normalPriceSource": "Beispieldaten",
-   "temperature": 144,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 50.1,
-   "scoreParts": {
-    "rabatt": 21,
-    "ersparnis": 12,
-    "community": 10,
-    "frische": 9,
-    "preisfehler": 10
-   },
-   "score": 19,
-   "resaleFactor": 0.8,
-   "resale": {
-    "value": 319.2,
-    "profit": 114.2,
-    "roi": 57.4
-   },
-   "expired": true,
-   "pageChecked": "2026-12-17T22:03:59+00:00"
-  },
-  {
    "id": "2897187",
    "title": "[Expert Freudenstadt] Preisfehler: HISENSE 116UXQ RGB MiniLED TV 116 Zoll (293 cm), 4K UHD, HDR, Smart TV, Dolby Atmos, RGB MiniLED, 165 Hz",
    "link": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
@@ -403,7 +216,7 @@
    "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
    "price": 448.0,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "normalPrice": 549.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 1401,
@@ -439,7 +252,7 @@
    "snippet": "4,49€ - MediaMarkt \n \n Hallo zusammen,\nich möchte euch heute auf 2 Preisfehler aufmerksam machen. Sehr viele von euch haben beim Miele Duoflex Deal 2025 zugeschlagen. Heute bekommt ihr den Filter und die Softwalze zu einem super Preis inkl Versand für 4,49 euro (mymediamarkt). Fü",
    "price": 4.49,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
@@ -450,7 +263,8 @@
    },
    "score": 10,
    "resaleFactor": 0.6,
-   "resale": null
+   "resale": null,
+   "pageChecked": "2026-12-17T22:07:23+00:00"
   },
   {
    "id": "2895072",
@@ -466,7 +280,7 @@
    "snippet": "0,79€ - Kaufland \n \nIm Kaufland in den Neukölln Arkaden gibt es gerade einen Sechserträger. Coca-Cola verschiedene Sorten für 0,79 € zuzüglich Pfand für sechs Flaschen.\nFunktioniert mehrfach. Hab insgesamt 3 Träger geholt.\nFunktioniert bisher in mehreren Filialen in und um Berlin",
    "price": 0.79,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
@@ -477,61 +291,8 @@
    },
    "score": 10,
    "resaleFactor": 0.6,
-   "resale": null
-  },
-  {
-   "id": "2895521",
-   "title": "Preisfehler Lokal? Medjool Datteln 500g (Knuspr Xtra Deal)",
-   "link": "https://www.mydealz.de/deals/preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lokal-medjool-datteln-500g-knuspr-xtra-deal-2895521",
-   "merchant": "Knuspr",
-   "image": "https://static.mydealz.de/threads/raw/ierKo/2895521_1/re/150x150/qt/55/2895521_1.jpg",
-   "categories": [
-    "Lebensmittel & Haushalt"
-   ],
-   "published": "2026-12-14T18:18:44+00:00",
-   "inGroup": true,
-   "snippet": "1,92€ - Knuspr \n \nLokaler Preisfehler? Die Datteln bestelle ich sonst immer für 6,29€. \n\nVersandkosten kommen falls kein Knuspr Xtra vorhanden ist noch hinzu.\nLokal? Berlin? Verfügbarkeit je nach Standort \n\n\n• Medjool-Datteln\n• Aus biologischem Anbau\n• Mit Stein\n• Enthalten Balla",
-   "price": 1.92,
-   "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 0,
-    "frische": 0,
-    "preisfehler": 10
-   },
-   "score": 10,
-   "resaleFactor": 0.6,
-   "resale": null
-  },
-  {
-   "id": "2895544",
-   "title": "Lokal Kaufland Hamm Schulheft Preisfehler 1 Cent",
-   "link": "https://www.mydealz.de/deals/kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544",
-   "merchant": "Kaufland",
-   "image": "https://static.mydealz.de/threads/raw/CbzCN/2895544_1/re/150x150/qt/55/2895544_1.jpg",
-   "categories": [
-    "Family & Kids"
-   ],
-   "published": "2026-12-14T19:02:43+00:00",
-   "inGroup": true,
-   "snippet": "0,01€ - Kaufland \n \nIm Kaufland Hamm gibt es Schulheft reduziert von 0,69€ auf 0,14 bzw 0,09 Euro pro Heft. \negal ob A4 oder A5 \n\nAn der Kasse zahlt ihr nur 1 Cent 0,01 Euro pro Heft \n\nEs waren noch viele da. \n\nVielleicht in anderen Filialen verfügbar",
-   "price": 0.01,
-   "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 0,
-    "frische": 0,
-    "preisfehler": 10
-   },
-   "score": 10,
-   "resaleFactor": 0.6,
-   "resale": null
+   "resale": null,
+   "pageChecked": "2026-12-17T22:07:25+00:00"
   },
   {
    "id": "2895674",
@@ -547,7 +308,7 @@
    "snippet": "125,99€ - o2 \n \n Bei o2 gibt es die Meta Adventurer Smart Glasses (Classic Tortoise / Braun) aktuell ohne Mobilfunktarif für 119,00 € zzgl. 6,99 € Versand = 125,99 € – allem Anschein nach ein Preisfehler (regulärer o2-Ratenpreis lag zuletzt bei 309,00 €, Preisvergleich startet be",
    "price": 125.99,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:06:33+00:00",
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
@@ -559,80 +320,6 @@
    "score": 10,
    "resaleFactor": 0.7,
    "resale": null
-  },
-  {
-   "id": "2412304",
-   "title": "De'Longhi Kaffeevollautomat Magnifica – Preisfehler 99€",
-   "link": "https://www.mydealz.de/deals/beispiel-2412304",
-   "merchant": "Lidl",
-   "image": null,
-   "categories": [
-    "Haushalt",
-    "Küche"
-   ],
-   "published": "2026-12-17T12:27:01+00:00",
-   "firstSeen": "2026-12-17T12:27:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": true,
-   "price": 99,
-   "normalPrice": 119.99,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 170,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 17.5,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 7,
-    "community": 11,
-    "frische": 7,
-    "preisfehler": 10
-   },
-   "score": 10,
-   "resaleFactor": 0.6,
-   "resale": {
-    "value": 71.99,
-    "profit": -33.01,
-    "roi": -33.3
-   },
-   "expired": true,
-   "pageChecked": "2026-12-17T22:03:57+00:00"
-  },
-  {
-   "id": "2412307",
-   "title": "Samsung 65\" QLED TV – angeblicher Preisfehler",
-   "link": "https://www.mydealz.de/deals/beispiel-2412307",
-   "merchant": "Otto",
-   "image": null,
-   "categories": [
-    "Elektronik",
-    "TV"
-   ],
-   "published": "2026-12-16T23:27:01+00:00",
-   "firstSeen": "2026-12-16T23:27:01+00:00",
-   "lastSeen": "2026-12-17T21:27:01+00:00",
-   "inGroup": true,
-   "price": 549,
-   "normalPrice": 649,
-   "normalPriceSource": "Beispieldaten",
-   "temperature": 66,
-   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
-   "discount": 15.4,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 10,
-    "community": 7,
-    "frische": 3,
-    "preisfehler": 10
-   },
-   "score": 9,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 454.3,
-    "profit": -100.7,
-    "roi": -18.3
-   },
-   "expired": true,
-   "pageChecked": "2026-12-17T22:04:50+00:00"
   }
  ]
 }
