@@ -54,7 +54,7 @@ MAX_PAGE_FETCHES = int(os.environ.get("MAX_PAGE_FETCHES", "25"))
 # (neu/originalverpackt, privat, nach Abzug von Verhandlungsspielraum)
 RESALE_FACTORS = [
     # Reihenfolge zählt: der erste Treffer gewinnt
-    (r"gutschein|freebie|dienstleistung|reise|urlaub|(?<!ohne )(?:vertrag|tarif)|\\babo\\b|"
+    (r"gutschein|freebie|dienstleistung|reise|urlaub|(?<!ohne )(?:vertrag|tarif)|\babo\b|"
      r"streaming|software|kino|versicherung|finanz", 0.0),
     (r"lebensmittel|drogerie|getränke|essen|gesundheit", 0.30),
     (r"smartphone|handy|iphone|tablet|ipad|konsole|playstation|ps5|xbox|nintendo|switch|"
