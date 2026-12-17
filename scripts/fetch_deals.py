@@ -235,7 +235,7 @@ SHOPS = ["Amazon", "MediaMarkt", "Saturn", "Otto", "Lidl", "Aldi", "Kaufland", "
 
 def guess_merchant(title: str) -> str | None:
     m = re.match(r"\s*[\[(]([^\])]{2,30})[\])]", title)
-    if m:
+    if m and not KEYWORDS.search(m.group(1)) and not re.search(r"lokal|update|info", m.group(1), re.I):
         return m.group(1).strip()
     for shop in SHOPS:
         if re.search(rf"\b{re.escape(shop)}\b", title, re.I):
@@ -466,7 +466,9 @@ def main() -> int:
         feed_status.append({"source": source, "url": url, "ok": True, "items": len(items)})
         for it in items:
             text = f"{it.get('title', '')} {strip_html(it.get('description', ''))}"
-            if not take_all and not KEYWORDS.search(text):
+            # Blogs: Stichwort muss im Titel stehen (im Text steht oft Werbung/Newsletter)
+            hay = text if source == "mydealz" else it.get("title", "")
+            if not take_all and not KEYWORDS.search(hay):
                 continue
             did = deal_id(it["link"], it.get("guid"), source)
             d = fresh.get(did) or {}

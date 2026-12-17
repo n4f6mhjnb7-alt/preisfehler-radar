@@ -243,7 +243,7 @@
    "score": 20,
    "resaleFactor": 0.0,
    "resale": null,
-   "merchant": "Preisfehler",
+   "merchant": null,
    "source": "mydealz"
   },
   {
@@ -284,91 +284,6 @@
     "roi": -167.4
    },
    "source": "mydealz"
-  },
-  {
-   "id": "schnaeppchenfuchs-fb8e8ba2c0",
-   "title": "Jetzt GRATIS 🛠️ Zeitschrift \"selber machen\" 3 Monate kostenlos",
-   "link": "https://schnaeppchenfuchs.com/angebote/selber-machen-gratis",
-   "image": "https://img-01.schnaeppchenfuchs.com/img/ed/0a/a3/DIY-Werkstatt-mit-Magazin-und-Gratis-Abo.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
-   "categories": [
-    "Zeitschriftenabos"
-   ],
-   "published": "2026-12-17T18:45:00+00:00",
-   "inGroup": false,
-   "source": "schnaeppchenfuchs",
-   "snippet": "Zeitschrift „selber machen“ 3 Monate GRATIS bei salenti.de (statt: 13€)3 Ausgaben kostenlos lesen | Bauen, Renovieren & DIY-Projekte | Inklusive Versandkosten ✨Im Testzeitraum jederzeit widerrufbar 🦊 Verpasst nie wieder einen Preisfehler! 💣 Exklusiv auf WhatsAppEinschätzung: Zeit",
-   "normalPrice": 13.35,
-   "normalPriceSource": "aus Dealtext",
-   "firstSeen": "2026-12-17T22:43:41+00:00",
-   "lastSeen": "2026-12-17T22:43:41+00:00",
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 8,
-    "frische": 9,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 19,
-   "resaleFactor": 0.6,
-   "resale": null
-  },
-  {
-   "id": "schnaeppchenfuchs-112d2a396f",
-   "title": "75€ BestChoice-Gutschein 🎁 ExpressVPN 28 Monate nur 2,49€ im Monat 🔒",
-   "link": "https://schnaeppchenfuchs.com/angebote/expressvpn-bonus",
-   "image": "https://img-01.schnaeppchenfuchs.com/img/a5/b8/68/ExpressVPN-mit-75----Gutscheinbonus.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
-   "categories": [
-    "Computer, Hardware & Zubehör"
-   ],
-   "published": "2026-12-17T19:15:00+00:00",
-   "inGroup": false,
-   "source": "schnaeppchenfuchs",
-   "snippet": "ExpressVPN 2-Jahres-Tarif mit 75€ BestChoice-Gutschein\r\n24 + 4 Monate im Basic-Tarif für 2,49€ im Monat (zzgl. MwSt., insgesamt 82,97€)\r\n75€ BestChoice-Gutschein vom Fuchs ✨\r\n\r\n🦊 Verpasst nie wieder einen Preisfehler! 💣 Exklusiv auf WhatsApp\r\n\r\n \r\n\r\n\r\nExpressVPN\r\nIhr wollt beim S",
-   "price": 2.49,
-   "firstSeen": "2026-12-17T22:43:41+00:00",
-   "lastSeen": "2026-12-17T22:43:41+00:00",
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 8,
-    "frische": 9,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 19,
-   "resaleFactor": 0.0,
-   "resale": null
-  },
-  {
-   "id": "schnaeppchenfuchs-0e9d41b808",
-   "title": "50€ Startbonus 💳 easybank Kreditkarte ohne Jahresgebühr – weltweit gebührenfrei bezahlen & abheben",
-   "link": "https://schnaeppchenfuchs.com/angebote/barclays-visa",
-   "image": "https://img-01.schnaeppchenfuchs.com/img/f5/a9/33/easybank-Kreditkarte-mit-50-----Startbonus--1-.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
-   "categories": [
-    "Finanzen"
-   ],
-   "published": "2026-12-17T18:15:00+00:00",
-   "inGroup": false,
-   "source": "schnaeppchenfuchs",
-   "snippet": "easybank Kreditkarte mit 50€ Startbonus0€ Jahresgebühr | weltweit gebührenfrei bezahlen & Bargeld abheben | Apple Pay & Google PayStartbonus ab 200€ Umsatz in den ersten 4 Wochen ✨Kreditkartenvergleich » Die besten Kreditkarten ohne Jahresgebühr, Prepaid- und Premium-KartenAchtun",
-   "price": 50.0,
-   "firstSeen": "2026-12-17T22:43:41+00:00",
-   "lastSeen": "2026-12-17T22:43:41+00:00",
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 8,
-    "frische": 8,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 18,
-   "resaleFactor": 0.0,
-   "resale": null
   },
   {
    "id": "2895521",
