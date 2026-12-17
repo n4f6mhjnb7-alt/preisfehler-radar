@@ -478,6 +478,11 @@ def main() -> int:
                     for k in ('"isExpired"', probe["id"] + "_1")}
         dbg = ROOT / "debug"
         dbg.mkdir(exist_ok=True)
+        (dbg / "page.html").write_text(page, "utf-8")
+        p2 = [x for x in merged.values() if x["id"] != probe["id"]]
+        if p2:
+            (dbg / "page2.html").write_text(http_get(p2[0]["link"]) or "", "utf-8")
+            (dbg / "page2_id.txt").write_text(p2[0]["id"], "utf-8")
         (dbg / "page.json").write_text(json.dumps({"link": probe["link"], "len": len(page),
                                                    "snippets": snippets}, ensure_ascii=False, indent=1), "utf-8")
         feed = http_get(FEEDS[0][0][0]) or ""
