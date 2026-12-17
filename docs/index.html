@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7641B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Preisfehler">
+<title>Preisfehler-Radar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="icons/logo.svg" alt="" class="logo" width="34" height="34">
+    <div>
+      <h1>Preisfehler<span>Radar</span></h1>
+      <p class="status" id="status">Lade …</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button class="icon-btn" id="refreshBtn" aria-label="Jetzt aktualisieren" title="Jetzt aktualisieren">
+      <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>
+    </button>
+    <button class="icon-btn" id="settingsBtn" aria-label="Einstellungen" title="Einstellungen">
+      <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+    </button>
+  </div>
+  <div class="progress"><div id="progressBar"></div></div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<nav class="chips" id="filters">
+  <button data-f="all" class="active">Alle</button>
+  <button data-f="top">🔥 Score ≥ 70</button>
+  <button data-f="resale">💰 Lohnt Weiterverkauf</button>
+  <button data-f="new">Neu</button>
+  <button data-f="fav">★ Gemerkt</button>
+</nav>
+<div class="sortbar">
+  <label>Sortieren
+    <select id="sort">
+      <option value="score">Score</option>
+      <option value="new">Neueste</option>
+      <option value="discount">Rabatt %</option>
+      <option value="profit">Gewinn €</option>
+      <option value="temp">Temperatur</option>
+    </select>
+  </label>
+  <input type="search" id="search" placeholder="Suchen …" aria-label="Deals durchsuchen">
+</div>
+
+<main id="list" class="list" aria-live="polite"></main>
+<p class="empty" id="empty" hidden>Gerade keine Preisfehler, die zu deinen Filtern passen. Der nächste Check läuft automatisch.</p>
+
+<footer class="foot">
+  Daten: öffentliche RSS-Feeds von mydealz.de · inoffizielles, privates Tool ohne Verbindung zu mydealz/Pepper.
+  Wiederverkaufswerte sind <b>Schätzungen</b>. <button class="link" id="howBtn">Wie wird bewertet?</button>
+</footer>
+
+<div class="toast" id="toast" hidden><span id="toastText"></span><button id="undoBtn">Rückgängig</button></div>
+
+<dialog id="settings" class="sheet">
+  <form method="dialog">
+    <h2>Einstellungen</h2>
+    <label>Verkaufen über
+      <select name="platform">
+        <option value="kleinanzeigen">Kleinanzeigen (keine Gebühr, Abholung/Versand)</option>
+        <option value="ebay_privat">eBay privat (keine Verkaufsgebühr)</option>
+        <option value="ebay_gewerbe">eBay gewerblich (~11 % + 0,35 €)</option>
+        <option value="rebuy">Ankaufportal (rebuy, Momox … ≈ 50 % vom Vergleichspreis, Versand gratis)</option>
+      </select>
+    </label>
+    <label>Versandkosten (€) <input name="shipping" type="number" min="0" step="0.5"></label>
+    <label>Wiederverkaufs-Faktor anpassen <input name="resaleAdj" type="range" min="-20" max="20" step="5">
+      <small id="adjLabel"></small></label>
+    <label>Min. Gewinn für „lohnt sich“ (€) <input name="minProfit" type="number" min="0" step="5"></label>
+    <label>Score-Schwelle für Benachrichtigung <input name="notifyScore" type="number" min="0" max="100" step="5"></label>
+    <label class="row"><input name="showExpired" type="checkbox"> Abgelaufene Deals anzeigen</label>
+    <label class="row"><input name="notify" type="checkbox"> Browser-Benachrichtigung bei neuem Top-Deal</label>
+    <div class="sheet-actions">
+      <button type="button" id="resetHidden" class="ghost">Ausgeblendete zurückholen (<span id="hiddenCount">0</span>)</button>
+      <button value="ok" class="primary">Fertig</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="how" class="sheet">
+  <form method="dialog">
+    <h2>So entsteht der Score (0–100)</h2>
+    <ul class="how">
+      <li><b>Rabatt – bis 45 P.</b> Preis vs. Vergleichspreis. Ab 20 % gibt es Punkte, 85 %+ bringt das Maximum.</li>
+      <li><b>Ersparnis in € – bis 15 P.</b> 10 € ≈ 5 P., 100 € ≈ 10 P., 1.000 € = 15 P.</li>
+      <li><b>Community – bis 20 P.</b> mydealz-Temperatur. Kalte (negative) Deals: −10 P.</li>
+      <li><b>Frische – bis 10 P.</b> Preisfehler sind schnell weg: unter 1 h volle Punkte, nach 48 h keine.</li>
+      <li><b>Preisfehler-Sicherheit – bis 10 P.</b> In der Gruppe „Preisfehler“ = 10, nur Stichwort im Titel = 6.</li>
+    </ul>
+    <p>Ohne bekannten Vergleichspreis ist bei 55 Punkten Schluss. Abgelaufene Deals behalten nur 30 % ihrer Punkte.</p>
+    <h3>Weiterverkauf</h3>
+    <p>Erzielbarer Preis = Vergleichspreis × Kategorie-Faktor (z. B. Konsolen/Apple 80 %, Elektronik 70 %, Haushalt 60 %, Mode 45 %, Gutscheine/Verträge 0 %). Davon gehen Kaufpreis, Versand und Plattform-Gebühren ab.</p>
+    <p class="warn">⚠️ Preisfehler-Bestellungen werden oft storniert. Wer regelmäßig mit Gewinnabsicht weiterverkauft, kann als gewerblich gelten (Gewerbe, Steuern, Gewährleistung).</p>
+    <div class="sheet-actions"><button value="ok" class="primary">Verstanden</button></div>
+  </form>
+</dialog>
+
+<template id="cardTpl">
+  <article class="card">
+    <div class="swipe-bg">Ausblenden</div>
+    <div class="card-inner">
+      <div class="thumb"><img loading="lazy" alt=""></div>
+      <div class="body">
+        <div class="meta">
+          <span class="temp"></span>
+          <span class="merchant"></span>
+          <span class="age"></span>
+          <span class="badge-new">NEU</span>
+          <span class="badge-exp">abgelaufen</span>
+        </div>
+        <h3 class="title"></h3>
+        <div class="prices">
+          <span class="price"></span>
+          <span class="normal"></span>
+          <span class="disc"></span>
+        </div>
+      </div>
+      <div class="score" title="Deal-Score">
+        <svg viewBox="0 0 36 36"><circle class="track" cx="18" cy="18" r="15.9"/><circle class="arc" cx="18" cy="18" r="15.9"/></svg>
+        <b></b><small></small>
+      </div>
+    </div>
+    <div class="resale"></div>
+    <div class="actions">
+      <a class="btn primary go" target="_blank" rel="noopener">Zum Deal ›</a>
+      <button class="btn fav" aria-label="Merken">☆</button>
+      <button class="btn info" aria-label="Details">i</button>
+      <button class="btn hide" aria-label="Ausblenden">✕</button>
+    </div>
+    <div class="details" hidden></div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+{
+ "updated": "2026-12-17T21:27:01+00:00",
+ "sample": true,
+ "feeds": [],
+ "newIds": [],
+ "deals": [
+  {
+   "id": "2412300",
+   "title": "[Preisfehler] Sony WH-1000XM5 Noise-Cancelling-Kopfhörer",
+   "link": "https://www.mydealz.de/deals/beispiel-2412300",
+   "merchant": "Otto",
+   "image": null,
+   "categories": [
+    "Elektronik",
+    "Kopfhörer"
+   ],
+   "published": "2026-12-17T21:09:01+00:00",
+   "firstSeen": "2026-12-17T21:09:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 89,
+   "normalPrice": 259,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 742,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 65.6,
+   "scoreParts": {
+    "rabatt": 32,
+    "ersparnis": 11,
+    "community": 18,
+    "frische": 10,
+    "preisfehler": 10
+   },
+   "score": 81,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 181.3,
+    "profit": 86.3,
+    "roi": 97.0
+   }
+  },
+  {
+   "id": "2412304",
+   "title": "De'Longhi Kaffeevollautomat Magnifica – Preisfehler 99€",
+   "link": "https://www.mydealz.de/deals/beispiel-2412304",
+   "merchant": "Lidl",
+   "image": null,
+   "categories": [
+    "Haushalt",
+    "Küche"
+   ],
+   "published": "2026-12-17T12:27:01+00:00",
+   "firstSeen": "2026-12-17T12:27:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 99,
+   "normalPrice": 329,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 388,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 69.9,
+   "scoreParts": {
+    "rabatt": 35,
+    "ersparnis": 12,
+    "community": 15,
+    "frische": 7,
+    "preisfehler": 10
+   },
+   "score": 79,
+   "resaleFactor": 0.6,
+   "resale": {
+    "value": 197.4,
+    "profit": 92.4,
+    "roi": 93.3
+   }
+  },
+  {
+   "id": "2412301",
+   "title": "PS5 Slim Digital Edition – Preisfehler bei MediaMarkt?",
+   "link": "https://www.mydealz.de/deals/beispiel-2412301",
+   "merchant": "MediaMarkt",
+   "image": null,
+   "categories": [
+    "Gaming",
+    "Konsole"
+   ],
+   "published": "2026-12-17T19:27:01+00:00",
+   "firstSeen": "2026-12-17T19:27:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 199,
+   "normalPrice": 399,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 1288,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 50.1,
+   "scoreParts": {
+    "rabatt": 21,
+    "ersparnis": 12,
+    "community": 20,
+    "frische": 9,
+    "preisfehler": 10
+   },
+   "score": 72,
+   "resaleFactor": 0.8,
+   "resale": {
+    "value": 319.2,
+    "profit": 114.2,
+    "roi": 57.4
+   }
+  },
+  {
+   "id": "2412302",
+   "title": "Bosch Professional Akkuschrauber GSR 18V Fehlerpreis",
+   "link": "https://www.mydealz.de/deals/beispiel-2412302",
+   "merchant": "Amazon",
+   "image": null,
+   "categories": [
+    "Heimwerken"
+   ],
+   "published": "2026-12-17T20:39:01+00:00",
+   "firstSeen": "2026-12-17T20:39:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": false,
+   "price": 29.99,
+   "normalPrice": 119,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 95,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 74.8,
+   "scoreParts": {
+    "rabatt": 38,
+    "ersparnis": 10,
+    "community": 8,
+    "frische": 10,
+    "preisfehler": 6
+   },
+   "score": 72,
+   "resaleFactor": 0.6,
+   "resale": {
+    "value": 71.4,
+    "profit": 35.41,
+    "roi": 118.1
+   }
+  },
+  {
+   "id": "2412303",
+   "title": "Apple AirPods Pro 2 (USB-C) – Preisfehler",
+   "link": "https://www.mydealz.de/deals/beispiel-2412303",
+   "merchant": "Galeria",
+   "image": null,
+   "categories": [
+    "Elektronik",
+    "Apple"
+   ],
+   "published": "2026-12-17T16:27:01+00:00",
+   "firstSeen": "2026-12-17T16:27:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 79,
+   "normalPrice": 189,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 512,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 58.2,
+   "scoreParts": {
+    "rabatt": 26,
+    "ersparnis": 10,
+    "community": 16,
+    "frische": 8,
+    "preisfehler": 10
+   },
+   "score": 70,
+   "resaleFactor": 0.8,
+   "resale": {
+    "value": 151.2,
+    "profit": 66.2,
+    "roi": 83.8
+   }
+  },
+  {
+   "id": "2412305",
+   "title": "LEGO Technic Bugatti 42083 Preisfehler",
+   "link": "https://www.mydealz.de/deals/beispiel-2412305",
+   "merchant": "Kaufland",
+   "image": null,
+   "categories": [
+    "Spielzeug",
+    "LEGO"
+   ],
+   "published": "2026-12-17T20:15:01+00:00",
+   "firstSeen": "2026-12-17T20:15:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 129,
+   "normalPrice": 349,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 65,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 63.0,
+   "scoreParts": {
+    "rabatt": 30,
+    "ersparnis": 12,
+    "community": 7,
+    "frische": 10,
+    "preisfehler": 10
+   },
+   "score": 69,
+   "resaleFactor": 0.8,
+   "resale": {
+    "value": 279.2,
+    "profit": 144.2,
+    "roi": 111.8
+   }
+  },
+  {
+   "id": "2412308",
+   "title": "Netflix Geschenkkarte 50€ für 25€",
+   "link": "https://www.mydealz.de/deals/beispiel-2412308",
+   "merchant": "Rewe",
+   "image": null,
+   "categories": [
+    "Gutscheine"
+   ],
+   "published": "2026-12-17T01:27:01+00:00",
+   "firstSeen": "2026-12-17T01:27:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 25,
+   "normalPrice": 50,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 140,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 50.0,
+   "scoreParts": {
+    "rabatt": 21,
+    "ersparnis": 7,
+    "community": 10,
+    "frische": 4,
+    "preisfehler": 10
+   },
+   "score": 52,
+   "resaleFactor": 0.0,
+   "resale": null
+  },
+  {
+   "id": "2412306",
+   "title": "Adidas Ultraboost Preisfehler alle Größen",
+   "link": "https://www.mydealz.de/deals/beispiel-2412306",
+   "merchant": "Adidas",
+   "image": null,
+   "categories": [
+    "Mode",
+    "Schuhe"
+   ],
+   "published": "2026-12-17T07:27:01+00:00",
+   "firstSeen": "2026-12-17T07:27:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 34.95,
+   "normalPrice": 59.95,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": 210,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 41.7,
+   "scoreParts": {
+    "rabatt": 15,
+    "ersparnis": 7,
+    "community": 12,
+    "frische": 6,
+    "preisfehler": 10
+   },
+   "score": 50,
+   "resaleFactor": 0.45,
+   "resale": {
+    "value": 26.98,
+    "profit": -13.97,
+    "roi": -40.0
+   }
+  },
+  {
+   "id": "2412307",
+   "title": "Samsung 65\" QLED TV – angeblicher Preisfehler",
+   "link": "https://www.mydealz.de/deals/beispiel-2412307",
+   "merchant": "Otto",
+   "image": null,
+   "categories": [
+    "Elektronik",
+    "TV"
+   ],
+   "published": "2026-12-16T23:27:01+00:00",
+   "firstSeen": "2026-12-16T23:27:01+00:00",
+   "lastSeen": "2026-12-17T21:27:01+00:00",
+   "inGroup": true,
+   "price": 549,
+   "normalPrice": 649,
+   "normalPriceSource": "Beispieldaten",
+   "temperature": -25,
+   "snippet": "Beispieldaten – werden beim ersten automatischen Abruf durch echte mydealz-Deals ersetzt.",
+   "discount": 15.4,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 10,
+    "community": -10,
+    "frische": 4,
+    "preisfehler": 10
+   },
+   "score": 14,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 454.3,
+    "profit": -100.7,
+    "roi": -18.3
+   }
+  }
+ ]
+}
