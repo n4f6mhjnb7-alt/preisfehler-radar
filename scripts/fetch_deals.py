@@ -34,12 +34,29 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data" / "deals.json"
 
 # (URL, alle_übernehmen) – bei False wird nach Preisfehler-Stichworten gefiltert
-# (URL-Kandidaten, alle_übernehmen) – der erste Kandidat, der antwortet, wird genutzt
+# Nur deutsche Plattformen.
+# source: Kürzel · urls: Kandidaten (der erste, der antwortet, zählt)
+# take_all: True = Preisfehler-Kategorie (alles übernehmen), False = nach Stichworten filtern
 FEEDS = [
-    (["https://www.mydealz.de/rss/gruppe/preisfehler"], True),
-    (["https://www.mydealz.de/rss/new", "https://www.mydealz.de/rss/alle",
-      "https://www.mydealz.de/rss/neu", "https://www.mydealz.de/rss"], False),
-    (["https://www.mydealz.de/rss/hot"], False),
+    {"source": "mydealz", "take_all": True,
+     "urls": ["https://www.mydealz.de/rss/gruppe/preisfehler"]},
+    {"source": "mydealz", "take_all": False,
+     "urls": ["https://www.mydealz.de/rss/new", "https://www.mydealz.de/rss/alle"]},
+    {"source": "mydealz", "take_all": False,
+     "urls": ["https://www.mydealz.de/rss/hot"]},
+    {"source": "dealdoktor", "take_all": True, "optional": True,
+     "urls": ["https://www.dealdoktor.de/tag/preisfehler/feed/",
+              "https://www.dealdoktor.de/category/preisfehler/feed/"]},
+    {"source": "dealdoktor", "take_all": False,
+     "urls": ["https://www.dealdoktor.de/feed/"]},
+    {"source": "schnaeppchenfuchs", "take_all": False,
+     "urls": ["https://www.schnaeppchenfuchs.com/feed", "https://www.schnaeppchenfuchs.com/rss",
+              "https://www.schnaeppchenfuchs.com/feed/"]},
+    {"source": "mein-deal", "take_all": True, "optional": True,
+     "urls": ["https://www.mein-deal.com/category/preisfehler/feed/",
+              "https://www.mein-deal.com/tag/preisfehler/feed/"]},
+    {"source": "mein-deal", "take_all": False,
+     "urls": ["https://www.mein-deal.com/feed/"]},
 ]
 KEYWORDS = re.compile(
     r"preis\s*-?\s*fehler|preisfehler|price\s*error|fehlerpreis|preis\s*-?\s*bug|"
@@ -200,9 +217,64 @@ def parse_feed(xml_text: str) -> list[dict]:
     return items
 
 
-def deal_id(link: str, guid: str | None) -> str:
+def deal_id(link: str, guid: str | None, source: str = "mydealz") -> str:
+    if source != "mydealz":
+        import hashlib
+        return f"{source}-" + hashlib.md5((guid or link).encode()).hexdigest()[:10]
     m = re.search(r"-(\d{5,})(?:[/?#]|$)", link or "") or re.search(r"(\d{5,})", guid or "")
     return m.group(1) if m else (guid or link)
+
+
+# ----------------------------------------------------------------- Mehrere Quellen
+SHOPS = ["Amazon", "MediaMarkt", "Saturn", "Otto", "Lidl", "Aldi", "Kaufland", "eBay", "Galeria",
+         "Real", "Netto", "Penny", "Rewe", "dm", "Rossmann", "Tchibo", "Expert", "Euronics",
+         "Cyberport", "Alternate", "Notebooksbilliger", "Mindfactory", "Proshop", "Thomann",
+         "Zalando", "About You", "Douglas", "IKEA", "Hornbach", "OBI", "Bauhaus", "Toom",
+         "Decathlon", "Smyths", "Müller", "Conrad", "Telekom", "o2", "Vodafone", "XXXLutz", "Poco"]
+
+
+def guess_merchant(title: str) -> str | None:
+    m = re.match(r"\s*[\[(]([^\])]{2,30})[\])]", title)
+    if m:
+        return m.group(1).strip()
+    for shop in SHOPS:
+        if re.search(rf"\b{re.escape(shop)}\b", title, re.I):
+            return shop
+    return None
+
+
+STOP = set("und oder der die das für mit von bei nur statt inkl ohne preisfehler fehlerpreis "
+           "deal neu jetzt euro gratis versand zum zur auf ab bis".split())
+
+
+def _tokens(title: str) -> set[str]:
+    return {w for w in re.findall(r"[a-zäöüß0-9]{3,}", title.lower()) if w not in STOP}
+
+
+def dedupe(merged: dict) -> None:
+    """Gleicher Deal auf mehreren Seiten -> nur einmal zeigen (mydealz bevorzugt)."""
+    rank = {"mydealz": 0}
+    items = sorted(merged.values(), key=lambda d: rank.get(d.get("source", "mydealz"), 1))
+    kept: list[dict] = []
+    for d in items:
+        tk = _tokens(d.get("title", ""))
+        dup = None
+        for k in kept:
+            if k.get("source", "mydealz") == d.get("source", "mydealz"):
+                continue
+            same_price = d.get("price") is not None and k.get("price") is not None and \
+                abs(d["price"] - k["price"]) < 0.02
+            kt = _tokens(k.get("title", ""))
+            overlap = len(tk & kt) / max(1, min(len(tk), len(kt)))
+            if same_price and overlap >= 0.6:
+                dup = k
+                break
+        if dup:
+            also = set(dup.get("alsoOn", [])) | {d.get("source", "mydealz")}
+            dup["alsoOn"] = sorted(also)
+            merged.pop(d["id"], None)
+        else:
+            kept.append(d)
 
 
 # ----------------------------------------------------------------- Deal-Seite
@@ -282,6 +354,8 @@ def score_deal(d: dict) -> dict:
     parts["community"] = round(min(20, max(0, 20 * math.log10(1 + max(temp, 0) / 30) / math.log10(34))))
     if temp < 0:
         parts["community"] = -10
+    if d.get("temperature") is None and d.get("source", "mydealz") != "mydealz":
+        parts["community"] = 8  # Blog ohne Abstimmung: neutral bewerten
 
     # Frische: Preisfehler sind schnell weg. <1 h -> 10, 24 h -> ~3, 48 h+ -> 0
     age_h = hours_since(d.get("published") or d.get("firstSeen"))
@@ -348,7 +422,7 @@ def push_ntfy(d: dict) -> None:
     if not topic:
         return
     r = d.get("resale") or {}
-    body = f"{d.get('price', '?')} € statt {d.get('normalPrice', '?')} € · Score {d['score']}"
+    body = f"{d.get('price', '?')} € statt {d.get('normalPrice', '?')} € · Score {d['score']} · {d.get('source', 'mydealz')}"
     if r.get("profit") is not None:
         body += f" · Wiederverkauf ~{r['profit']:+.0f} €"
     req = urllib.request.Request(
@@ -375,7 +449,8 @@ def main() -> int:
 
     fresh: dict[str, dict] = {}
     feed_status = []
-    for candidates, take_all in FEEDS:
+    for feed in FEEDS:
+        candidates, take_all, source = feed["urls"], feed["take_all"], feed["source"]
         txt, url = None, candidates[0]
         for url in candidates:
             print(f"→ {url}")
@@ -384,15 +459,16 @@ def main() -> int:
                 break
             txt = None
         if not txt:
-            feed_status.append({"url": candidates[0], "ok": False})
+            feed_status.append({"source": source, "url": candidates[0], "ok": False,
+                                "optional": bool(feed.get("optional"))})
             continue
         items = parse_feed(txt)
-        feed_status.append({"url": url, "ok": True, "items": len(items)})
+        feed_status.append({"source": source, "url": url, "ok": True, "items": len(items)})
         for it in items:
             text = f"{it.get('title', '')} {strip_html(it.get('description', ''))}"
             if not take_all and not KEYWORDS.search(text):
                 continue
-            did = deal_id(it["link"], it.get("guid"))
+            did = deal_id(it["link"], it.get("guid"), source)
             d = fresh.get(did) or {}
             d.update({
                 "id": did,
@@ -403,6 +479,7 @@ def main() -> int:
                 "categories": it.get("categories") or d.get("categories", []),
                 "published": to_iso(it.get("pubDate")) or d.get("published"),
                 "inGroup": d.get("inGroup") or take_all,
+                "source": source,
                 "snippet": strip_html(it.get("description", ""))[:280],
             })
             price = parse_price(it.get("priceRaw"))
@@ -417,6 +494,8 @@ def main() -> int:
             if nprice:
                 d["normalPrice"] = nprice
                 d["normalPriceSource"] = "aus Dealtext"
+            if not d.get("merchant"):
+                d["merchant"] = guess_merchant(it["title"])
             fresh[did] = d
         time.sleep(1)
 
@@ -442,7 +521,8 @@ def main() -> int:
     # Deal-Seiten nachladen: neue zuerst, dann junge Deals für Temperatur-Update
     queue = sorted(
         (d for d in merged.values()
-         if not d.get("pageChecked") or hours_since(d.get("published") or d.get("firstSeen")) < 48),
+         if d.get("source", "mydealz") == "mydealz"
+         and (not d.get("pageChecked") or hours_since(d.get("published") or d.get("firstSeen")) < 48)),
         key=lambda d: (bool(d.get("pageChecked")), d["id"] not in new_ids, -hours_since(d.get("pageChecked"))),
     )
     fetched = 0
@@ -454,6 +534,8 @@ def main() -> int:
         enrich_from_page(d)
         fetched += 1
         time.sleep(1.5)
+
+    dedupe(merged)
 
     # Alte Deals entfernen, bewerten, sortieren
     cutoff = KEEP_DAYS * 24

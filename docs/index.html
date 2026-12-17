@@ -52,6 +52,7 @@
       <option value="temp">Temperatur</option>
     </select>
   </label>
+  <select id="source" aria-label="Seite"></select>
   <input type="search" id="search" placeholder="Suchen …" aria-label="Deals durchsuchen">
 </div>
 
@@ -59,7 +60,7 @@
 <p class="empty" id="empty" hidden>Gerade keine Preisfehler, die zu deinen Filtern passen. Der nächste Check läuft automatisch.</p>
 
 <footer class="foot">
-  Daten: öffentliche RSS-Feeds von mydealz.de · inoffizielles, privates Tool ohne Verbindung zu mydealz/Pepper.
+  Daten: öffentliche RSS-Feeds von mydealz.de, dealdoktor.de, schnaeppchenfuchs.com und mein-deal.com · inoffizielles, privates Tool ohne Verbindung zu diesen Seiten.
   Wiederverkaufswerte sind <b>Schätzungen</b>. <button class="link" id="howBtn">Wie wird bewertet?</button>
 </footer>
 
@@ -96,7 +97,7 @@
     <ul class="how">
       <li><b>Rabatt – bis 45 P.</b> Preis vs. Vergleichspreis. Ab 20 % gibt es Punkte, 85 %+ bringt das Maximum.</li>
       <li><b>Ersparnis in € – bis 15 P.</b> 10 € ≈ 5 P., 100 € ≈ 10 P., 1.000 € = 15 P.</li>
-      <li><b>Community – bis 20 P.</b> mydealz-Temperatur. Kalte (negative) Deals: −10 P.</li>
+      <li><b>Community – bis 20 P.</b> mydealz-Temperatur. Kalte (negative) Deals: −10 P. Blogs ohne Abstimmung: neutrale 8 P.</li>
       <li><b>Frische – bis 10 P.</b> Preisfehler sind schnell weg: unter 1 h volle Punkte, nach 48 h keine.</li>
       <li><b>Preisfehler-Sicherheit – bis 10 P.</b> In der Gruppe „Preisfehler“ = 10, nur Stichwort im Titel = 6.</li>
       <li><b>Nur lokal – −8 P.</b> Gilt nur in einzelnen Filialen (z. B. „Kaufland Hamm“).</li>
@@ -117,6 +118,7 @@
       <div class="body">
         <div class="meta">
           <span class="temp"></span>
+          <span class="src"></span>
           <span class="merchant"></span>
           <span class="age"></span>
           <span class="badge-new">NEU</span>

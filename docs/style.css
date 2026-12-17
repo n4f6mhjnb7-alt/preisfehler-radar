@@ -190,3 +190,12 @@ h1 span { font-weight: 400; margin-left: 4px; opacity: .9; }
 .sheet select, .sheet input[type=number], .sheet input[type=range] { width: 100%; min-width: 0; }
 .badge-local { display: none; font-size: 10px; font-weight: 800; border-radius: 4px; padding: 2px 5px; }
 .card.local .badge-local { display: inline; background: #E8EEF9; color: #2C5BB5; }
+.src { font-size: 10.5px; font-weight: 700; border-radius: 4px; padding: 2px 6px; background: #FFE9DC; color: #B4440A; }
+.src[data-src="dealdoktor"] { background: #E3F2EA; color: #136B3E; }
+.src[data-src="schnaeppchenfuchs"] { background: #FFF1D6; color: #8A5A00; }
+.src[data-src="mein-deal"] { background: #E8EEF9; color: #2C5BB5; }
+@media (prefers-color-scheme: dark) { .src { filter: brightness(.85) saturate(1.2); } }
+.sortbar select#source { max-width: 34%; }
+.sortbar { flex-wrap: wrap; }
+.sortbar input[type=search] { flex: 1 1 100%; margin-left: 0; }
+.sortbar select#source { max-width: none; flex: 1; }

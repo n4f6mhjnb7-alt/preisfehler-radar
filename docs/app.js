@@ -16,7 +16,8 @@
   let hidden = new Set(store.get("hidden", []));
   let favs = new Set(store.get("favs", []));
   let seen = new Set(store.get("seen", []));
-  let filter = "all", sortBy = store.get("sort", "score"), query = "";
+  let filter = "all", sortBy = store.get("sort", "score"), query = "", srcFilter = store.get("src", "");
+  const SOURCES = { mydealz: "mydealz", dealdoktor: "Dealdoktor", schnaeppchenfuchs: "Schnäppchenfuchs", "mein-deal": "mein-deal" };
   let data = { deals: [] }, lastFetch = 0, lastUndo = null;
 
   const PLATFORMS = {
@@ -40,6 +41,7 @@
     } else { d.discount = null; p.rabatt = 0; p.ersparnis = 0; }
     p.community = temp < 0 ? -10 :
       Math.round(Math.min(20, Math.max(0, 20 * Math.log10(1 + temp / 30) / Math.log10(34))));
+    if (d.temperature == null && (d.source || "mydealz") !== "mydealz") p.community = 8;
     const age = hoursSince(d.published || d.firstSeen);
     p.frische = Math.round(Math.max(0, 10 * Math.pow(1 - Math.min(age, 48) / 48, 1.7)));
     p.preisfehler = d.inGroup ? 10 : (/preis\s*-?\s*fehler|price\s*error|fehlerpreis/i.test(d.title) ? 6 : 2);
@@ -82,6 +84,7 @@
   function visible() {
     let list = data.deals.filter(d => !hidden.has(d.id) && (settings.showExpired || !d.expired));
     if (query) { const q = query.toLowerCase(); list = list.filter(d => (d.title + " " + (d.merchant || "")).toLowerCase().includes(q)); }
+    if (srcFilter) list = list.filter(d => (d.source || "mydealz") === srcFilter || (d.alsoOn || []).includes(srcFilter));
     if (filter === "top") list = list.filter(d => d.score >= 70);
     if (filter === "resale") list = list.filter(d => d._r && d._r.verdict === "yes");
     if (filter === "new") list = list.filter(d => d._new);
@@ -121,6 +124,11 @@
       t.classList.add(d.temperature >= 300 ? "hot" : d.temperature < 0 ? "cold" : "warm");
     } else t.remove();
     $(".merchant", el).textContent = d.merchant || "";
+    const src = $(".src", el);
+    src.textContent = SOURCES[d.source || "mydealz"] || d.source;
+    src.dataset.src = d.source || "mydealz";
+    if (d.alsoOn?.length) src.title = "auch auf " + d.alsoOn.map(x => SOURCES[x] || x).join(", ");
+    if (d.alsoOn?.length) src.textContent += " +" + d.alsoOn.length;
     $(".age", el).textContent = ago(d.published || d.firstSeen);
     $(".title", el).textContent = d.title;
     $(".price", el).textContent = d.price === 0 ? "GRATIS" : eur(d.price);
@@ -172,6 +180,7 @@
       ["Rabatt", `${p.rabatt} / 45`], ["Ersparnis", `${p.ersparnis} / 15`], ["Community", `${p.community} / 20`],
       ["Frische", `${p.frische} / 10`], ["Preisfehler-Sicherheit", `${p.preisfehler} / 10`],
       ...(p.lokal ? [["Nur lokal (Filiale)", `${p.lokal}`]] : []),
+      ["Quelle", [d.source || "mydealz", ...(d.alsoOn || [])].map(x => SOURCES[x] || x).join(", ")],
       ["Vergleichspreis-Quelle", d.normalPriceSource || "–"],
       ["Wiederverkaufs-Faktor", Math.round(((d.resaleFactor ?? .6) + settings.resaleAdj / 100) * 100) + " %"],
     ];
@@ -297,6 +306,11 @@
   });
   $("#sort").value = sortBy;
   $("#sort").addEventListener("change", e => { sortBy = e.target.value; store.set("sort", sortBy); render(); });
+  const srcSel = $("#source");
+  srcSel.innerHTML = `<option value="">Alle Seiten</option>` +
+    Object.entries(SOURCES).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
+  srcSel.value = srcFilter;
+  srcSel.addEventListener("change", e => { srcFilter = e.target.value; store.set("src", srcFilter); render(); });
   $("#search").addEventListener("input", e => { query = e.target.value.trim(); render(); });
   $("#howBtn").addEventListener("click", () => $("#how").showModal());
 

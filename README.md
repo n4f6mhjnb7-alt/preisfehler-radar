@@ -6,9 +6,9 @@ Läuft kostenlos auf GitHub, ganz ohne eigenen Server.
 
 ## So funktioniert's
 - **GitHub Actions** startet alle 15 Minuten `scripts/fetch_deals.py`. Das Skript liest die mydealz-Feeds
-  (Gruppe „Preisfehler“ + neue/heiße Deals mit Preisfehler-Stichwort), holt den Vergleichspreis von der
+  (mydealz-Gruppe „Preisfehler“, neue/heiße mydealz-Deals sowie Dealdoktor, Schnäppchenfuchs und mein-deal – jeweils mit Preisfehler-Stichwort; doppelte Deals werden zusammengelegt), holt den Vergleichspreis von der
   Deal-Seite, bewertet alles und speichert es in `docs/data/deals.json`.
-- **GitHub Pages** zeigt das Dashboard (`docs/`). Die Seite lädt sich auch selbst alle 15 Minuten neu.
+- **GitHub Pages** zeigt das Dashboard (`docs/`). Quellen: mydealz, Dealdoktor, Schnäppchenfuchs, mein-deal (nur deutsche Seiten). Die Seite lädt sich auch selbst alle 15 Minuten neu.
 - Was du wegklickst oder dir merkst, bleibt **auf deinem Gerät** gespeichert.
 
 ## Einrichtung (ca. 10 Minuten, kostenlos)
