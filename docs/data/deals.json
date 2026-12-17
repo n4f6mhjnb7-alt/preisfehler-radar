@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:07:30+00:00",
+ "updated": "2026-12-17T22:09:30+00:00",
  "feeds": [
   {
    "url": "https://www.mydealz.de/rss/gruppe/preisfehler",
@@ -42,35 +42,6 @@
  ],
  "deals": [
   {
-   "id": "2893846",
-   "title": "(Preisfehler) Flink/Wolt - Coca Cola Zero Sugar 6x330ml",
-   "link": "https://www.mydealz.de/deals/preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846",
-   "image": "https://static.mydealz.de/threads/raw/ERIbW/2893846_1/re/150x150/qt/55/2893846_1.jpg",
-   "categories": [
-    "Dienstleistungen & Verträge"
-   ],
-   "published": "2026-12-11T20:53:52+00:00",
-   "inGroup": true,
-   "snippet": "1,39€ \n \n Macht Flink die Lager leer, denn hier wurde das Sixpack Coca Cola Zero 6x330ml wohl versehentlich für den Preis einer einzelnen Flasche eingestellt.\n\nGesehen in Köln, Münster, vermutlich weitere Flink-Städte.\n\nMit dem Telekom-Deal für 1 Jahr gratis Wolt+ kann man sich a",
-   "price": 1.39,
-   "normalPrice": 930.0,
-   "normalPriceSource": "aus Dealtext",
-   "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
-   "discount": 99.9,
-   "scoreParts": {
-    "rabatt": 45,
-    "ersparnis": 15,
-    "community": 0,
-    "frische": 0,
-    "preisfehler": 10
-   },
-   "score": 70,
-   "resaleFactor": 0.0,
-   "resale": null,
-   "pageChecked": "2026-12-17T22:07:21+00:00"
-  },
-  {
    "id": "2895544",
    "title": "Lokal Kaufland Hamm Schulheft Preisfehler 1 Cent",
    "link": "https://www.mydealz.de/deals/kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=kaufland-schulheft-preisfehler-1-cent-oder-2-cent-2895544",
@@ -84,16 +55,16 @@
    "snippet": "0,01€ - Kaufland \n \nIm Kaufland Hamm gibt es Schulheft reduziert von 0,69€ auf 0,14 bzw 0,09 Euro pro Heft. \negal ob A4 oder A5 \n\nAn der Kasse zahlt ihr nur 1 Cent 0,01 Euro pro Heft \n\nEs waren noch viele da. \n\nVielleicht in anderen Filialen verfügbar",
    "price": 0.01,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "discount": 98.6,
    "scoreParts": {
     "rabatt": 45,
     "ersparnis": 0,
-    "community": 0,
+    "community": 18,
     "frische": 0,
     "preisfehler": 10
    },
-   "score": 55,
+   "score": 73,
    "resaleFactor": 0.6,
    "resale": {
     "value": 0.41,
@@ -101,7 +72,9 @@
     "roi": -55960.0
    },
    "normalPrice": 0.69,
-   "normalPriceSource": "aus Dealtext"
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 639,
+   "pageChecked": "2026-12-17T22:09:25+00:00"
   },
   {
    "id": "2895521",
@@ -117,7 +90,7 @@
    "snippet": "1,92€ - Knuspr \n \nLokaler Preisfehler? Die Datteln bestelle ich sonst immer für 6,29€. \n\nVersandkosten kommen falls kein Knuspr Xtra vorhanden ist noch hinzu.\nLokal? Berlin? Verfügbarkeit je nach Standort \n\n\n• Medjool-Datteln\n• Aus biologischem Anbau\n• Mit Stein\n• Enthalten Balla",
    "price": 1.92,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "discount": 69.5,
    "scoreParts": {
     "rabatt": 34,
@@ -151,7 +124,7 @@
    "snippet": "79,95€ - Zelesta.de \n \nDer Preisfehler bezieht sich auf die verschiedenen Größen der Decken. \n\nHier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm.\n\nAnsonsten handelt es sich hier um Decken mit integriertem Bezug. Ich selbst habe noch keine Erfahrung gemach",
    "price": 79.95,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "temperature": 639,
    "pageChecked": "2026-12-17T22:03:52+00:00",
    "discount": null,
@@ -180,7 +153,7 @@
    "snippet": "0,89€ - Amazon \n \nGerade einen Preisfehler bei Amazon entdeckt, vllt kommt es ja an.\n\n12 Stück für den Preis unschlagbar Das Kattovit Gastro Nassfutter mit Pute und Reis ist bei Amazon für nur 0,89 Euro erhältlich. Es handelt sich um ein Diät-Alleinfuttermittel , das speziell für",
    "price": 0.89,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "normalPrice": 16.28,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 66,
@@ -216,7 +189,7 @@
    "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
    "price": 448.0,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "normalPrice": 549.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 1401,
@@ -239,6 +212,69 @@
    }
   },
   {
+   "id": "2895674",
+   "title": "[Preisfehler] Meta Adventurer (Classic Tortoise / Braun) ohne Tarif für 125,99 € inkl. Versand (eff. 110,99 € mit TopCashback)",
+   "link": "https://www.mydealz.de/deals/preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674",
+   "merchant": "o2",
+   "image": "https://static.mydealz.de/threads/raw/dU9xg/2895674_1/re/150x150/qt/55/2895674_1.jpg",
+   "categories": [
+    "Elektronik"
+   ],
+   "published": "2026-12-15T01:01:23+00:00",
+   "inGroup": true,
+   "snippet": "125,99€ - o2 \n \n Bei o2 gibt es die Meta Adventurer Smart Glasses (Classic Tortoise / Braun) aktuell ohne Mobilfunktarif für 119,00 € zzgl. 6,99 € Versand = 125,99 € – allem Anschein nach ein Preisfehler (regulärer o2-Ratenpreis lag zuletzt bei 309,00 €, Preisvergleich startet be",
+   "price": 125.99,
+   "firstSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
+   "discount": 41.4,
+   "scoreParts": {
+    "rabatt": 15,
+    "ersparnis": 10,
+    "community": 7,
+    "frische": 0,
+    "preisfehler": 10
+   },
+   "score": 13,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 150.5,
+    "profit": 18.51,
+    "roi": 14.7
+   },
+   "normalPrice": 215.0,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 73,
+   "expired": true,
+   "pageChecked": "2026-12-17T22:09:28+00:00"
+  },
+  {
+   "id": "2893846",
+   "title": "(Preisfehler) Flink/Wolt - Coca Cola Zero Sugar 6x330ml",
+   "link": "https://www.mydealz.de/deals/preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846",
+   "image": "https://static.mydealz.de/threads/raw/ERIbW/2893846_1/re/150x150/qt/55/2893846_1.jpg",
+   "categories": [
+    "Dienstleistungen & Verträge"
+   ],
+   "published": "2026-12-11T20:53:52+00:00",
+   "inGroup": true,
+   "snippet": "1,39€ \n \n Macht Flink die Lager leer, denn hier wurde das Sixpack Coca Cola Zero 6x330ml wohl versehentlich für den Preis einer einzelnen Flasche eingestellt.\n\nGesehen in Köln, Münster, vermutlich weitere Flink-Städte.\n\nMit dem Telekom-Deal für 1 Jahr gratis Wolt+ kann man sich a",
+   "price": 1.39,
+   "firstSeen": "2026-12-17T22:03:48+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 0,
+    "frische": 0,
+    "preisfehler": 10
+   },
+   "score": 10,
+   "resaleFactor": 0.0,
+   "resale": null,
+   "pageChecked": "2026-12-17T22:07:21+00:00"
+  },
+  {
    "id": "2894592",
    "title": "[ myMediamarkt ] MIELE HX-FDF 20, Feinstaubfilter // MIELE HX-HCT 20, Hartboden-Soft-Walze für Miele Duoflex Staubsauger - Preisfehler",
    "link": "https://www.mydealz.de/deals/mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=mymediamarkt-miele-hx-fdf-20-feinstaubfilter-miele-hx-hct-20-hartboden-soft-walze-fur-miele-duoflex-staubsauger-preisfehler-2894592",
@@ -252,7 +288,7 @@
    "snippet": "4,49€ - MediaMarkt \n \n Hallo zusammen,\nich möchte euch heute auf 2 Preisfehler aufmerksam machen. Sehr viele von euch haben beim Miele Duoflex Deal 2025 zugeschlagen. Heute bekommt ihr den Filter und die Softwalze zu einem super Preis inkl Versand für 4,49 euro (mymediamarkt). Fü",
    "price": 4.49,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
@@ -280,7 +316,7 @@
    "snippet": "0,79€ - Kaufland \n \nIm Kaufland in den Neukölln Arkaden gibt es gerade einen Sechserträger. Coca-Cola verschiedene Sorten für 0,79 € zuzüglich Pfand für sechs Flaschen.\nFunktioniert mehrfach. Hab insgesamt 3 Träger geholt.\nFunktioniert bisher in mehreren Filialen in und um Berlin",
    "price": 0.79,
    "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
+   "lastSeen": "2026-12-17T22:08:38+00:00",
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
@@ -293,33 +329,6 @@
    "resaleFactor": 0.6,
    "resale": null,
    "pageChecked": "2026-12-17T22:07:25+00:00"
-  },
-  {
-   "id": "2895674",
-   "title": "[Preisfehler] Meta Adventurer (Classic Tortoise / Braun) ohne Tarif für 125,99 € inkl. Versand (eff. 110,99 € mit TopCashback)",
-   "link": "https://www.mydealz.de/deals/preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-meta-adventurer-classic-tortoise-braun-ohne-tarif-fur-12599-eur-inkl-versand-eff-11099-eur-mit-topcashback-2895674",
-   "merchant": "o2",
-   "image": "https://static.mydealz.de/threads/raw/dU9xg/2895674_1/re/150x150/qt/55/2895674_1.jpg",
-   "categories": [
-    "Elektronik"
-   ],
-   "published": "2026-12-15T01:01:23+00:00",
-   "inGroup": true,
-   "snippet": "125,99€ - o2 \n \n Bei o2 gibt es die Meta Adventurer Smart Glasses (Classic Tortoise / Braun) aktuell ohne Mobilfunktarif für 119,00 € zzgl. 6,99 € Versand = 125,99 € – allem Anschein nach ein Preisfehler (regulärer o2-Ratenpreis lag zuletzt bei 309,00 €, Preisvergleich startet be",
-   "price": 125.99,
-   "firstSeen": "2026-12-17T22:03:48+00:00",
-   "lastSeen": "2026-12-17T22:06:33+00:00",
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 0,
-    "frische": 0,
-    "preisfehler": 10
-   },
-   "score": 10,
-   "resaleFactor": 0.7,
-   "resale": null
   }
  ]
 }
