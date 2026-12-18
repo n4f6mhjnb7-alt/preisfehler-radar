@@ -15,23 +15,32 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    # GitHub startet Zeitpläne oft nur etwa stündlich. Darum ruft jeder Lauf
+    # 4-mal im Abstand von 15 Minuten ab (öffentliche Repos: kostenlos).
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Feeds lesen und bewerten
+      - name: Abrufen, bewerten, speichern (4× alle 15 Minuten)
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_MIN_SCORE: ${{ vars.NTFY_MIN_SCORE || '70' }}
-        run: python scripts/fetch_deals.py
-      - name: Ergebnis speichern
+          ROUNDS: ${{ github.event_name == 'workflow_dispatch' && '1' || '4' }}
         run: |
           git config user.name "preisfehler-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/deals.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Deals aktualisiert"
-            git pull --rebase && git push
-          fi
+          for i in $(seq 1 "$ROUNDS"); do
+            start=$(date +%s)
+            git pull -q --rebase || true
+            python scripts/fetch_deals.py || echo "Abruf $i fehlgeschlagen"
+            git add docs/data/deals.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Deals aktualisiert"
+              git pull -q --rebase && git push -q || echo "Push $i fehlgeschlagen"
+            fi
+            if [ "$i" -lt "$ROUNDS" ]; then
+              wait=$(( 900 - ($(date +%s) - start) )); [ "$wait" -gt 0 ] && sleep "$wait"
+            fi
+          done

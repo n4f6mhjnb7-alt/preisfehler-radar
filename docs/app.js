@@ -278,8 +278,10 @@
   function updateStatus() {
     if (!data.updated) return;
     const nextIn = Math.max(0, REFRESH_MS - (Date.now() - lastFetch));
-    $("#status").textContent = `Stand ${new Date(data.updated).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })}` +
-      ` · Check in ${Math.ceil(nextIn / 60000)} Min.` + (data.sample ? " · Beispieldaten" : "");
+    const age = Math.round((Date.now() - new Date(data.updated).getTime()) / 60000);
+    const t = new Date(data.updated).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
+    $("#status").textContent = `Daten von ${t} (${age < 1 ? "gerade eben" : "vor " + age + " Min."})` +
+      (age > 40 ? " ⚠️" : "") + (data.sample ? " · Beispieldaten" : "");
     $("#progressBar").style.width = `${100 - nextIn / REFRESH_MS * 100}%`;
   }
   setInterval(() => { updateStatus(); if (Date.now() - lastFetch >= REFRESH_MS) load(); }, 20000);

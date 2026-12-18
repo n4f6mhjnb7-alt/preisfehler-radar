@@ -1,5 +1,5 @@
 // Service Worker: App offline startfähig machen, Daten immer frisch laden
-const CACHE = "pf-v1";
+const CACHE = "pf-v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "icons/logo.svg", "icons/icon-192.png", "manifest.webmanifest"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener("activate", e => {
