@@ -470,6 +470,8 @@ def main() -> int:
             hay = text if source == "mydealz" else it.get("title", "")
             if not take_all and not KEYWORDS.search(hay):
                 continue
+            if hours_since(to_iso(it.get("pubDate"))) > KEEP_DAYS * 24 and to_iso(it.get("pubDate")):
+                continue  # zu alt – gar nicht erst aufnehmen
             did = deal_id(it["link"], it.get("guid"), source)
             d = fresh.get(did) or {}
             d.update({
