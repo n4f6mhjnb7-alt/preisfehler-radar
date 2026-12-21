@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:42:58+00:00",
+ "updated": "2026-12-21T07:21:08+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -33,9 +33,9 @@
   },
   {
    "source": "schnaeppchenfuchs",
-   "url": "https://www.schnaeppchenfuchs.com/rss",
-   "ok": true,
-   "items": 12
+   "url": "https://www.schnaeppchenfuchs.com/feed",
+   "ok": false,
+   "optional": false
   },
   {
    "source": "mein-deal",
@@ -50,7 +50,9 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "2899346"
+ ],
  "deals": [
   {
    "id": "2895544",
@@ -68,7 +70,7 @@
    "normalPrice": 0.69,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-17T22:12:35+00:00",
    "temperature": 639,
    "expired": false,
@@ -107,7 +109,7 @@
    "price": 9.99,
    "firstSeen": "2026-12-19T19:53:46+00:00",
    "lastSeen": "2026-12-19T20:54:56+00:00",
-   "pageChecked": "2026-12-21T05:58:00+00:00",
+   "pageChecked": "2026-12-21T07:21:07+00:00",
    "normalPrice": 34.99,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 72,
@@ -183,7 +185,7 @@
    "source": "mydealz",
    "snippet": "Steam \n \n Das Wichtigste zuerst, diesen Deal bitte nicht Aktivieren, oder Löschen (aus Archivierungsgründen/ um es im Nachhinein nachzuvollziehen). \n \nHier erstmal der Stand der Dinge, damit der Deal nicht falsch wieder aktiviert wird (wie das über die letzten Stunden schon mehrm",
    "firstSeen": "2026-12-18T11:28:35+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-20T11:05:04+00:00",
    "price": 0.0,
    "normalPrice": 5.99,
@@ -222,7 +224,7 @@
    "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
    "price": 448.0,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-19T13:48:45+00:00",
    "normalPrice": 15012.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -264,7 +266,7 @@
    "normalPrice": 9.8,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-18T23:41:56+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-20T22:28:58+00:00",
    "temperature": 925,
    "expired": true,
@@ -296,7 +298,7 @@
    "snippet": "0,89€ - Amazon \n \nGerade einen Preisfehler bei Amazon entdeckt, vllt kommt es ja an.\n\n12 Stück für den Preis unschlagbar Das Kattovit Gastro Nassfutter mit Pute und Reis ist bei Amazon für nur 0,89 Euro erhältlich. Es handelt sich um ein Diät-Alleinfuttermittel , das speziell für",
    "price": 0.89,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-18T18:31:33+00:00",
    "normalPrice": 18.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -337,7 +339,7 @@
    "normalPrice": 6.29,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-17T22:12:37+00:00",
    "temperature": 317,
    "expired": true,
@@ -359,6 +361,38 @@
     "roi": -314.2
    },
    "source": "mydealz"
+  },
+  {
+   "id": "2899346",
+   "title": "Preisfehler, Lidl +, Frische Ente, evtl Bundesweit",
+   "link": "https://www.mydealz.de/deals/preisfehler-lidl-frische-ente-evtl-bundesweit-2899346?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lidl-frische-ente-evtl-bundesweit-2899346",
+   "merchant": "Lidl",
+   "image": "https://static.mydealz.de/threads/raw/BZTgq/2899346_1/re/300x300/qt/60/2899346_1.jpg",
+   "categories": [
+    "Lebensmittel & Haushalt"
+   ],
+   "published": "2026-12-21T07:19:51+00:00",
+   "inGroup": true,
+   "source": "mydealz",
+   "snippet": "Frische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
+   "firstSeen": "2026-12-21T07:21:04+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
+   "pageChecked": "2026-12-21T07:21:05+00:00",
+   "temperature": 21,
+   "expired": false,
+   "local": true,
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 3,
+    "frische": 10,
+    "preisfehler": 10,
+    "lokal": -8
+   },
+   "score": 15,
+   "resaleFactor": 0.3,
+   "resale": null
   },
   {
    "id": "schnaeppchenfuchs-c468428d55",
@@ -401,7 +435,7 @@
    "snippet": "125,99€ - o2 \n \n Bei o2 gibt es die Meta Adventurer Smart Glasses (Classic Tortoise / Braun) aktuell ohne Mobilfunktarif für 119,00 € zzgl. 6,99 € Versand = 125,99 € – allem Anschein nach ein Preisfehler (regulärer o2-Ratenpreis lag zuletzt bei 309,00 €, Preisvergleich startet be",
    "price": 125.99,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-17T22:12:33+00:00",
    "normalPrice": 215.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -428,39 +462,6 @@
    "source": "mydealz"
   },
   {
-   "id": "2895072",
-   "title": "Preisfehler Kaufland 6x1,25 Coca Cola Mezzo Mix Zero Lokal Berlin? Entspricht 0,11€/Liter",
-   "link": "https://www.mydealz.de/deals/preisfehler-kaufland-6x125-coca-cola-mezzo-mix-zero-2895072?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-kaufland-6x125-coca-cola-mezzo-mix-zero-2895072",
-   "merchant": "Kaufland",
-   "image": "https://static.mydealz.de/threads/raw/zEBVL/2895072_1/re/150x150/qt/55/2895072_1.jpg",
-   "categories": [
-    "Lebensmittel & Haushalt"
-   ],
-   "published": "2026-12-14T06:45:48+00:00",
-   "inGroup": true,
-   "snippet": "0,79€ - Kaufland \n \nIm Kaufland in den Neukölln Arkaden gibt es gerade einen Sechserträger. Coca-Cola verschiedene Sorten für 0,79 € zuzüglich Pfand für sechs Flaschen.\nFunktioniert mehrfach. Hab insgesamt 3 Träger geholt.\nFunktioniert bisher in mehreren Filialen in und um Berlin",
-   "price": 0.79,
-   "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
-   "pageChecked": "2026-12-17T22:12:39+00:00",
-   "temperature": 722,
-   "expired": true,
-   "local": true,
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 18,
-    "frische": 0,
-    "preisfehler": 10,
-    "lokal": -8
-   },
-   "score": 6,
-   "resaleFactor": 0.3,
-   "resale": null,
-   "source": "mydealz"
-  },
-  {
    "id": "2896447",
    "title": "Zelesta Special Teddy Decke 2 für 1 Preisfehler / Größen Fehler",
    "link": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=zelesta-special-teddy-2-fur-1-preisfehler-2896447",
@@ -474,7 +475,7 @@
    "snippet": "79,95€ - Zelesta.de \n \nDer Preisfehler bezieht sich auf die verschiedenen Größen der Decken. \n\nHier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm.\n\nAnsonsten handelt es sich hier um Decken mit integriertem Bezug. Ich selbst habe noch keine Erfahrung gemach",
    "price": 79.95,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-21T06:42:58+00:00",
+   "lastSeen": "2026-12-21T07:21:04+00:00",
    "pageChecked": "2026-12-18T09:34:24+00:00",
    "temperature": -279,
    "expired": false,
