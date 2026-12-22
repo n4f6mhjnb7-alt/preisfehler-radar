@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:07:17+00:00",
+ "updated": "2026-12-22T14:22:21+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -50,7 +50,10 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "2900208",
+  "2900200"
+ ],
  "deals": [
   {
    "id": "2899856",
@@ -108,7 +111,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-22T13:37:20+00:00",
    "temperature": 3299,
    "expired": false,
@@ -128,6 +131,45 @@
     "value": 2.37,
     "profit": -7.23,
     "roi": -200.8
+   }
+  },
+  {
+   "id": "2900208",
+   "title": "130° - [penny] 3 Packungen merci Petits für nur 2,86€ statt 8,37€ (Preisfehler)",
+   "link": "https://www.mydealz.de/deals/penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208",
+   "merchant": "PENNY",
+   "image": "https://static.mydealz.de/threads/raw/bEvnS/2900208_1/re/300x300/qt/60/2900208_1.jpg",
+   "categories": [
+    "Lebensmittel & Haushalt"
+   ],
+   "published": "2026-12-22T14:18:50+00:00",
+   "inGroup": true,
+   "source": "mydealz",
+   "snippet": "2,86€ \n \nBei Penny gibt es aktuell eine richtig gute Kombination aus Rabatt und Coupon.\nBis zum 23.12. ist die gesamte merci-Produktauswahl bei Penny um 30 % reduzi...",
+   "price": 2.86,
+   "normalPrice": 8.37,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "firstSeen": "2026-12-22T14:22:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
+   "pageChecked": "2026-12-22T14:22:17+00:00",
+   "temperature": 169,
+   "expired": false,
+   "local": true,
+   "discount": 65.8,
+   "scoreParts": {
+    "rabatt": 32,
+    "ersparnis": 4,
+    "community": 11,
+    "frische": 10,
+    "preisfehler": 10,
+    "lokal": -8
+   },
+   "score": 59,
+   "resaleFactor": 0.3,
+   "resale": {
+    "value": 2.51,
+    "profit": -6.35,
+    "roi": -222.0
    }
   },
   {
@@ -261,7 +303,7 @@
    "source": "mydealz",
    "snippet": "Steam \n \n Das Wichtigste zuerst, diesen Deal bitte nicht Aktivieren, oder Löschen (aus Archivierungsgründen/ um es im Nachhinein nachzuvollziehen). \n \nHier erstmal der Stand der Dinge, damit der Deal nicht falsch wieder aktiviert wird (wie das über die letzten Stunden schon mehrm",
    "firstSeen": "2026-12-18T11:28:35+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-20T11:05:04+00:00",
    "price": 0.0,
    "normalPrice": 5.99,
@@ -300,7 +342,7 @@
    "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
    "price": 448.0,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-19T13:48:45+00:00",
    "normalPrice": 15012.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -342,7 +384,7 @@
    "normalPrice": 9.8,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-18T23:41:56+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-20T22:28:58+00:00",
    "temperature": 925,
    "expired": true,
@@ -374,7 +416,7 @@
    "snippet": "0,89€ - Amazon \n \nGerade einen Preisfehler bei Amazon entdeckt, vllt kommt es ja an.\n\n12 Stück für den Preis unschlagbar Das Kattovit Gastro Nassfutter mit Pute und Reis ist bei Amazon für nur 0,89 Euro erhältlich. Es handelt sich um ein Diät-Alleinfuttermittel , das speziell für",
    "price": 0.89,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-18T18:31:33+00:00",
    "normalPrice": 18.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -439,6 +481,45 @@
    }
   },
   {
+   "id": "2900200",
+   "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
+   "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
+   "merchant": "MediaMarkt",
+   "image": "https://static.mydealz.de/threads/raw/G4uyv/2900200_1/re/300x300/qt/60/2900200_1.jpg",
+   "categories": [
+    "Elektronik"
+   ],
+   "published": "2026-12-22T14:09:16+00:00",
+   "inGroup": false,
+   "source": "mydealz",
+   "snippet": "189€ - MediaMarkt \n \n Im Mediamarkt in Bamberg/Hallstadt gibt es aktuell den Bose Quietcomfort der 2. Generation gerade zu einem sehr guten Preis – sieht beinahe nach einem Preisfehler aus.\n Ich habe noch drei Stück im Laden gesehen. Ob es noch mehr gibt, weiß ich nicht. Verfügba",
+   "price": 189.0,
+   "firstSeen": "2026-12-22T14:22:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
+   "pageChecked": "2026-12-22T14:22:19+00:00",
+   "normalPrice": 239.0,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 13,
+   "expired": false,
+   "local": true,
+   "discount": 20.9,
+   "scoreParts": {
+    "rabatt": 1,
+    "ersparnis": 8,
+    "community": 2,
+    "frische": 10,
+    "preisfehler": 2,
+    "lokal": -8
+   },
+   "score": 15,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 167.3,
+    "profit": -27.7,
+    "roi": -14.7
+   }
+  },
+  {
    "id": "schnaeppchenfuchs-c468428d55",
    "title": "Schnäppchenfuchs auf WhatsApp 📲 Preisfehler & Blitzdeals als Erste:r aufs Handy 🦊",
    "link": "https://schnaeppchenfuchs.com/angebote/schnaeppchenfuchs-whatsapp",
@@ -479,7 +560,7 @@
    "source": "mydealz",
    "snippet": "3,99€ - Lidl \n \nFrische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
    "firstSeen": "2026-12-21T07:21:04+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-22T13:52:22+00:00",
    "temperature": 785,
    "expired": true,
@@ -512,7 +593,7 @@
    "snippet": "79,95€ - Zelesta.de \n \nDer Preisfehler bezieht sich auf die verschiedenen Größen der Decken. \n\nHier kostet die Größe 135 x 200 cm genauso viel wie die Größe 240 x 200 cm.\n\nAnsonsten handelt es sich hier um Decken mit integriertem Bezug. Ich selbst habe noch keine Erfahrung gemach",
    "price": 79.95,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-22T14:07:17+00:00",
+   "lastSeen": "2026-12-22T14:22:17+00:00",
    "pageChecked": "2026-12-18T09:34:24+00:00",
    "temperature": -279,
    "expired": false,
