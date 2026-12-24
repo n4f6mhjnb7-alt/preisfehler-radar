@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:02:49+00:00",
+ "updated": "2026-12-24T10:17:48+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -50,14 +50,16 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "2901139"
+ ],
  "deals": [
   {
    "id": "2900208",
    "title": "[penny] 3 Packungen merci Petits für nur 2,86€ statt 8,37€ (Preisfehler)",
    "link": "https://www.mydealz.de/deals/penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=penny-3-packungen-merci-petits-fur-nur-286eur-statt-837eur-preisfehler-2900208",
    "merchant": "PENNY",
-   "image": "https://static.mydealz.de/threads/raw/bEvnS/2900208_1/re/150x150/qt/55/2900208_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/bEvnS/2900208_1/re/300x300/qt/60/2900208_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -69,9 +71,9 @@
    "normalPrice": 8.37,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-22T14:22:17+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
-   "pageChecked": "2026-12-24T09:20:23+00:00",
-   "temperature": 1506,
+   "lastSeen": "2026-12-24T10:17:39+00:00",
+   "pageChecked": "2026-12-24T10:17:44+00:00",
+   "temperature": 1504,
    "expired": false,
    "local": true,
    "discount": 65.8,
@@ -108,7 +110,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
    "pageChecked": "2026-12-23T18:28:50+00:00",
    "temperature": 4540,
    "expired": false,
@@ -300,7 +302,7 @@
    "source": "mydealz",
    "snippet": "Steam \n \n Das Wichtigste zuerst, diesen Deal bitte nicht Aktivieren, oder Löschen (aus Archivierungsgründen/ um es im Nachhinein nachzuvollziehen). \n \nHier erstmal der Stand der Dinge, damit der Deal nicht falsch wieder aktiviert wird (wie das über die letzten Stunden schon mehrm",
    "firstSeen": "2026-12-18T11:28:35+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
    "pageChecked": "2026-12-20T11:05:04+00:00",
    "price": 0.0,
    "normalPrice": 5.99,
@@ -339,7 +341,7 @@
    "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
    "price": 448.0,
    "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
    "pageChecked": "2026-12-19T13:48:45+00:00",
    "normalPrice": 15012.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -381,7 +383,7 @@
    "normalPrice": 9.8,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-18T23:41:56+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
    "pageChecked": "2026-12-20T22:28:58+00:00",
    "temperature": 925,
    "expired": true,
@@ -394,6 +396,39 @@
     "frische": 0,
     "preisfehler": 10,
     "lokal": 0
+   },
+   "score": 22,
+   "resaleFactor": 0.0,
+   "resale": null
+  },
+  {
+   "id": "2901139",
+   "title": "147° - [Edeka] Gutscheinfehler / Preisfehler - Pringles für 0,59€ pro Stück bei Kauf von 2 Packungen",
+   "link": "https://www.mydealz.de/deals/edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139",
+   "merchant": "EDEKA",
+   "image": "https://static.mydealz.de/threads/raw/yw40f/2901139_1/re/300x300/qt/60/2901139_1.jpg",
+   "categories": [
+    "Lebensmittel & Haushalt"
+   ],
+   "published": "2026-12-24T10:15:04+00:00",
+   "inGroup": true,
+   "source": "mydealz",
+   "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt e...",
+   "price": 1.18,
+   "firstSeen": "2026-12-24T10:17:39+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
+   "pageChecked": "2026-12-24T10:17:40+00:00",
+   "temperature": 147,
+   "expired": false,
+   "local": true,
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 10,
+    "frische": 10,
+    "preisfehler": 10,
+    "lokal": -8
    },
    "score": 22,
    "resaleFactor": 0.0,
@@ -443,7 +478,7 @@
    "title": "WAGO Anschlussklemmen 3-adrig, bis zu 6 mm², 30 Stück Preisfehler nur 6€ [Amazon.es]",
    "link": "https://www.mydealz.de/deals/wago-anschlussklemmen-3-adrig-bis-zu-6-mm2-30-stuck-preisfehler-nur-6eur-amazones-2900547?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=wago-anschlussklemmen-3-adrig-bis-zu-6-mm2-30-stuck-preisfehler-nur-6eur-amazones-2900547",
    "merchant": "Amazon.es",
-   "image": "https://static.mydealz.de/threads/raw/mDrMV/2900547_1/re/300x300/qt/60/2900547_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/mDrMV/2900547_1/re/150x150/qt/55/2900547_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -453,7 +488,7 @@
    "snippet": "12,54€ - Amazon.es \n \nHi zusammen, (highfive) \n\nMuss eigentlich ein Preisfehler sein...\n\nVersand aus amazon Spanien\n\n \nSchnell sein kann sich lohnen!\n\n \n\nEINFACHE BEDIENUNG: Hebel hoch, Treiber einführen, Hebel runter; schnelle werkzeuglose Installation in Sekundenschnelle.\n\nVIEL",
    "price": 12.54,
    "firstSeen": "2026-12-23T09:08:47+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
    "pageChecked": "2026-12-24T10:02:45+00:00",
    "normalPrice": 24.14,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -573,45 +608,6 @@
    "resale": null
   },
   {
-   "id": "2900683",
-   "title": "[CB/Labdoo] (eff. 2451,96€) HyperX Omen Max 16-ah1790ng Gaming Laptop | WQHD+ OLED 240Hz | RTX 5090 175W | Ultra 9 290HX | 32GB/2TB | Win11",
-   "link": "https://www.mydealz.de/deals/cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683",
-   "merchant": "HP",
-   "image": "https://static.mydealz.de/threads/raw/kZz8d/2900683_1/re/300x300/qt/60/2900683_1.jpg",
-   "categories": [
-    "Elektronik"
-   ],
-   "published": "2026-12-23T12:10:46+00:00",
-   "inGroup": false,
-   "source": "mydealz",
-   "snippet": "2.676,86€ - HP \n \n Servus, \n\neigentlich habe ich das ganze Jahr über auf so ein Angebot gewartet. Ich dachte nicht dass es kommt und habe jetzt keinen Labdoo Code geholt, was ich jetzt bereue (y) . Falls einer von euch nen Code hat und ihn abgeben würde, wäre das ein Traum. Ander",
-   "price": 2676.86,
-   "firstSeen": "2026-12-23T12:11:53+00:00",
-   "lastSeen": "2026-12-23T12:59:44+00:00",
-   "pageChecked": "2026-12-24T09:20:21+00:00",
-   "normalPrice": 4199.0,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 253,
-   "expired": true,
-   "local": false,
-   "discount": 36.3,
-   "scoreParts": {
-    "rabatt": 11,
-    "ersparnis": 15,
-    "community": 13,
-    "frische": 4,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 14,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 2939.3,
-    "profit": 256.44,
-    "roi": 9.6
-   }
-  },
-  {
    "id": "2900200",
    "title": "Lokal Bamberg: Bose QuietComfort Kopfhörer (2. Gen.)",
    "link": "https://www.mydealz.de/deals/lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lokal-bamberg-bose-quietcomfort-kopfhorer-2-gen-2900200",
@@ -627,10 +623,10 @@
    "price": 189.0,
    "firstSeen": "2026-12-22T14:22:17+00:00",
    "lastSeen": "2026-12-22T14:46:58+00:00",
-   "pageChecked": "2026-12-24T09:20:25+00:00",
+   "pageChecked": "2026-12-24T10:17:47+00:00",
    "normalPrice": 239.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 154,
+   "temperature": 158,
    "expired": false,
    "local": true,
    "discount": 20.9,
@@ -648,6 +644,45 @@
     "value": 167.3,
     "profit": -27.7,
     "roi": -14.7
+   }
+  },
+  {
+   "id": "2900683",
+   "title": "[CB/Labdoo] (eff. 2451,96€) HyperX Omen Max 16-ah1790ng Gaming Laptop | WQHD+ OLED 240Hz | RTX 5090 175W | Ultra 9 290HX | 32GB/2TB | Win11",
+   "link": "https://www.mydealz.de/deals/cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=cblabdoo-eff-245196eur-hyperx-omen-max-16-ah1790ng-gaming-laptop-wqhd-oled-240hz-rtx-5090-175w-ultra-9-290hx-32gb2tb-win11-2900683",
+   "merchant": "HP",
+   "image": "https://static.mydealz.de/threads/raw/kZz8d/2900683_1/re/300x300/qt/60/2900683_1.jpg",
+   "categories": [
+    "Elektronik"
+   ],
+   "published": "2026-12-23T12:10:46+00:00",
+   "inGroup": false,
+   "source": "mydealz",
+   "snippet": "2.676,86€ - HP \n \n Servus, \n\neigentlich habe ich das ganze Jahr über auf so ein Angebot gewartet. Ich dachte nicht dass es kommt und habe jetzt keinen Labdoo Code geholt, was ich jetzt bereue (y) . Falls einer von euch nen Code hat und ihn abgeben würde, wäre das ein Traum. Ander",
+   "price": 2676.86,
+   "firstSeen": "2026-12-23T12:11:53+00:00",
+   "lastSeen": "2026-12-23T12:59:44+00:00",
+   "pageChecked": "2026-12-24T10:17:42+00:00",
+   "normalPrice": 4199.0,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 253,
+   "expired": true,
+   "local": false,
+   "discount": 36.3,
+   "scoreParts": {
+    "rabatt": 11,
+    "ersparnis": 15,
+    "community": 13,
+    "frische": 3,
+    "preisfehler": 2,
+    "lokal": 0
+   },
+   "score": 13,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 2939.3,
+    "profit": 256.44,
+    "roi": 9.6
    }
   },
   {
@@ -703,7 +738,7 @@
    "source": "mydealz",
    "snippet": "3,99€ - Lidl \n \nFrische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
    "firstSeen": "2026-12-21T07:21:04+00:00",
-   "lastSeen": "2026-12-24T10:02:42+00:00",
+   "lastSeen": "2026-12-24T10:17:39+00:00",
    "pageChecked": "2026-12-23T06:49:49+00:00",
    "temperature": 785,
    "expired": true,
