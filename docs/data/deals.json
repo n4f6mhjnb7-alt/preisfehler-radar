@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:12:07+00:00",
+ "updated": "2026-12-24T14:27:05+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -69,7 +69,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
+   "lastSeen": "2026-12-24T14:27:01+00:00",
    "pageChecked": "2026-12-23T18:28:50+00:00",
    "temperature": 4540,
    "expired": false,
@@ -213,7 +213,7 @@
    "title": "[Edeka] Gutscheinfehler / Preisfehler - Pringles für 0,59€ pro Stück bei Kauf von 2 Packungen",
    "link": "https://www.mydealz.de/deals/edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139",
    "merchant": "EDEKA",
-   "image": "https://static.mydealz.de/threads/raw/yw40f/2901139_1/re/150x150/qt/55/2901139_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/yw40f/2901139_1/re/300x300/qt/60/2901139_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -223,21 +223,21 @@
    "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nNein Deal ist nicht doppelt! Hier funktioniert es mit 2 Pringles Dosen, ohne Cheez IT. \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt es Pringles im Angebot für 1,19 mit",
    "price": 1.18,
    "firstSeen": "2026-12-24T10:17:39+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
-   "pageChecked": "2026-12-24T13:23:56+00:00",
-   "temperature": 863,
+   "lastSeen": "2026-12-24T14:27:01+00:00",
+   "pageChecked": "2026-12-24T14:27:01+00:00",
+   "temperature": 979,
    "expired": false,
    "local": true,
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
     "ersparnis": 0,
-    "community": 19,
+    "community": 20,
     "frische": 9,
     "preisfehler": 10,
     "lokal": -8
    },
-   "score": 30,
+   "score": 31,
    "resaleFactor": 0.0,
    "resale": null
   },
@@ -294,7 +294,7 @@
    "source": "mydealz",
    "snippet": "Steam \n \n Das Wichtigste zuerst, diesen Deal bitte nicht Aktivieren, oder Löschen (aus Archivierungsgründen/ um es im Nachhinein nachzuvollziehen). \n \nHier erstmal der Stand der Dinge, damit der Deal nicht falsch wieder aktiviert wird (wie das über die letzten Stunden schon mehrm",
    "firstSeen": "2026-12-18T11:28:35+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
+   "lastSeen": "2026-12-24T14:27:01+00:00",
    "pageChecked": "2026-12-20T11:05:04+00:00",
    "price": 0.0,
    "normalPrice": 5.99,
@@ -320,45 +320,6 @@
    }
   },
   {
-   "id": "2897187",
-   "title": "[Expert Freudenstadt] Preisfehler: HISENSE 116UXQ RGB MiniLED TV 116 Zoll (293 cm), 4K UHD, HDR, Smart TV, Dolby Atmos, RGB MiniLED, 165 Hz",
-   "link": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
-   "merchant": "expert",
-   "image": "https://static.mydealz.de/threads/raw/9eBQh/2897187_1/re/150x150/qt/55/2897187_1.jpg",
-   "categories": [
-    "Elektronik"
-   ],
-   "published": "2026-12-17T14:23:30+00:00",
-   "inGroup": true,
-   "snippet": "448€ - expert \n \n RGB Mini-LED-TV mit 116 Zoll / 293 cm Bildschirmdiagonale\n 4K Ultra HD mit 3840 x 2160 Pixeln\n Local Dimming, 3D Colour Master PRO, Anti-Reflection PRO\n Digital-Tuner für DVB-S2, DVB-T2 und DVB-C\n 165 Hz, HDR10, HDR10+ Adaptive, Dolby Vision IQ\n VIDAA Smart TV, ",
-   "price": 448.0,
-   "firstSeen": "2026-12-17T22:12:26+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
-   "pageChecked": "2026-12-19T13:48:45+00:00",
-   "normalPrice": 15012.0,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 219,
-   "expired": true,
-   "local": true,
-   "discount": 97.0,
-   "scoreParts": {
-    "rabatt": 45,
-    "ersparnis": 15,
-    "community": 12,
-    "frische": 0,
-    "preisfehler": 10,
-    "lokal": -8
-   },
-   "score": 22,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 10508.4,
-    "profit": 10054.4,
-    "roi": 2244.3
-   },
-   "source": "mydealz"
-  },
-  {
    "id": "2898113",
    "title": "[Amazon] 4x 75 ml Odol-med3 Zahnpasta White & Shine (300 ml) für 2,45 € (2,20 € im Spar-Abo) statt 9,96 € – Preisfehler?",
    "link": "https://www.mydealz.de/deals/amazon-4x-75-ml-odol-med3-zahnpasta-white-shine-300-ml-fur-245-eur-220-eur-im-spar-abo-statt-996-eur-preisfehler-2898113?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=amazon-4x-75-ml-odol-med3-zahnpasta-white-shine-300-ml-fur-245-eur-220-eur-im-spar-abo-statt-996-eur-preisfehler-2898113",
@@ -375,7 +336,7 @@
    "normalPrice": 9.8,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-18T23:41:56+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
+   "lastSeen": "2026-12-24T14:27:01+00:00",
    "pageChecked": "2026-12-20T22:28:58+00:00",
    "temperature": 925,
    "expired": true,
@@ -437,7 +398,7 @@
    "title": "WAGO Anschlussklemmen 3-adrig, bis zu 6 mm², 30 Stück Preisfehler nur 6€ [Amazon.es]",
    "link": "https://www.mydealz.de/deals/wago-anschlussklemmen-3-adrig-bis-zu-6-mm2-30-stuck-preisfehler-nur-6eur-amazones-2900547?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=wago-anschlussklemmen-3-adrig-bis-zu-6-mm2-30-stuck-preisfehler-nur-6eur-amazones-2900547",
    "merchant": "Amazon.es",
-   "image": "https://static.mydealz.de/threads/raw/mDrMV/2900547_1/re/300x300/qt/60/2900547_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/mDrMV/2900547_1/re/150x150/qt/55/2900547_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -447,7 +408,7 @@
    "snippet": "12,54€ - Amazon.es \n \nHi zusammen, (highfive) \n\nMuss eigentlich ein Preisfehler sein...\n\nVersand aus amazon Spanien\n\n \nSchnell sein kann sich lohnen!\n\n \n\nEINFACHE BEDIENUNG: Hebel hoch, Treiber einführen, Hebel runter; schnelle werkzeuglose Installation in Sekundenschnelle.\n\nVIEL",
    "price": 12.54,
    "firstSeen": "2026-12-23T09:08:47+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
+   "lastSeen": "2026-12-24T14:27:01+00:00",
    "pageChecked": "2026-12-24T14:12:04+00:00",
    "normalPrice": 24.14,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -621,7 +582,7 @@
    "price": 2676.86,
    "firstSeen": "2026-12-23T12:11:53+00:00",
    "lastSeen": "2026-12-23T12:59:44+00:00",
-   "pageChecked": "2026-12-24T13:23:58+00:00",
+   "pageChecked": "2026-12-24T14:27:03+00:00",
    "normalPrice": 4199.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 253,
@@ -700,7 +661,7 @@
    "normalPrice": 8.37,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-22T14:22:17+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
+   "lastSeen": "2026-12-24T14:27:01+00:00",
    "pageChecked": "2026-12-24T13:24:00+00:00",
    "temperature": 1518,
    "expired": true,
@@ -736,7 +697,7 @@
    "source": "mydealz",
    "snippet": "3,99€ - Lidl \n \nFrische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
    "firstSeen": "2026-12-21T07:21:04+00:00",
-   "lastSeen": "2026-12-24T14:12:01+00:00",
+   "lastSeen": "2026-12-24T14:27:01+00:00",
    "pageChecked": "2026-12-23T06:49:49+00:00",
    "temperature": 785,
    "expired": true,
