@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:38:19+00:00",
+ "updated": "2026-12-25T08:51:15+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -50,8 +50,51 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "2901472",
+  "dealdoktor-2f3829dfbd"
+ ],
  "deals": [
+  {
+   "id": "2901472",
+   "title": "[Preisfehler?] REHAU RAUTHERM FW 50 x 4,6 mm Heizungsrohr 50 m Bund für Wärmepumpen, Nahwärme und große Volumenströme",
+   "link": "https://www.mydealz.de/deals/preisfehler-rehau-rautherm-fw-50-x-46-mm-heizungsrohr-50-m-bund-fur-warmepumpen-nahwarme-und-grosse-volumenstrome-2901472?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=preisfehler-rehau-rautherm-fw-50-x-46-mm-heizungsrohr-50-m-bund-fur-warmepumpen-nahwarme-und-grosse-volumenstrome-2901472",
+   "merchant": "Raleo",
+   "image": "https://static.mydealz.de/threads/raw/AQS68/2901472_1/re/300x300/qt/60/2901472_1.jpg",
+   "categories": [
+    "Garten & Baumarkt"
+   ],
+   "published": "2026-12-25T08:48:35+00:00",
+   "inGroup": false,
+   "source": "mydealz",
+   "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
+   "price": 103.9,
+   "firstSeen": "2026-12-25T08:51:04+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
+   "pageChecked": "2026-12-25T08:51:05+00:00",
+   "normalPrice": 920.5,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 60,
+   "expired": false,
+   "local": false,
+   "shippingCost": 69.0,
+   "discount": 88.7,
+   "scoreParts": {
+    "rabatt": 45,
+    "ersparnis": 15,
+    "community": 6,
+    "frische": 10,
+    "preisfehler": 6,
+    "lokal": 0
+   },
+   "score": 82,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 644.35,
+    "profit": 534.45,
+    "roi": 514.4
+   }
+  },
   {
    "id": "2899755",
    "title": "Preisfehler: 2x 400ml Garnier Mizellenwasser (günstiger als eine Packung) - Prime",
@@ -69,7 +112,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
    "pageChecked": "2026-12-23T18:28:50+00:00",
    "temperature": 4540,
    "expired": false,
@@ -185,7 +228,7 @@
    "price": 10.49,
    "firstSeen": "2026-12-23T14:40:20+00:00",
    "lastSeen": "2026-12-23T15:20:46+00:00",
-   "pageChecked": "2026-12-25T07:53:21+00:00",
+   "pageChecked": "2026-12-25T08:51:07+00:00",
    "normalPrice": 14.99,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 416,
@@ -252,7 +295,7 @@
    "title": "[Edeka] Gutscheinfehler / Preisfehler - Pringles für 0,59€ pro Stück bei Kauf von 2 Packungen",
    "link": "https://www.mydealz.de/deals/edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139",
    "merchant": "EDEKA",
-   "image": "https://static.mydealz.de/threads/raw/yw40f/2901139_1/re/150x150/qt/55/2901139_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/yw40f/2901139_1/re/300x300/qt/60/2901139_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -262,9 +305,9 @@
    "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nNein Deal ist nicht doppelt! Hier funktioniert es mit 2 Pringles Dosen, ohne Cheez IT. \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt es Pringles im Angebot für 1,19 mit",
    "price": 1.18,
    "firstSeen": "2026-12-24T10:17:39+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
-   "pageChecked": "2026-12-25T07:53:25+00:00",
-   "temperature": 1858,
+   "lastSeen": "2026-12-25T08:51:04+00:00",
+   "pageChecked": "2026-12-25T08:51:11+00:00",
+   "temperature": 1940,
    "expired": false,
    "local": true,
    "discount": null,
@@ -294,7 +337,7 @@
    "source": "mydealz",
    "snippet": "Steam \n \n Das Wichtigste zuerst, diesen Deal bitte nicht Aktivieren, oder Löschen (aus Archivierungsgründen/ um es im Nachhinein nachzuvollziehen). \n \nHier erstmal der Stand der Dinge, damit der Deal nicht falsch wieder aktiviert wird (wie das über die letzten Stunden schon mehrm",
    "firstSeen": "2026-12-18T11:28:35+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
    "pageChecked": "2026-12-20T11:05:04+00:00",
    "price": 0.0,
    "normalPrice": 5.99,
@@ -320,6 +363,36 @@
    }
   },
   {
+   "id": "dealdoktor-2f3829dfbd",
+   "title": "Preisfehler?! 2x Garnier SkinActive Mizellenwasser (400 ml) für 3,42€ im Spar-Abo – über 50% unter Drogeriepreis!",
+   "link": "https://www.dealdoktor.de/2x-garnier-skinactive-mizellenwasser/",
+   "categories": [
+    "Drogerie",
+    "Skincare"
+   ],
+   "published": "2026-12-25T08:44:09+00:00",
+   "inGroup": false,
+   "source": "dealdoktor",
+   "snippet": "Warum extra den Weg in die Drogerie auf sich nehmen, wenn ihr eines der beliebtesten Reinigungsprodukte für empfindliche Haut gerade deutlich günstiger direkt an die Haustür geliefert bekommt? Bei Amazon sichert ihr euch das 2er-Pack Garnier SkinActive Mizellenwasser (je 400 ml) ",
+   "price": 3.42,
+   "normalPrice": 3.6,
+   "normalPriceSource": "aus Dealtext",
+   "firstSeen": "2026-12-25T08:51:04+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
+   "discount": 5.0,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 10,
+    "preisfehler": 6,
+    "lokal": 0
+   },
+   "score": 24,
+   "resaleFactor": 0.0,
+   "resale": null
+  },
+  {
    "id": "2898113",
    "title": "[Amazon] 4x 75 ml Odol-med3 Zahnpasta White & Shine (300 ml) für 2,45 € (2,20 € im Spar-Abo) statt 9,96 € – Preisfehler?",
    "link": "https://www.mydealz.de/deals/amazon-4x-75-ml-odol-med3-zahnpasta-white-shine-300-ml-fur-245-eur-220-eur-im-spar-abo-statt-996-eur-preisfehler-2898113?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=amazon-4x-75-ml-odol-med3-zahnpasta-white-shine-300-ml-fur-245-eur-220-eur-im-spar-abo-statt-996-eur-preisfehler-2898113",
@@ -336,7 +409,7 @@
    "normalPrice": 9.8,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-18T23:41:56+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
    "pageChecked": "2026-12-20T22:28:58+00:00",
    "temperature": 925,
    "expired": true,
@@ -492,7 +565,7 @@
    "title": "WAGO Anschlussklemmen 3-adrig, bis zu 6 mm², 30 Stück Preisfehler nur 6€ [Amazon.es]",
    "link": "https://www.mydealz.de/deals/wago-anschlussklemmen-3-adrig-bis-zu-6-mm2-30-stuck-preisfehler-nur-6eur-amazones-2900547?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=wago-anschlussklemmen-3-adrig-bis-zu-6-mm2-30-stuck-preisfehler-nur-6eur-amazones-2900547",
    "merchant": "Amazon.es",
-   "image": "https://static.mydealz.de/threads/raw/mDrMV/2900547_1/re/150x150/qt/55/2900547_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/mDrMV/2900547_1/re/300x300/qt/60/2900547_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -502,8 +575,8 @@
    "snippet": "12,54€ - Amazon.es \n \nHi zusammen, (highfive) \n\nMuss eigentlich ein Preisfehler sein...\n\nVersand aus amazon Spanien\n\n \nSchnell sein kann sich lohnen!\n\n \n\nEINFACHE BEDIENUNG: Hebel hoch, Treiber einführen, Hebel runter; schnelle werkzeuglose Installation in Sekundenschnelle.\n\nVIEL",
    "price": 12.54,
    "firstSeen": "2026-12-23T09:08:47+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
-   "pageChecked": "2026-12-25T07:53:23+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
+   "pageChecked": "2026-12-25T08:51:09+00:00",
    "normalPrice": 24.14,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 260,
@@ -621,7 +694,7 @@
    "price": 2676.86,
    "firstSeen": "2026-12-23T12:11:53+00:00",
    "lastSeen": "2026-12-23T12:59:44+00:00",
-   "pageChecked": "2026-12-25T07:53:27+00:00",
+   "pageChecked": "2026-12-25T08:51:13+00:00",
    "normalPrice": 4199.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "temperature": 253,
@@ -661,7 +734,7 @@
    "normalPrice": 8.37,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-22T14:22:17+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
    "pageChecked": "2026-12-24T13:24:00+00:00",
    "temperature": 1518,
    "expired": true,
@@ -697,7 +770,7 @@
    "source": "mydealz",
    "snippet": "3,99€ - Lidl \n \nFrische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
    "firstSeen": "2026-12-21T07:21:04+00:00",
-   "lastSeen": "2026-12-25T08:38:19+00:00",
+   "lastSeen": "2026-12-25T08:51:04+00:00",
    "pageChecked": "2026-12-23T06:49:49+00:00",
    "temperature": 785,
    "expired": true,
