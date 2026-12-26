@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:31:21+00:00",
+ "updated": "2026-12-26T07:46:26+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -53,45 +53,6 @@
  "newIds": [],
  "deals": [
   {
-   "id": "2901866",
-   "title": "5kg Battle Rasensamen Antizyklisch Garten @ Amazon (2,51€/kg) Pfehler",
-   "link": "https://www.mydealz.de/deals/5kg-battle-rasensamen-antizyklisch-garten-at-amazon-251eurkg-pfehler-2901866?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=5kg-battle-rasensamen-antizyklisch-garten-at-amazon-251eurkg-pfehler-2901866",
-   "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/UnbAM/2901866_1/re/150x150/qt/55/2901866_1.jpg",
-   "categories": [
-    "Garten & Baumarkt"
-   ],
-   "published": "2026-12-26T06:30:46+00:00",
-   "inGroup": false,
-   "source": "mydealz",
-   "snippet": "12,54€ - Amazon \n \n Moin,\n Amazon hat derzeit das 5kg Gebinde Semillas Batlle Gran Resistencia für nur 12,45€ drinnen. (Das Kilo Gebinde kostet 10,32€... also eher ein Preis Fehler wenn man das so nennen will)\n Auch wenn die Samen vom letzten Jahr (26) sind und keine RSM Zertifiz",
-   "price": 12.54,
-   "firstSeen": "2026-12-26T06:40:31+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
-   "pageChecked": "2026-12-26T06:40:32+00:00",
-   "normalPrice": 53.0,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 54,
-   "expired": false,
-   "local": false,
-   "discount": 76.3,
-   "scoreParts": {
-    "rabatt": 39,
-    "ersparnis": 8,
-    "community": 6,
-    "frische": 10,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 65,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 37.1,
-    "profit": 18.56,
-    "roi": 148.0
-   }
-  },
-  {
    "id": "2899755",
    "title": "Preisfehler: 2x 400ml Garnier Mizellenwasser (günstiger als eine Packung) - Prime",
    "link": "https://www.mydealz.de/deals/preisfehler-2x-400ml-garnier-mizellenwasser-gunstiger-als-eine-packung-2899755?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-2x-400ml-garnier-mizellenwasser-gunstiger-als-eine-packung-2899755",
@@ -108,7 +69,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "pageChecked": "2026-12-23T18:28:50+00:00",
    "temperature": 4540,
    "expired": false,
@@ -262,7 +223,7 @@
    "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
    "price": 103.9,
    "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "pageChecked": "2026-12-26T07:16:22+00:00",
    "normalPrice": 920.5,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -288,6 +249,36 @@
    }
   },
   {
+   "id": "dealdoktor-2f3829dfbd",
+   "title": "Preisfehler?! 2x Garnier SkinActive Mizellenwasser (400 ml) für 3,42€ im Spar-Abo – über 50% unter Drogeriepreis!",
+   "link": "https://www.dealdoktor.de/2x-garnier-skinactive-mizellenwasser/",
+   "categories": [
+    "Drogerie",
+    "Skincare"
+   ],
+   "published": "2026-12-26T07:45:00+00:00",
+   "inGroup": false,
+   "source": "dealdoktor",
+   "snippet": "Warum extra den Weg in die Drogerie auf sich nehmen, wenn ihr eines der beliebtesten Reinigungsprodukte für empfindliche Haut gerade deutlich günstiger direkt an die Haustür geliefert bekommt? Bei Amazon sichert ihr euch das 2er-Pack Garnier SkinActive Mizellenwasser (je 400 ml) ",
+   "price": 3.42,
+   "normalPrice": 3.6,
+   "normalPriceSource": "aus Dealtext",
+   "firstSeen": "2026-12-25T08:51:04+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
+   "discount": 5.0,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 10,
+    "preisfehler": 6,
+    "lokal": 0
+   },
+   "score": 24,
+   "resaleFactor": 0.0,
+   "resale": null
+  },
+  {
    "id": "2901139",
    "title": "[Edeka] Gutscheinfehler / Preisfehler - Pringles für 0,59€ pro Stück bei Kauf von 2 Packungen",
    "link": "https://www.mydealz.de/deals/edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139",
@@ -302,7 +293,7 @@
    "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nNein Deal ist nicht doppelt! Hier funktioniert es mit 2 Pringles Dosen, ohne Cheez IT. \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt es Pringles im Angebot für 1,19 mit",
    "price": 1.18,
    "firstSeen": "2026-12-24T10:17:39+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "pageChecked": "2026-12-26T07:16:24+00:00",
    "temperature": 2148,
    "expired": false,
@@ -404,7 +395,7 @@
    "source": "schnaeppchenfuchs",
    "snippet": "Preisfehler, Blitzdeals und Gutscheine mit begrenzter Stückzahl sind oft weg, bevor ihr überhaupt davon erfahrt. Nicht mit unserem WhatsApp-Kanal: Dort landen die besten Deals direkt auf eurem Handy, und ihr seid schneller als alle anderen. 🦊Jetzt dem WhatsApp-Kanal vom Schnäppch",
    "firstSeen": "2026-12-18T19:17:19+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "discount": null,
    "scoreParts": {
     "rabatt": 0,
@@ -419,34 +410,43 @@
    "resale": null
   },
   {
-   "id": "dealdoktor-2f3829dfbd",
-   "title": "Preisfehler?! 2x Garnier SkinActive Mizellenwasser (400 ml) für 3,42€ im Spar-Abo – über 50% unter Drogeriepreis!",
-   "link": "https://www.dealdoktor.de/2x-garnier-skinactive-mizellenwasser/",
+   "id": "2901866",
+   "title": "5kg Battle Rasensamen Antizyklisch Garten @ Amazon (2,51€/kg) Pfehler",
+   "link": "https://www.mydealz.de/deals/5kg-battle-rasensamen-antizyklisch-garten-at-amazon-251eurkg-pfehler-2901866?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=5kg-battle-rasensamen-antizyklisch-garten-at-amazon-251eurkg-pfehler-2901866",
+   "merchant": "Amazon",
+   "image": "https://static.mydealz.de/threads/raw/UnbAM/2901866_1/re/300x300/qt/60/2901866_1.jpg",
    "categories": [
-    "Drogerie",
-    "Skincare"
+    "Garten & Baumarkt"
    ],
-   "published": "2026-12-25T08:44:09+00:00",
+   "published": "2026-12-26T06:30:46+00:00",
    "inGroup": false,
-   "source": "dealdoktor",
-   "snippet": "Warum extra den Weg in die Drogerie auf sich nehmen, wenn ihr eines der beliebtesten Reinigungsprodukte für empfindliche Haut gerade deutlich günstiger direkt an die Haustür geliefert bekommt? Bei Amazon sichert ihr euch das 2er-Pack Garnier SkinActive Mizellenwasser (je 400 ml) ",
-   "price": 3.42,
-   "normalPrice": 3.6,
-   "normalPriceSource": "aus Dealtext",
-   "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-25T10:45:49+00:00",
-   "discount": 5.0,
+   "source": "mydealz",
+   "snippet": "12,54€ - Amazon \n \n Moin,\n Amazon hat derzeit das 5kg Gebinde Semillas Batlle Gran Resistencia für nur 12,45€ drinnen. (Das Kilo Gebinde kostet 10,32€... also eher ein Preis Fehler wenn man das so nennen will)\n Auch wenn die Samen vom letzten Jahr (26) sind und keine RSM Zertifiz",
+   "price": 12.54,
+   "firstSeen": "2026-12-26T06:40:31+00:00",
+   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "pageChecked": "2026-12-26T07:46:22+00:00",
+   "normalPrice": 53.0,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 63,
+   "expired": true,
+   "local": false,
+   "discount": 76.3,
    "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 8,
-    "frische": 3,
-    "preisfehler": 6,
+    "rabatt": 39,
+    "ersparnis": 8,
+    "community": 6,
+    "frische": 10,
+    "preisfehler": 2,
     "lokal": 0
    },
-   "score": 17,
-   "resaleFactor": 0.0,
-   "resale": null
+   "score": 20,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 37.1,
+    "profit": 18.56,
+    "roi": 148.0
+   }
   },
   {
    "id": "2899667",
@@ -530,7 +530,7 @@
    "snippet": "12,54€ - Amazon.es \n \nHi zusammen, (highfive) \n\nMuss eigentlich ein Preisfehler sein...\n\nVersand aus amazon Spanien\n\n \nSchnell sein kann sich lohnen!\n\n \n\nEINFACHE BEDIENUNG: Hebel hoch, Treiber einführen, Hebel runter; schnelle werkzeuglose Installation in Sekundenschnelle.\n\nVIEL",
    "price": 12.54,
    "firstSeen": "2026-12-23T09:08:47+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "pageChecked": "2026-12-25T08:51:09+00:00",
    "normalPrice": 24.14,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -689,7 +689,7 @@
    "normalPrice": 8.37,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-22T14:22:17+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "pageChecked": "2026-12-24T13:24:00+00:00",
    "temperature": 1518,
    "expired": true,
@@ -729,7 +729,7 @@
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-25T09:06:04+00:00",
    "lastSeen": "2026-12-25T09:45:21+00:00",
-   "pageChecked": "2026-12-26T06:40:34+00:00",
+   "pageChecked": "2026-12-26T07:46:24+00:00",
    "temperature": 121,
    "expired": true,
    "local": false,
@@ -764,7 +764,7 @@
    "source": "mydealz",
    "snippet": "3,99€ - Lidl \n \nFrische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
    "firstSeen": "2026-12-21T07:21:04+00:00",
-   "lastSeen": "2026-12-26T07:31:21+00:00",
+   "lastSeen": "2026-12-26T07:46:21+00:00",
    "pageChecked": "2026-12-23T06:49:49+00:00",
    "temperature": 785,
    "expired": true,
