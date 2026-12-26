@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:18:46+00:00",
+ "updated": "2026-12-26T18:33:44+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -69,7 +69,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-26T18:18:46+00:00",
+   "lastSeen": "2026-12-26T18:33:44+00:00",
    "pageChecked": "2026-12-23T18:28:50+00:00",
    "temperature": 4540,
    "expired": false,
@@ -223,7 +223,7 @@
    "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
    "price": 103.9,
    "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-26T18:18:46+00:00",
+   "lastSeen": "2026-12-26T18:33:44+00:00",
    "pageChecked": "2026-12-26T18:17:57+00:00",
    "normalPrice": 920.5,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -263,7 +263,7 @@
    "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nNein Deal ist nicht doppelt! Hier funktioniert es mit 2 Pringles Dosen, ohne Cheez IT. \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt es Pringles im Angebot für 1,19 mit",
    "price": 1.18,
    "firstSeen": "2026-12-24T10:17:39+00:00",
-   "lastSeen": "2026-12-26T18:18:46+00:00",
+   "lastSeen": "2026-12-26T18:33:44+00:00",
    "pageChecked": "2026-12-26T09:12:03+00:00",
    "temperature": 2190,
    "expired": false,
@@ -314,36 +314,6 @@
    "merchant": "Aral"
   },
   {
-   "id": "dealdoktor-2f3829dfbd",
-   "title": "Preisfehler?! 2x Garnier SkinActive Mizellenwasser (400 ml) für 3,42€ im Spar-Abo – über 50% unter Drogeriepreis!",
-   "link": "https://www.dealdoktor.de/2x-garnier-skinactive-mizellenwasser/",
-   "categories": [
-    "Drogerie",
-    "Skincare"
-   ],
-   "published": "2026-12-26T07:45:00+00:00",
-   "inGroup": false,
-   "source": "dealdoktor",
-   "snippet": "Warum extra den Weg in die Drogerie auf sich nehmen, wenn ihr eines der beliebtesten Reinigungsprodukte für empfindliche Haut gerade deutlich günstiger direkt an die Haustür geliefert bekommt? Bei Amazon sichert ihr euch das 2er-Pack Garnier SkinActive Mizellenwasser (je 400 ml) ",
-   "price": 3.42,
-   "normalPrice": 3.6,
-   "normalPriceSource": "aus Dealtext",
-   "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-26T09:42:00+00:00",
-   "discount": 5.0,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 8,
-    "frische": 7,
-    "preisfehler": 6,
-    "lokal": 0
-   },
-   "score": 21,
-   "resaleFactor": 0.0,
-   "resale": null
-  },
-  {
    "id": "2899856",
    "title": "[Amazon] Michelin Pilot Sport 4S 255/40 R21 105Y XL MO1 Sommerreifen für 137,45€ inkl. Versand (Vergleich 402,98€)",
    "link": "https://www.mydealz.de/deals/amazon-michelin-pilot-sport-4s-25540-r21-105y-xl-mo1-sommerreifen-fur-13745eur-inkl-versand-vergleich-40298eur-2899856?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-michelin-pilot-sport-4s-25540-r21-105y-xl-mo1-sommerreifen-fur-13745eur-inkl-versand-vergleich-40298eur-2899856",
@@ -381,6 +351,36 @@
     "profit": 98.34,
     "roi": 71.5
    }
+  },
+  {
+   "id": "dealdoktor-2f3829dfbd",
+   "title": "Preisfehler?! 2x Garnier SkinActive Mizellenwasser (400 ml) für 3,42€ im Spar-Abo – über 50% unter Drogeriepreis!",
+   "link": "https://www.dealdoktor.de/2x-garnier-skinactive-mizellenwasser/",
+   "categories": [
+    "Drogerie",
+    "Skincare"
+   ],
+   "published": "2026-12-26T07:45:00+00:00",
+   "inGroup": false,
+   "source": "dealdoktor",
+   "snippet": "Warum extra den Weg in die Drogerie auf sich nehmen, wenn ihr eines der beliebtesten Reinigungsprodukte für empfindliche Haut gerade deutlich günstiger direkt an die Haustür geliefert bekommt? Bei Amazon sichert ihr euch das 2er-Pack Garnier SkinActive Mizellenwasser (je 400 ml) ",
+   "price": 3.42,
+   "normalPrice": 3.6,
+   "normalPriceSource": "aus Dealtext",
+   "firstSeen": "2026-12-25T08:51:04+00:00",
+   "lastSeen": "2026-12-26T09:42:00+00:00",
+   "discount": 5.0,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 6,
+    "preisfehler": 6,
+    "lokal": 0
+   },
+   "score": 20,
+   "resaleFactor": 0.0,
+   "resale": null
   },
   {
    "id": "2901948",
@@ -569,7 +569,7 @@
    "snippet": "12,54€ - Amazon.es \n \nHi zusammen, (highfive) \n\nMuss eigentlich ein Preisfehler sein...\n\nVersand aus amazon Spanien\n\n \nSchnell sein kann sich lohnen!\n\n \n\nEINFACHE BEDIENUNG: Hebel hoch, Treiber einführen, Hebel runter; schnelle werkzeuglose Installation in Sekundenschnelle.\n\nVIEL",
    "price": 12.54,
    "firstSeen": "2026-12-23T09:08:47+00:00",
-   "lastSeen": "2026-12-26T18:18:46+00:00",
+   "lastSeen": "2026-12-26T18:33:44+00:00",
    "pageChecked": "2026-12-25T08:51:09+00:00",
    "normalPrice": 24.14,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -728,7 +728,7 @@
    "normalPrice": 8.37,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-22T14:22:17+00:00",
-   "lastSeen": "2026-12-26T18:18:46+00:00",
+   "lastSeen": "2026-12-26T18:33:44+00:00",
    "pageChecked": "2026-12-24T13:24:00+00:00",
    "temperature": 1518,
    "expired": true,
@@ -803,7 +803,7 @@
    "source": "mydealz",
    "snippet": "3,99€ - Lidl \n \nFrische Ente, laut Werbung kg 3.99€ mit Lidl plus. An der Kasse geht die 2.3kg Ente mit 3.99€ durch. Also schnell sein und versuchen bevor es im System korrigiert wird. Viel Erfolg.",
    "firstSeen": "2026-12-21T07:21:04+00:00",
-   "lastSeen": "2026-12-26T18:18:46+00:00",
+   "lastSeen": "2026-12-26T18:33:44+00:00",
    "pageChecked": "2026-12-23T06:49:49+00:00",
    "temperature": 785,
    "expired": true,
