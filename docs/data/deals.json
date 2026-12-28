@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:36:00+00:00",
+ "updated": "2026-12-28T14:50:50+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -69,7 +69,7 @@
    "normalPrice": 7.9,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-21T19:19:48+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-23T18:28:50+00:00",
    "temperature": 4540,
    "expired": false,
@@ -131,45 +131,6 @@
    }
   },
   {
-   "id": "2899643",
-   "title": "[856,84€ eff.] Hisense 85\" E8S miniLED QLED Fernseher (264 Dimmingzonen, 144Hz, 400-600cd/m², 5.000:1) + 3% Cashback",
-   "link": "https://www.mydealz.de/deals/85684eur-eff-hisense-85-e8s-miniled-qled-fernseher-264-dimmingzonen-144hz-400-600cdm2-50001-3-cashback-2899643?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=85684eur-eff-hisense-85-e8s-miniled-qled-fernseher-264-dimmingzonen-144hz-400-600cdm2-50001-3-cashback-2899643",
-   "merchant": "Joybuy",
-   "image": "https://static.mydealz.de/threads/raw/TaP3o/2899643_1/re/300x300/qt/60/2899643_1.jpg",
-   "categories": [
-    "Elektronik"
-   ],
-   "published": "2026-12-21T14:36:27+00:00",
-   "inGroup": false,
-   "source": "mydealz",
-   "snippet": "879€ - Joybuy \n \n Bei Joybuy gibt es aktuell den Hisense 85\" E8S Mini-LED QLED Fernseher im Angebot:\n \n\n Hi-QLED MiniLED: Die Kombination aus Quantum-Dot-Farben und MiniLED-Hintergrundbeleuchtung mit 264 Dimmingzonen sorgt für hohe Helligkeit, kräftige Farben und starke Kontraste",
-   "price": 879.0,
-   "normalPrice": 1077.08,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "firstSeen": "2026-12-21T14:48:24+00:00",
-   "lastSeen": "2026-12-21T15:45:39+00:00",
-   "pageChecked": "2026-12-23T13:41:41+00:00",
-   "temperature": 280,
-   "expired": false,
-   "local": false,
-   "discount": 18.4,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 11,
-    "community": 13,
-    "frische": 0,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 26,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 753.96,
-    "profit": -131.04,
-    "roi": -14.9
-   }
-  },
-  {
    "id": "2901472",
    "title": "[Preisfehler?] REHAU RAUTHERM FW 50 x 4,6 mm Heizungsrohr 50 m Bund für Wärmepumpen, Nahwärme und große Volumenströme",
    "link": "https://www.mydealz.de/deals/preisfehler-rehau-rautherm-fw-50-x-46-mm-heizungsrohr-50-m-bund-fur-warmepumpen-nahwarme-und-grosse-volumenstrome-2901472?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-rehau-rautherm-fw-50-x-46-mm-heizungsrohr-50-m-bund-fur-warmepumpen-nahwarme-und-grosse-volumenstrome-2901472",
@@ -184,7 +145,7 @@
    "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
    "price": 103.9,
    "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-27T08:28:05+00:00",
    "normalPrice": 920.5,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -224,7 +185,7 @@
    "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nNein Deal ist nicht doppelt! Hier funktioniert es mit 2 Pringles Dosen, ohne Cheez IT. \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt es Pringles im Angebot für 1,19 mit",
    "price": 1.18,
    "firstSeen": "2026-12-24T10:17:39+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-26T09:12:03+00:00",
    "temperature": 2190,
    "expired": false,
@@ -286,7 +247,7 @@
    "title": "Preisfehler! Terra Canis Getreidefrei Hundenassfutter Wild /Huhn mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) -Prime",
    "link": "https://www.mydealz.de/deals/preisfehler-terra-canis-getreidefrei-hundenassfutter-wild-mit-kartoffeln-apfel-preiselbeeren-12-x-400-g-2902264?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-terra-canis-getreidefrei-hundenassfutter-wild-mit-kartoffeln-apfel-preiselbeeren-12-x-400-g-2902264",
    "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/6a1uA/2902264_1/re/300x300/qt/60/2902264_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/6a1uA/2902264_1/re/150x150/qt/55/2902264_1.jpg",
    "categories": [
     "Lebensmittel & Haushalt"
    ],
@@ -296,7 +257,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-28T14:35:54+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -464,7 +425,7 @@
    "title": "2er-Pack PUMA TR Sportstyle Trinkflasche (0,6 L, Puma Black) für 8,99 € (4,50 €/Stück) - wohl Preisfehler [Prime]",
    "link": "https://www.mydealz.de/deals/2er-pack-puma-tr-sportstyle-trinkflasche-06-l-puma-black-fur-899-eur-450-eurstuck-evtl-preisfehler-prime-2902671?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=2er-pack-puma-tr-sportstyle-trinkflasche-06-l-puma-black-fur-899-eur-450-eurstuck-evtl-preisfehler-prime-2902671",
    "merchant": "Amazon",
-   "image": "https://static.mydealz.de/threads/raw/GJ64A/2902671_1/re/300x300/qt/60/2902671_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/GJ64A/2902671_1/re/150x150/qt/55/2902671_1.jpg",
    "categories": [
     "Sport & Outdoor"
    ],
@@ -476,7 +437,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-28T14:35:52+00:00",
    "temperature": 69,
    "expired": true,
@@ -580,7 +541,7 @@
    "snippet": "12,54€ - Amazon.es \n \nHi zusammen, (highfive) \n\nMuss eigentlich ein Preisfehler sein...\n\nVersand aus amazon Spanien\n\n \nSchnell sein kann sich lohnen!\n\n \n\nEINFACHE BEDIENUNG: Hebel hoch, Treiber einführen, Hebel runter; schnelle werkzeuglose Installation in Sekundenschnelle.\n\nVIEL",
    "price": 12.54,
    "firstSeen": "2026-12-23T09:08:47+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-25T08:51:09+00:00",
    "normalPrice": 24.14,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -836,7 +797,7 @@
    "normalPrice": 8.37,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-22T14:22:17+00:00",
-   "lastSeen": "2026-12-28T14:35:51+00:00",
+   "lastSeen": "2026-12-28T14:50:50+00:00",
    "pageChecked": "2026-12-24T13:24:00+00:00",
    "temperature": 1518,
    "expired": true,
