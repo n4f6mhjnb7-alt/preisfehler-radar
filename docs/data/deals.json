@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:14:04+00:00",
+ "updated": "2026-12-30T11:29:03+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -50,7 +50,9 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "schnaeppchenfuchs-751f8bed3c"
+ ],
  "deals": [
   {
    "id": "2853888",
@@ -106,7 +108,7 @@
    "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
    "price": 103.9,
    "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-30T11:14:04+00:00",
+   "lastSeen": "2026-12-30T11:29:03+00:00",
    "pageChecked": "2026-12-27T08:28:05+00:00",
    "normalPrice": 920.5,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -132,6 +134,34 @@
    }
   },
   {
+   "id": "schnaeppchenfuchs-751f8bed3c",
+   "title": "PREISFEHLER?! 💡 Ledvance Office Line Panel Ellipse Pendelleuchte nur 39€ ✨",
+   "link": "https://schnaeppchenfuchs.com/angebote/ledvance-pendelleuchte-ellipse",
+   "image": "https://img-01.schnaeppchenfuchs.com/img/84/19/dc/Ledvance-Office-Pendelleuchte-Ellipse.png?fit=fillmax&bg=ffffff&w=300&h=150&q=70&auto=compress%2Cformat",
+   "categories": [
+    "Alltag"
+   ],
+   "published": "2026-12-30T11:27:00+00:00",
+   "inGroup": false,
+   "source": "schnaeppchenfuchs",
+   "snippet": "Ledvance Office Line Panel Ellipse Pendelleuchte für 38,90€ inkl. Versand bei iBood.de (Preisvergleich: 140€)Neutralweißes Licht (4000 K) mit 3.000 Lumen | 3-stufig dimmbar per Click-DIM | Blendfrei (UGR < 19) für Bildschirmarbeitsplätze ✨🦊 Verpasst nie wieder einen Preisfehler! ",
+   "price": 39.0,
+   "firstSeen": "2026-12-30T11:29:03+00:00",
+   "lastSeen": "2026-12-30T11:29:03+00:00",
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 8,
+    "frische": 10,
+    "preisfehler": 6,
+    "lokal": 0
+   },
+   "score": 24,
+   "resaleFactor": 0.6,
+   "resale": null
+  },
+  {
    "id": "2901139",
    "title": "[Edeka] Gutscheinfehler / Preisfehler - Pringles für 0,59€ pro Stück bei Kauf von 2 Packungen",
    "link": "https://www.mydealz.de/deals/edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=edeka-gutscheinfehler-preisfehler-pringles-fur-059eur-pro-stuck-bei-kauf-von-2-packungen-2901139",
@@ -146,7 +176,7 @@
    "snippet": "1,18€ - EDEKA \n \nServus zusammen! (highfive) \n\nNein Deal ist nicht doppelt! Hier funktioniert es mit 2 Pringles Dosen, ohne Cheez IT. \n\nJa ihr habt richtig gelesen, es gibt Pringles für 0,59€ durch einen Gutscheinfehler.\n\nMit der Edeka App gibt es Pringles im Angebot für 1,19 mit",
    "price": 1.18,
    "firstSeen": "2026-12-24T10:17:39+00:00",
-   "lastSeen": "2026-12-30T11:14:04+00:00",
+   "lastSeen": "2026-12-30T11:29:03+00:00",
    "pageChecked": "2026-12-26T09:12:03+00:00",
    "temperature": 2190,
    "expired": false,
@@ -179,7 +209,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2026-12-30T11:14:04+00:00",
+   "lastSeen": "2026-12-30T11:29:03+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -359,7 +389,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2026-12-30T11:14:04+00:00",
+   "lastSeen": "2026-12-30T11:29:03+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -396,7 +426,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2026-12-30T11:14:04+00:00",
+   "lastSeen": "2026-12-30T11:29:03+00:00",
    "pageChecked": "2026-12-30T10:44:03+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
