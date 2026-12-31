@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:19:32+00:00",
+ "updated": "2026-12-31T10:34:34+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -50,7 +50,9 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "2904511"
+ ],
  "deals": [
   {
    "id": "dealdoktor-09c9da710c",
@@ -102,7 +104,7 @@
    "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
    "price": 103.9,
    "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-31T10:19:32+00:00",
+   "lastSeen": "2026-12-31T10:34:32+00:00",
    "pageChecked": "2026-12-27T08:28:05+00:00",
    "normalPrice": 920.5,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -142,7 +144,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2026-12-31T10:19:32+00:00",
+   "lastSeen": "2026-12-31T10:34:32+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -334,6 +336,38 @@
    }
   },
   {
+   "id": "2904511",
+   "title": "Steam Metroidvania Sammeldeal: Frust Garantie und Controller Weitwurf",
+   "link": "https://www.mydealz.de/deals/steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511",
+   "merchant": "Steam",
+   "image": "https://static.mydealz.de/threads/raw/wYHLe/2904511_1/re/300x300/qt/60/2904511_1.jpg",
+   "categories": [
+    "Gaming"
+   ],
+   "published": "2026-12-31T10:22:18+00:00",
+   "inGroup": false,
+   "source": "mydealz",
+   "snippet": "Steam \n \n Hallo zusammen,\nhier ist noch ein letzter Sammeldeal im alten Jahr für euch! \nWer das Jahr mit ordentlichem Blutdruck beenden oder im neuen Jahr direkt an der eigenen Hand Augen Koordination zweifeln möchte, wird aktuell auf Steam fündig. \nIch habe euch mal aktuellen Me",
+   "firstSeen": "2026-12-31T10:34:32+00:00",
+   "lastSeen": "2026-12-31T10:34:32+00:00",
+   "pageChecked": "2026-12-31T10:34:32+00:00",
+   "temperature": 34,
+   "expired": false,
+   "local": false,
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 4,
+    "frische": 10,
+    "preisfehler": 2,
+    "lokal": 0
+   },
+   "score": 16,
+   "resaleFactor": 0.7,
+   "resale": null
+  },
+  {
    "id": "2902671",
    "title": "2er-Pack PUMA TR Sportstyle Trinkflasche (0,6 L, Puma Black) für 8,99 € (4,50 €/Stück) - wohl Preisfehler [Prime]",
    "link": "https://www.mydealz.de/deals/2er-pack-puma-tr-sportstyle-trinkflasche-06-l-puma-black-fur-899-eur-450-eurstuck-evtl-preisfehler-prime-2902671?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=2er-pack-puma-tr-sportstyle-trinkflasche-06-l-puma-black-fur-899-eur-450-eurstuck-evtl-preisfehler-prime-2902671",
@@ -350,7 +384,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2026-12-31T10:19:32+00:00",
+   "lastSeen": "2026-12-31T10:34:32+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -387,7 +421,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2026-12-31T10:19:32+00:00",
+   "lastSeen": "2026-12-31T10:34:32+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
