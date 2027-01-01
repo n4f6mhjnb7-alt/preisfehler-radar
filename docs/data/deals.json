@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:42:41+00:00",
+ "updated": "2027-01-01T08:51:27+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -104,7 +104,7 @@
    "normalPrice": 284.94,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-31T23:42:11+00:00",
-   "lastSeen": "2027-01-01T08:42:41+00:00",
+   "lastSeen": "2027-01-01T08:51:27+00:00",
    "pageChecked": "2027-01-01T07:57:42+00:00",
    "temperature": 670,
    "expired": true,
@@ -127,46 +127,6 @@
    }
   },
   {
-   "id": "2901472",
-   "title": "[Preisfehler?] REHAU RAUTHERM FW 50 x 4,6 mm Heizungsrohr 50 m Bund für Wärmepumpen, Nahwärme und große Volumenströme",
-   "link": "https://www.mydealz.de/deals/preisfehler-rehau-rautherm-fw-50-x-46-mm-heizungsrohr-50-m-bund-fur-warmepumpen-nahwarme-und-grosse-volumenstrome-2901472?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-rehau-rautherm-fw-50-x-46-mm-heizungsrohr-50-m-bund-fur-warmepumpen-nahwarme-und-grosse-volumenstrome-2901472",
-   "merchant": "Raleo",
-   "image": "https://static.mydealz.de/threads/raw/AQS68/2901472_1/re/150x150/qt/55/2901472_1.jpg",
-   "categories": [
-    "Garten & Baumarkt"
-   ],
-   "published": "2026-12-25T08:48:35+00:00",
-   "inGroup": true,
-   "source": "mydealz",
-   "snippet": "103,90€ - Raleo \n \n Hallo zusammen,\n heute mal ein etwas speziellerer Deal für die Häuslebauer, Sanierer und Wärmepumpen-Selbstbauer unter euch.\n Bei Raleo bekommt ihr aktuell einen kompletten 50-Meter-Bund REHAU RAUTHERM FW 50 x 4,6 mm für gerade einmal 34,90 € .\n Ich vermute hi",
-   "price": 103.9,
-   "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2027-01-01T08:42:41+00:00",
-   "pageChecked": "2026-12-27T08:28:05+00:00",
-   "normalPrice": 920.5,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 265,
-   "expired": true,
-   "local": false,
-   "shippingCost": 69.0,
-   "discount": 88.7,
-   "scoreParts": {
-    "rabatt": 45,
-    "ersparnis": 15,
-    "community": 13,
-    "frische": 0,
-    "preisfehler": 10,
-    "lokal": 0
-   },
-   "score": 25,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 644.35,
-    "profit": 534.45,
-    "roi": 514.4
-   }
-  },
-  {
    "id": "2902264",
    "title": "Preisfehler! Terra Canis Getreidefrei Hundenassfutter Wild /Huhn mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) -Prime",
    "link": "https://www.mydealz.de/deals/preisfehler-terra-canis-getreidefrei-hundenassfutter-wild-mit-kartoffeln-apfel-preiselbeeren-12-x-400-g-2902264?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-terra-canis-getreidefrei-hundenassfutter-wild-mit-kartoffeln-apfel-preiselbeeren-12-x-400-g-2902264",
@@ -181,7 +141,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2027-01-01T08:42:41+00:00",
+   "lastSeen": "2027-01-01T08:51:27+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -393,7 +353,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2027-01-01T08:42:41+00:00",
+   "lastSeen": "2027-01-01T08:51:27+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -430,7 +390,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2027-01-01T08:42:41+00:00",
+   "lastSeen": "2027-01-01T08:51:27+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
