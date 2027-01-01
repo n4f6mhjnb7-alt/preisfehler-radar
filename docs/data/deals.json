@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:30:41+00:00",
+ "updated": "2027-01-01T11:40:42+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -33,9 +33,9 @@
   },
   {
    "source": "schnaeppchenfuchs",
-   "url": "https://www.schnaeppchenfuchs.com/feed",
-   "ok": false,
-   "optional": false
+   "url": "https://www.schnaeppchenfuchs.com/rss",
+   "ok": true,
+   "items": 12
   },
   {
    "source": "mein-deal",
@@ -104,7 +104,7 @@
    "normalPrice": 284.94,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-31T23:42:11+00:00",
-   "lastSeen": "2027-01-01T11:30:41+00:00",
+   "lastSeen": "2027-01-01T11:40:42+00:00",
    "pageChecked": "2027-01-01T11:00:41+00:00",
    "temperature": 670,
    "expired": true,
@@ -141,7 +141,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2027-01-01T11:30:41+00:00",
+   "lastSeen": "2027-01-01T11:40:42+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -353,7 +353,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2027-01-01T11:30:41+00:00",
+   "lastSeen": "2027-01-01T11:40:42+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -390,7 +390,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2027-01-01T11:30:41+00:00",
+   "lastSeen": "2027-01-01T11:40:42+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
