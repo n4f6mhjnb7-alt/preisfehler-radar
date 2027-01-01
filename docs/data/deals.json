@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:42:54+00:00",
+ "updated": "2027-01-01T23:57:54+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -104,7 +104,7 @@
    "normalPrice": 284.94,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-31T23:42:11+00:00",
-   "lastSeen": "2027-01-01T23:42:54+00:00",
+   "lastSeen": "2027-01-01T23:57:52+00:00",
    "pageChecked": "2027-01-01T23:12:28+00:00",
    "temperature": 670,
    "expired": true,
@@ -141,7 +141,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2027-01-01T23:42:54+00:00",
+   "lastSeen": "2027-01-01T23:57:52+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -160,38 +160,6 @@
    "score": 20,
    "resaleFactor": 0.0,
    "resale": null
-  },
-  {
-   "id": "2901810",
-   "title": "137° - Preisfehler Aral Leipziger Straße Ultimate zum Preis E5",
-   "link": "https://www.mydealz.de/deals/preisfehler-aral-leipziger-strasse-ultimate-zum-preis-e5-2901810?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=preisfehler-aral-leipziger-strasse-ultimate-zum-preis-e5-2901810",
-   "image": "https://static.mydealz.de/threads/raw/SmCRo/2901810_1/re/300x300/qt/60/2901810_1.jpg",
-   "categories": [
-    "Auto & Motorrad"
-   ],
-   "published": "2026-12-25T23:46:41+00:00",
-   "inGroup": false,
-   "source": "mydealz",
-   "snippet": "Aral \n \nAn der Aral Tankstelle Leipziger Straße in Taucha ist aktuell der Ultimate 102 Benzin zum Preis von Super E5 Benzin erwerblich aufgrund eines technischen Fehler...",
-   "firstSeen": "2026-12-25T23:39:43+00:00",
-   "lastSeen": "2026-12-25T23:54:44+00:00",
-   "pageChecked": "2026-12-27T23:33:42+00:00",
-   "temperature": 1385,
-   "expired": false,
-   "local": true,
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 20,
-    "frische": 0,
-    "preisfehler": 6,
-    "lokal": -8
-   },
-   "score": 18,
-   "resaleFactor": 0.6,
-   "resale": null,
-   "merchant": "Aral"
   },
   {
    "id": "2902225",
@@ -353,7 +321,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2027-01-01T23:42:54+00:00",
+   "lastSeen": "2027-01-01T23:57:52+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -390,7 +358,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2027-01-01T23:42:54+00:00",
+   "lastSeen": "2027-01-01T23:57:52+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -527,7 +495,7 @@
    "price": 1.19,
    "firstSeen": "2027-01-01T12:42:39+00:00",
    "lastSeen": "2027-01-01T12:57:39+00:00",
-   "pageChecked": "2027-01-01T22:57:00+00:00",
+   "pageChecked": "2027-01-01T23:57:53+00:00",
    "temperature": 94,
    "expired": true,
    "local": true,
