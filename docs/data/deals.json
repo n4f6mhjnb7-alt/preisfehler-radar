@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:03:27+00:00",
+ "updated": "2027-01-02T04:20:33+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -33,9 +33,9 @@
   },
   {
    "source": "schnaeppchenfuchs",
-   "url": "https://www.schnaeppchenfuchs.com/feed",
-   "ok": false,
-   "optional": false
+   "url": "https://www.schnaeppchenfuchs.com/rss",
+   "ok": true,
+   "items": 12
   },
   {
    "source": "mein-deal",
@@ -52,45 +52,6 @@
  ],
  "newIds": [],
  "deals": [
-  {
-   "id": "2905463",
-   "title": "168° - WD Black SN770 1TB NVMe (Preisfehler?)",
-   "link": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
-   "merchant": "MediaMarkt",
-   "image": "https://static.mydealz.de/threads/raw/mIxBy/2905463_1/re/150x150/qt/55/2905463_1.jpg",
-   "categories": [
-    "Elektronik"
-   ],
-   "published": "2027-01-02T02:17:20+00:00",
-   "inGroup": true,
-   "source": "mydealz",
-   "snippet": "81,72€ - MediaMarkt \n \n• Modell: WDS100T3X0E SN770 NVME\n• Speicherplatz: 1 TB\n• SSD\n• Intern\n• Angegebene Größe: 0 Zoll",
-   "price": 81.72,
-   "firstSeen": "2027-01-02T02:20:30+00:00",
-   "lastSeen": "2027-01-02T04:03:27+00:00",
-   "pageChecked": "2027-01-02T03:18:30+00:00",
-   "normalPrice": 160.0,
-   "normalPriceSource": "mydealz-Vergleichspreis",
-   "temperature": 131,
-   "expired": false,
-   "local": false,
-   "discount": 48.9,
-   "scoreParts": {
-    "rabatt": 20,
-    "ersparnis": 9,
-    "community": 10,
-    "frische": 9,
-    "preisfehler": 10,
-    "lokal": 0
-   },
-   "score": 58,
-   "resaleFactor": 0.7,
-   "resale": {
-    "value": 112.0,
-    "profit": 24.28,
-    "roi": 29.7
-   }
-  },
   {
    "id": "dealdoktor-09c9da710c",
    "title": "MÖGLICHER PREISFEHLER?! Design Ledvance Office Line Pendelleuchte für 38,90€ (statt 140€) ✅ Bildschirmarbeitsplatztauglich (UGR < 19) & CRI > 90",
@@ -131,7 +92,7 @@
    "title": "[ Preisfehler ] Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD",
    "link": "https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752",
    "merchant": "voelkner",
-   "image": "https://static.mydealz.de/threads/raw/vGKii/2904752_1/re/150x150/qt/55/2904752_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/vGKii/2904752_1/re/300x300/qt/60/2904752_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -143,8 +104,8 @@
    "normalPrice": 284.94,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-31T23:42:11+00:00",
-   "lastSeen": "2027-01-02T04:03:27+00:00",
-   "pageChecked": "2027-01-02T03:18:32+00:00",
+   "lastSeen": "2027-01-02T04:20:24+00:00",
+   "pageChecked": "2027-01-02T04:20:29+00:00",
    "temperature": 670,
    "expired": true,
    "local": false,
@@ -180,7 +141,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2027-01-02T04:03:27+00:00",
+   "lastSeen": "2027-01-02T04:20:24+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -232,6 +193,45 @@
    "score": 18,
    "resaleFactor": 0.0,
    "resale": null
+  },
+  {
+   "id": "2905463",
+   "title": "168° - WD Black SN770 1TB NVMe (Preisfehler?)",
+   "link": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
+   "merchant": "MediaMarkt",
+   "image": "https://static.mydealz.de/threads/raw/mIxBy/2905463_1/re/300x300/qt/60/2905463_1.jpg",
+   "categories": [
+    "Elektronik"
+   ],
+   "published": "2027-01-02T02:17:20+00:00",
+   "inGroup": true,
+   "source": "mydealz",
+   "snippet": "81,72€ - MediaMarkt \n \n• Modell: WDS100T3X0E SN770 NVME\n• Speicherplatz: 1 TB\n• SSD\n• Intern\n• Angegebene Größe: 0 Zoll",
+   "price": 81.72,
+   "firstSeen": "2027-01-02T02:20:30+00:00",
+   "lastSeen": "2027-01-02T04:20:24+00:00",
+   "pageChecked": "2027-01-02T04:20:27+00:00",
+   "normalPrice": 160.0,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 168,
+   "expired": true,
+   "local": false,
+   "discount": 48.9,
+   "scoreParts": {
+    "rabatt": 20,
+    "ersparnis": 9,
+    "community": 11,
+    "frische": 9,
+    "preisfehler": 10,
+    "lokal": 0
+   },
+   "score": 18,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 112.0,
+    "profit": 24.28,
+    "roi": 29.7
+   }
   },
   {
    "id": "2901948",
@@ -287,7 +287,7 @@
    "snippet": "Steam \n \n Hallo zusammen,\nhier ist noch ein letzter Sammeldeal im alten Jahr für euch! \nWer das Jahr mit ordentlichem Blutdruck beenden oder im neuen Jahr direkt an der eigenen Hand Augen Koordination zweifeln möchte, wird aktuell auf Steam fündig. \nIch habe euch mal aktuellen Me",
    "firstSeen": "2026-12-31T10:34:32+00:00",
    "lastSeen": "2026-12-31T11:15:50+00:00",
-   "pageChecked": "2027-01-02T03:18:34+00:00",
+   "pageChecked": "2027-01-02T04:20:31+00:00",
    "temperature": 375,
    "expired": false,
    "local": false,
@@ -360,7 +360,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2027-01-02T04:03:27+00:00",
+   "lastSeen": "2027-01-02T04:20:24+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -397,7 +397,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2027-01-02T04:03:27+00:00",
+   "lastSeen": "2027-01-02T04:20:24+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -534,7 +534,7 @@
    "price": 1.19,
    "firstSeen": "2027-01-01T12:42:39+00:00",
    "lastSeen": "2027-01-01T12:57:39+00:00",
-   "pageChecked": "2027-01-02T03:14:20+00:00",
+   "pageChecked": "2027-01-02T04:20:25+00:00",
    "temperature": 94,
    "expired": true,
    "local": true,
