@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:05:34+00:00",
+ "updated": "2027-01-02T02:20:36+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -50,7 +50,9 @@
    "items": 16
   }
  ],
- "newIds": [],
+ "newIds": [
+  "2905463"
+ ],
  "deals": [
   {
    "id": "dealdoktor-09c9da710c",
@@ -92,7 +94,7 @@
    "title": "[ Preisfehler ] Lenco Beamer LPJ-960SI LCD 300 ANSI-Lumen 1920 x 1080 Full HD",
    "link": "https://www.mydealz.de/deals/preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lenco-beamer-lpj-960si-lcd-300-ansi-lumen-1920-x-1080-full-hd-2904752",
    "merchant": "voelkner",
-   "image": "https://static.mydealz.de/threads/raw/vGKii/2904752_1/re/150x150/qt/55/2904752_1.jpg",
+   "image": "https://static.mydealz.de/threads/raw/vGKii/2904752_1/re/300x300/qt/60/2904752_1.jpg",
    "categories": [
     "Elektronik"
    ],
@@ -104,8 +106,8 @@
    "normalPrice": 284.94,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-31T23:42:11+00:00",
-   "lastSeen": "2027-01-02T02:05:32+00:00",
-   "pageChecked": "2027-01-02T01:13:25+00:00",
+   "lastSeen": "2027-01-02T02:20:30+00:00",
+   "pageChecked": "2027-01-02T02:20:32+00:00",
    "temperature": 670,
    "expired": true,
    "local": false,
@@ -114,7 +116,7 @@
     "rabatt": 41,
     "ersparnis": 12,
     "community": 18,
-    "frische": 3,
+    "frische": 2,
     "preisfehler": 10,
     "lokal": 0
    },
@@ -141,7 +143,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2027-01-02T02:05:32+00:00",
+   "lastSeen": "2027-01-02T02:20:30+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -195,38 +197,6 @@
    "resale": null
   },
   {
-   "id": "2904511",
-   "title": "Steam Metroidvania Sammeldeal: Frust Garantie und Controller Weitwurf",
-   "link": "https://www.mydealz.de/deals/steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511",
-   "merchant": "Steam",
-   "image": "https://static.mydealz.de/threads/raw/wYHLe/2904511_1/re/300x300/qt/60/2904511_1.jpg",
-   "categories": [
-    "Gaming"
-   ],
-   "published": "2026-12-31T10:22:18+00:00",
-   "inGroup": false,
-   "source": "mydealz",
-   "snippet": "Steam \n \n Hallo zusammen,\nhier ist noch ein letzter Sammeldeal im alten Jahr für euch! \nWer das Jahr mit ordentlichem Blutdruck beenden oder im neuen Jahr direkt an der eigenen Hand Augen Koordination zweifeln möchte, wird aktuell auf Steam fündig. \nIch habe euch mal aktuellen Me",
-   "firstSeen": "2026-12-31T10:34:32+00:00",
-   "lastSeen": "2026-12-31T11:15:50+00:00",
-   "pageChecked": "2027-01-02T01:13:27+00:00",
-   "temperature": 375,
-   "expired": false,
-   "local": false,
-   "discount": null,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 15,
-    "frische": 1,
-    "preisfehler": 2,
-    "lokal": 0
-   },
-   "score": 18,
-   "resaleFactor": 0.7,
-   "resale": null
-  },
-  {
    "id": "2901948",
    "title": "Antizyklisch 5kg Rasensamen mit Dünger Semillas Batlle Rasenreparatur Garten Rasen Pfehler (Prime)",
    "link": "https://www.mydealz.de/deals/antizyklisch-5kg-rasensamen-mit-dunger-semillas-batlle-rasenreparatur-garten-rasen-pfehler-2901948?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=antizyklisch-5kg-rasensamen-mit-dunger-semillas-batlle-rasenreparatur-garten-rasen-pfehler-2901948",
@@ -263,6 +233,77 @@
     "value": 32.19,
     "profit": 13.82,
     "roi": 111.7
+   }
+  },
+  {
+   "id": "2904511",
+   "title": "Steam Metroidvania Sammeldeal: Frust Garantie und Controller Weitwurf",
+   "link": "https://www.mydealz.de/deals/steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=steam-metroidvania-sammeldeal-frust-garantie-und-controller-weitwurf-2904511",
+   "merchant": "Steam",
+   "image": "https://static.mydealz.de/threads/raw/wYHLe/2904511_1/re/300x300/qt/60/2904511_1.jpg",
+   "categories": [
+    "Gaming"
+   ],
+   "published": "2026-12-31T10:22:18+00:00",
+   "inGroup": false,
+   "source": "mydealz",
+   "snippet": "Steam \n \n Hallo zusammen,\nhier ist noch ein letzter Sammeldeal im alten Jahr für euch! \nWer das Jahr mit ordentlichem Blutdruck beenden oder im neuen Jahr direkt an der eigenen Hand Augen Koordination zweifeln möchte, wird aktuell auf Steam fündig. \nIch habe euch mal aktuellen Me",
+   "firstSeen": "2026-12-31T10:34:32+00:00",
+   "lastSeen": "2026-12-31T11:15:50+00:00",
+   "pageChecked": "2027-01-02T02:20:34+00:00",
+   "temperature": 375,
+   "expired": false,
+   "local": false,
+   "discount": null,
+   "scoreParts": {
+    "rabatt": 0,
+    "ersparnis": 0,
+    "community": 15,
+    "frische": 0,
+    "preisfehler": 2,
+    "lokal": 0
+   },
+   "score": 17,
+   "resaleFactor": 0.7,
+   "resale": null
+  },
+  {
+   "id": "2905463",
+   "title": "123° - WD Black SN770 1TB NVMe (Preisfehler?)",
+   "link": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
+   "merchant": "MediaMarkt",
+   "image": "https://static.mydealz.de/threads/raw/mIxBy/2905463_1/re/300x300/qt/60/2905463_1.jpg",
+   "categories": [
+    "Elektronik"
+   ],
+   "published": "2027-01-02T02:17:20+00:00",
+   "inGroup": true,
+   "source": "mydealz",
+   "snippet": "81,72€ - MediaMarkt \n \n• Modell: WDS100T3X0E SN770 NVME\n• Speicherplatz: 1 TB\n• SSD\n• Intern\n• Angegebene Größe: 0 Zoll",
+   "price": 81.72,
+   "firstSeen": "2027-01-02T02:20:30+00:00",
+   "lastSeen": "2027-01-02T02:20:30+00:00",
+   "pageChecked": "2027-01-02T02:20:30+00:00",
+   "normalPrice": 160.0,
+   "normalPriceSource": "mydealz-Vergleichspreis",
+   "temperature": 129,
+   "expired": true,
+   "local": false,
+   "discount": 48.9,
+   "scoreParts": {
+    "rabatt": 20,
+    "ersparnis": 9,
+    "community": 9,
+    "frische": 10,
+    "preisfehler": 10,
+    "lokal": 0
+   },
+   "score": 17,
+   "resaleFactor": 0.7,
+   "resale": {
+    "value": 112.0,
+    "profit": 24.28,
+    "roi": 29.7
    }
   },
   {
@@ -321,7 +362,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2027-01-02T02:05:32+00:00",
+   "lastSeen": "2027-01-02T02:20:30+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -358,7 +399,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2027-01-02T02:05:32+00:00",
+   "lastSeen": "2027-01-02T02:20:30+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
