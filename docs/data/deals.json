@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:31:32+00:00",
+ "updated": "2027-01-02T07:46:31+00:00",
  "feeds": [
   {
    "source": "mydealz",
@@ -104,7 +104,7 @@
    "normalPrice": 284.94,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-31T23:42:11+00:00",
-   "lastSeen": "2027-01-02T07:31:32+00:00",
+   "lastSeen": "2027-01-02T07:46:31+00:00",
    "pageChecked": "2027-01-02T07:16:36+00:00",
    "temperature": 670,
    "expired": true,
@@ -114,7 +114,7 @@
     "rabatt": 41,
     "ersparnis": 12,
     "community": 18,
-    "frische": 2,
+    "frische": 1,
     "preisfehler": 10,
     "lokal": 0
    },
@@ -141,7 +141,7 @@
    "snippet": "10,84€ - Amazon \n \nBei Amazon gibt es aktuell das 12er-Sparpaket Terra Canis Getreidefrei Wild mit Kartoffeln, Apfel & Preiselbeeren (12 x 400 g) zum starken Kurs.\nProduktdetails:\n• Inhalt: 12 Dosen à 400 g (gesamt 4,8 kg) \n• Sorte: Wild mit Kartoffeln, Apfel & Preiselbeeren (Adu",
    "price": 10.84,
    "firstSeen": "2026-12-26T22:16:39+00:00",
-   "lastSeen": "2027-01-02T07:31:32+00:00",
+   "lastSeen": "2027-01-02T07:46:31+00:00",
    "pageChecked": "2026-12-28T21:40:57+00:00",
    "normalPrice": 40.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -280,7 +280,7 @@
    "snippet": "81,72€ - MediaMarkt \n \n• Modell: WDS100T3X0E SN770 NVME\n• Speicherplatz: 1 TB\n• SSD\n• Intern\n• Angegebene Größe: 0 Zoll",
    "price": 81.72,
    "firstSeen": "2027-01-02T02:20:30+00:00",
-   "lastSeen": "2027-01-02T07:31:32+00:00",
+   "lastSeen": "2027-01-02T07:46:31+00:00",
    "pageChecked": "2027-01-02T07:16:34+00:00",
    "normalPrice": 160.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -321,7 +321,7 @@
    "normalPrice": 21.98,
    "normalPriceSource": "mydealz-Vergleichspreis",
    "firstSeen": "2026-12-27T21:31:25+00:00",
-   "lastSeen": "2027-01-02T07:31:32+00:00",
+   "lastSeen": "2027-01-02T07:46:31+00:00",
    "pageChecked": "2026-12-29T20:46:44+00:00",
    "temperature": 69,
    "expired": true,
@@ -358,7 +358,7 @@
    "snippet": "323€ - Galaxus \n \n Vermutlich Preisfehler?\nGeht bei Galaxus über einen Dritthändler, der allerdings in Deutschland ansässig angegeben ist ...\n Hohe Gen4 NVMe Leistung \n Mit einer Leserate von 4800 MB/s und einer Schreibrate von 4100 MB/s ermöglicht die SSD schnelle Datenübertragu",
    "price": 323.0,
    "firstSeen": "2026-12-28T21:40:52+00:00",
-   "lastSeen": "2027-01-02T07:31:32+00:00",
+   "lastSeen": "2027-01-02T07:46:31+00:00",
    "pageChecked": "2026-12-30T20:44:55+00:00",
    "normalPrice": 559.0,
    "normalPriceSource": "mydealz-Vergleichspreis",
@@ -381,36 +381,6 @@
     "profit": 62.3,
     "roi": 19.3
    }
-  },
-  {
-   "id": "dealdoktor-2f3829dfbd",
-   "title": "Preisfehler?! 2x Garnier SkinActive Mizellenwasser (400 ml) für 3,42€ im Spar-Abo – über 50% unter Drogeriepreis!",
-   "link": "https://www.dealdoktor.de/2x-garnier-skinactive-mizellenwasser/",
-   "categories": [
-    "Drogerie",
-    "Skincare"
-   ],
-   "published": "2026-12-26T07:45:00+00:00",
-   "inGroup": false,
-   "source": "dealdoktor",
-   "snippet": "Warum extra den Weg in die Drogerie auf sich nehmen, wenn ihr eines der beliebtesten Reinigungsprodukte für empfindliche Haut gerade deutlich günstiger direkt an die Haustür geliefert bekommt? Bei Amazon sichert ihr euch das 2er-Pack Garnier SkinActive Mizellenwasser (je 400 ml) ",
-   "price": 3.42,
-   "normalPrice": 3.6,
-   "normalPriceSource": "aus Dealtext",
-   "firstSeen": "2026-12-25T08:51:04+00:00",
-   "lastSeen": "2026-12-26T09:42:00+00:00",
-   "discount": 5.0,
-   "scoreParts": {
-    "rabatt": 0,
-    "ersparnis": 0,
-    "community": 8,
-    "frische": 0,
-    "preisfehler": 6,
-    "lokal": 0
-   },
-   "score": 14,
-   "resaleFactor": 0.0,
-   "resale": null
   },
   {
    "id": "schnaeppchenfuchs-751f8bed3c",
